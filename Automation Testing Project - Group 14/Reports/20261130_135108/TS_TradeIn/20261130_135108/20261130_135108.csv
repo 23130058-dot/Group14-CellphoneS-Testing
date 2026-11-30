@@ -1,0 +1,56 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS_TradeIn,Chrome 158.0.8127.37,Thu cu doi moi - Van Vo Chi Dat,,30-11-2026 13:51:15,30-11-2026 13:55:27,4m - 11.683s,FAILED
+,,,,,,,
+Test Cases/TradeIn/TC_TradeIn_TI01,Chrome 158.0.8127.37,TI01: Hiển thị trang Thu cũ đổi mới,,30-11-2026 13:51:16,30-11-2026 13:51:30,14.406s,PASSED
+"TradeInRunner.run(""TI01"", ""page_load"")",Chrome 158.0.8127.37,,,30-11-2026 13:51:16,30-11-2026 13:51:30,13.874s,PASSED
+,,,,,,,
+Test Cases/TradeIn/TC_TradeIn_TI02,Chrome 158.0.8127.37,TI02: Hiển thị các nhóm thiết bị được thu cũ,,30-11-2026 13:51:30,30-11-2026 13:51:42,12.091s,PASSED
+"TradeInRunner.run(""TI02"", ""categories"")",Chrome 158.0.8127.37,,,30-11-2026 13:51:30,30-11-2026 13:51:42,12.031s,PASSED
+,,,,,,,
+Test Cases/TradeIn/TC_TradeIn_TI03,Chrome 158.0.8127.37,TI03: Chọn nhóm iPhone chuyển đến trang thu cũ iPhone,,30-11-2026 13:51:42,30-11-2026 13:51:57,15.149s,PASSED
+"TradeInRunner.run(""TI03"", ""go_iphone"")",Chrome 158.0.8127.37,,,30-11-2026 13:51:42,30-11-2026 13:51:57,15.094s,PASSED
+,,,,,,,
+Test Cases/TradeIn/TC_TradeIn_TI04,Chrome 158.0.8127.37,TI04: Chọn nhóm Samsung chuyển đến trang thu cũ Samsung,,30-11-2026 13:51:57,30-11-2026 13:52:13,15.986s,PASSED
+"TradeInRunner.run(""TI04"", ""go_samsung"")",Chrome 158.0.8127.37,,,30-11-2026 13:51:57,30-11-2026 13:52:13,15.934s,PASSED
+,,,,,,,
+Test Cases/TradeIn/TC_TradeIn_TI05,Chrome 158.0.8127.37,TI05: Chọn nhóm Laptop chuyển đến trang thu cũ laptop,,30-11-2026 13:52:13,30-11-2026 13:52:26,12.553s,PASSED
+"TradeInRunner.run(""TI05"", ""go_laptop"")",Chrome 158.0.8127.37,,,30-11-2026 13:52:13,30-11-2026 13:52:26,12.502s,PASSED
+,,,,,,,
+Test Cases/TradeIn/TC_TradeIn_TI06,Chrome 158.0.8127.37,TI06: Hiển thị số hotline hỗ trợ thu cũ đổi mới,,30-11-2026 13:52:26,30-11-2026 13:52:37,11.415s,PASSED
+"TradeInRunner.run(""TI06"", ""hotline"")",Chrome 158.0.8127.37,,,30-11-2026 13:52:26,30-11-2026 13:52:37,11.367s,PASSED
+,,,,,,,
+Test Cases/TradeIn/TC_TradeIn_TI07,Chrome 158.0.8127.37,TI07: Ghi chú giá thu mang tính tham khảo,,30-11-2026 13:52:37,30-11-2026 13:52:49,12.048s,PASSED
+"TradeInRunner.run(""TI07"", ""ref_note"")",Chrome 158.0.8127.37,,,30-11-2026 13:52:37,30-11-2026 13:52:49,11.999s,PASSED
+,,,,,,,
+Test Cases/TradeIn/TC_TradeIn_TI08,Chrome 158.0.8127.37,TI08: Bảng giá thu mẫu trên trang thu cũ iPhone hiển thị đúng định dạng,,30-11-2026 13:52:49,30-11-2026 13:53:02,12.603s,PASSED
+"TradeInRunner.run(""TI08"", ""price_table"")",Chrome 158.0.8127.37,,,30-11-2026 13:52:49,30-11-2026 13:53:02,12.544s,PASSED
+,,,,,,,
+Test Cases/TradeIn/TC_TradeIn_TI09,Chrome 158.0.8127.37,TI09: Liên kết hướng dẫn kiểm tra IMEI hợp lệ,,30-11-2026 13:53:02,30-11-2026 13:53:14,12.310s,FAILED
+"TradeInRunner.run(""TI09"", ""imei_link"")",Chrome 158.0.8127.37,,,30-11-2026 13:53:02,30-11-2026 13:53:14,12.258s,PASSED
+,,,,,,,
+Test Cases/TradeIn/TC_TradeIn_TI10,Chrome 158.0.8127.37,TI10: Truy cập nhóm thiết bị không tồn tại,,30-11-2026 13:53:14,30-11-2026 13:53:23,8.627s,PASSED
+"TradeInRunner.run(""TI10"", ""bad_slug"")",Chrome 158.0.8127.37,,,30-11-2026 13:53:14,30-11-2026 13:53:23,8.575s,PASSED
+,,,,,,,
+Test Cases/TradeIn/TC_TradeIn_TI11,Chrome 158.0.8127.37,TI11: Tham số id không hợp lệ trên đường dẫn,,30-11-2026 13:53:23,30-11-2026 13:53:40,17.267s,PASSED
+"TradeInRunner.run(""TI11"", ""bad_id"")",Chrome 158.0.8127.37,,,30-11-2026 13:53:23,30-11-2026 13:53:40,17.212s,PASSED
+,,,,,,,
+Test Cases/TradeIn/TC_TradeIn_TI12,Chrome 158.0.8127.37,TI12: Nút Back của trình duyệt sau khi chọn nhóm thiết bị,,30-11-2026 13:53:40,30-11-2026 13:53:56,15.567s,FAILED
+"TradeInRunner.run(""TI12"", ""back"")",Chrome 158.0.8127.37,,,30-11-2026 13:53:40,30-11-2026 13:53:56,15.504s,PASSED
+,,,,,,,
+Test Cases/TradeIn/TC_TradeIn_TI13,Chrome 158.0.8127.37,TI13: Các liên kết thu cũ trên trang không bị lỗi 404/5xx,,30-11-2026 13:53:56,30-11-2026 13:54:11,15.477s,PASSED
+"TradeInRunner.run(""TI13"", ""links_ok"")",Chrome 158.0.8127.37,,,30-11-2026 13:53:56,30-11-2026 13:54:11,15.428s,PASSED
+,,,,,,,
+Test Cases/TradeIn/TC_TradeIn_TI14,Chrome 158.0.8127.37,TI14: Tiêu đề tab trình duyệt nêu đúng nội dung trang,,30-11-2026 13:54:11,30-11-2026 13:54:23,11.782s,PASSED
+"TradeInRunner.run(""TI14"", ""title"")",Chrome 158.0.8127.37,,,30-11-2026 13:54:11,30-11-2026 13:54:23,11.736s,PASSED
+,,,,,,,
+Test Cases/TradeIn/TC_TradeIn_TI15,Chrome 158.0.8127.37,TI15: Tải lại trang (Refresh) vẫn hiển thị đúng,,30-11-2026 13:54:23,30-11-2026 13:54:40,17.027s,PASSED
+"TradeInRunner.run(""TI15"", ""refresh"")",Chrome 158.0.8127.37,,,30-11-2026 13:54:23,30-11-2026 13:54:40,16.969s,PASSED
+,,,,,,,
+Test Cases/TradeIn/TC_TradeIn_TI16,Chrome 158.0.8127.37,TI16: Click logo trở về trang chủ,,30-11-2026 13:54:40,30-11-2026 13:55:02,21.639s,FAILED
+"TradeInRunner.run(""TI16"", ""logo_home"")",Chrome 158.0.8127.37,,,30-11-2026 13:54:40,30-11-2026 13:55:02,21.584s,PASSED
+,,,,,,,
+Test Cases/TradeIn/TC_TradeIn_TI17,Chrome 158.0.8127.37,TI17: Chân trang có hotline và liên kết chính sách,,30-11-2026 13:55:02,30-11-2026 13:55:14,11.982s,PASSED
+"TradeInRunner.run(""TI17"", ""footer"")",Chrome 158.0.8127.37,,,30-11-2026 13:55:02,30-11-2026 13:55:14,11.927s,PASSED
+,,,,,,,
+Test Cases/TradeIn/TC_TradeIn_TI18,Chrome 158.0.8127.37,TI18: Hiển thị trên màn hình điện thoại (375x812) không bị tràn ngang,,30-11-2026 13:55:14,30-11-2026 13:55:27,13.324s,PASSED
+"TradeInRunner.run(""TI18"", ""mobile"")",Chrome 158.0.8127.37,,,30-11-2026 13:55:14,30-11-2026 13:55:27,13.279s,PASSED

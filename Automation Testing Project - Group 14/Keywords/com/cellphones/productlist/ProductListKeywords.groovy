@@ -43,7 +43,7 @@ public class ProductListKeywords {
 	@Keyword
 	static void startSession() {
 		vars.clear()
-		WebUI.openBrowser('')
+		com.cellphones.PageKeywords.openBrowser()
 		WebUI.maximizeWindow()
 	}
 

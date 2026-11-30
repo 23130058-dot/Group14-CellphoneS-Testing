@@ -97,7 +97,7 @@ class CartKeywords {
 //		pause(1)
 //	}
 	static void startBrowser() {
-		WebUI.openBrowser('')
+		com.cellphones.PageKeywords.openBrowser()
 		WebUI.maximizeWindow()
 		WebUI.navigateToUrl(CartConfig.BASE_URL)
 		WebUI.waitForPageLoad(T)

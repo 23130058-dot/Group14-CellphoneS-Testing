@@ -21,7 +21,7 @@ public class SearchRunner {
 
 		KeywordUtil.logInfo("=== ${tcId} | mode=${mode} | keyword='${kw}' ===")
 
-		WebUI.openBrowser('')
+		com.cellphones.PageKeywords.openBrowser()
 		WebUI.maximizeWindow()
 
 		try {

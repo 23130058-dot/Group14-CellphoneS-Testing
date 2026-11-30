@@ -7,6 +7,7 @@ import com.kms.katalon.core.annotation.Keyword
 import com.kms.katalon.core.configuration.RunConfiguration
 import com.kms.katalon.core.model.FailureHandling
 import com.kms.katalon.core.util.KeywordUtil
+import com.kms.katalon.core.webui.driver.DriverFactory
 import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
 
 /**
@@ -32,6 +33,45 @@ public class PageKeywords {
 	/** Chuyển danh sách chuỗi thành mảng JavaScript, ví dụ ["a","b"]. */
 	static String jsArray(List<String> items) {
 		return '[' + items.collect { String s -> '"' + s.replace('\\', '\\\\').replace('"', '\\"') + '"' }.join(',') + ']'
+	}
+
+	// ---------------------------------------------------------------- mở trình duyệt
+	/**
+	 * Mở Chrome đã chặn sẵn hộp xin quyền vị trí / thông báo (đây là hộp thoại của Chrome, JavaScript trong trang không bấm được,
+	 * nếu để hiện ra thì test bị kẹt), tắt thanh "Chrome is being controlled by automated test software" và các hộp thoại lưu mật khẩu.
+	 */
+	@Keyword
+	static void openBrowser() {
+		Map prefs = [
+			'profile.default_content_setting_values.geolocation'   : 2,
+			'profile.default_content_setting_values.notifications' : 2,
+			'profile.default_content_setting_values.media_stream_mic'   : 2,
+			'profile.default_content_setting_values.media_stream_camera': 2,
+			'credentials_enable_service'                           : false,
+			'profile.password_manager_enabled'                     : false
+		]
+		RunConfiguration.setWebDriverPreferencesProperty('prefs', prefs)
+		RunConfiguration.setWebDriverPreferencesProperty('args', ['--disable-notifications', '--disable-infobars', '--disable-save-password-bubble', '--no-default-browser-check'])
+		RunConfiguration.setWebDriverPreferencesProperty('excludeSwitches', ['enable-automation'])
+		WebUI.openBrowser('')
+		denyPermissions()
+	}
+
+	/** Lớp bảo vệ thứ 2: ra lệnh trực tiếp cho Chrome (CDP) từ chối vị trí/thông báo cho cellphones.com.vn, phòng khi prefs ở trên không có tác dụng. */
+	@Keyword
+	static void denyPermissions() {
+		try {
+			def d = DriverFactory.getWebDriver()
+			['geolocation', 'notifications', 'audioCapture', 'videoCapture'].each { String n ->
+				try {
+					d.executeCdpCommand('Browser.setPermission', [permission: [name: n], setting: 'denied', origin: BASE_URL])
+				} catch (Throwable t) {
+					KeywordUtil.logInfo('CDP setPermission ' + n + ' lỗi: ' + t.getMessage())
+				}
+			}
+		} catch (Throwable t) {
+			KeywordUtil.logInfo('Không chặn được quyền qua CDP (bỏ qua): ' + t.getMessage())
+		}
 	}
 
 	// ---------------------------------------------------------------- mở trang

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>TI09: Liên kết hướng dẫn kiểm tra IMEI hợp lệ</description>
+   <name>TC_TradeIn_TI09</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>742118ba-953c-5e66-84b4-61f8b6201652</testCaseGuid>
+</TestCaseEntity>

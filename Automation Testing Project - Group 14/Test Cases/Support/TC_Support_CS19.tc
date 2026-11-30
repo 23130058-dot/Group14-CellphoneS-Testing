@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>CS19: Tải lại trang Liên hệ vẫn hiển thị đúng</description>
+   <name>TC_Support_CS19</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>90c420f5-e815-5af1-8ab8-c9416eda9f9a</testCaseGuid>
+</TestCaseEntity>

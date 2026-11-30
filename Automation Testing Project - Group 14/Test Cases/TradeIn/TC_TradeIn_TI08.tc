@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>TI08: Bảng giá thu mẫu trên trang thu cũ iPhone hiển thị đúng định dạng</description>
+   <name>TC_TradeIn_TI08</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>960f7fb7-e3db-58be-93d2-c73b2a98c99b</testCaseGuid>
+</TestCaseEntity>

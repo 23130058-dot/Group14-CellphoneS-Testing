@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>CS04: Email chăm sóc khách hàng hiển thị</description>
+   <name>TC_Support_CS04</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b68f7088-670d-52f0-b201-cf874ae22418</testCaseGuid>
+</TestCaseEntity>

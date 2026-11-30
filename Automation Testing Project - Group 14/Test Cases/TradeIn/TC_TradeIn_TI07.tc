@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>TI07: Ghi chú giá thu mang tính tham khảo</description>
+   <name>TC_TradeIn_TI07</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>22495398-712e-5103-b493-cd228cb7b13a</testCaseGuid>
+</TestCaseEntity>

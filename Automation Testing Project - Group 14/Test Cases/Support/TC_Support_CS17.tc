@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>CS17: Các liên kết trên trang Liên hệ không bị lỗi 404/5xx</description>
+   <name>TC_Support_CS17</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>238342c3-7d5b-5c75-82dc-25cc3c3ccfaf</testCaseGuid>
+</TestCaseEntity>

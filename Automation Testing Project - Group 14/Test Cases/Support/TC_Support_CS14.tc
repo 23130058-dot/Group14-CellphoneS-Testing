@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>CS14: Liên kết &quot;Cửa hàng gần bạn&quot; trên trang chủ</description>
+   <name>TC_Support_CS14</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5123a030-1779-51a8-ac51-a5ba433ea1b1</testCaseGuid>
+</TestCaseEntity>

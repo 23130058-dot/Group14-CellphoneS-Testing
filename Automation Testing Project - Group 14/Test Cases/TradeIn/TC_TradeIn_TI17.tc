@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>TI17: Chân trang có hotline và liên kết chính sách</description>
+   <name>TC_TradeIn_TI17</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>69fb422d-3370-5e4a-94a8-a1a53434b28e</testCaseGuid>
+</TestCaseEntity>

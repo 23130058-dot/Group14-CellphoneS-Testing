@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>CS10: Hiển thị trang biểu phí bảo hành mở rộng</description>
+   <name>TC_Support_CS10</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>edfdcddd-d209-5076-ac58-d79090fe7a9b</testCaseGuid>
+</TestCaseEntity>

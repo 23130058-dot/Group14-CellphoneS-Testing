@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>CS11: Bảng phí bảo hành mở rộng có dữ liệu</description>
+   <name>TC_Support_CS11</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>777c337d-967d-551f-849f-4fccf5d67a43</testCaseGuid>
+</TestCaseEntity>

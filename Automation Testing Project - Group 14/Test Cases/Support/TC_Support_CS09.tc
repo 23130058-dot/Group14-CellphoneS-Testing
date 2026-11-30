@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>CS09: Hotline nhất quán giữa các trang hỗ trợ</description>
+   <name>TC_Support_CS09</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ce01a523-9c3e-54f4-abf7-4894f4fd6d45</testCaseGuid>
+</TestCaseEntity>

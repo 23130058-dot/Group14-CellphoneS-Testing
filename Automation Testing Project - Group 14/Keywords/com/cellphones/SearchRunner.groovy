@@ -142,6 +142,7 @@ public class SearchRunner {
 					KeywordUtil.markFailedAndStop("mode không hợp lệ: ${mode}")
 			}
 		} finally {
+			PageKeywords.snap(tcId)          // chụp ảnh minh chứng vào thư mục Evidence
 			WebUI.closeBrowser()
 		}
 

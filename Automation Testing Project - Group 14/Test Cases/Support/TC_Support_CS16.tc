@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>CS16: Nút Back sau khi chuyển từ trang Liên hệ sang trang cửa hàng</description>
+   <name>TC_Support_CS16</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>fd1b7111-a457-5e5c-9e7a-04a361dff913</testCaseGuid>
+</TestCaseEntity>

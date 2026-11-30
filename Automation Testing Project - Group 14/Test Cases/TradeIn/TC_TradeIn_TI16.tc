@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>TI16: Click logo trở về trang chủ</description>
+   <name>TC_TradeIn_TI16</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>bee8b1a7-7ee3-56e8-acfb-3dfb11015c99</testCaseGuid>
+</TestCaseEntity>

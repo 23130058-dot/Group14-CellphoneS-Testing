@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>CS21: Các liên kết trên trang chính sách đổi trả không bị lỗi 404/5xx</description>
+   <name>TC_Support_CS21</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3633fabf-e09b-5aa5-aaa9-8a0a32219ac1</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>CS13: Số lượng cửa hàng nhất quán trên trang</description>
+   <name>TC_Support_CS13</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>521f81ee-d8a1-5f56-b4bd-1b2c9f2bcfaa</testCaseGuid>
+</TestCaseEntity>

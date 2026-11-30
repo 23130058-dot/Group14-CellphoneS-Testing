@@ -1,0 +1,145 @@
+{
+  "keywordFileContentHash": "FBA3EF3EF098E6699F764FD9F51129B0",
+  "keywordClasses": [
+    {
+      "name": "com.cellphones.PageKeywords",
+      "keywordMethods": [
+        {
+          "name": "openBrowser",
+          "parameters": [],
+          "javadoc": "/**\n\t * Mở Chrome đã chặn sẵn hộp xin quyền vị trí / thông báo (đây là hộp thoại của Chrome, JavaScript trong trang không bấm được,\n\t * nếu để hiện ra thì test bị kẹt), tắt thanh \"Chrome is being controlled by automated test software\" và các hộp thoại lưu mật khẩu.\n\t */"
+        },
+        {
+          "name": "denyPermissions",
+          "parameters": [],
+          "javadoc": "/** Lớp bảo vệ thứ 2: ra lệnh trực tiếp cho Chrome (CDP) từ chối vị trí/thông báo cho cellphones.com.vn, phòng khi prefs ở trên không có tác dụng. */"
+        },
+        {
+          "name": "openPage",
+          "parameters": [
+            {
+              "name": "path",
+              "initialExpression": "",
+              "type": {
+                "fullClassName": "java.lang.String",
+                "unresolvedClassName": "String",
+                "isArray": false,
+                "isGnericsPlaceHolder": false,
+                "hasImmutableClassName": false,
+                "genericsTypes": [],
+                "errorOnParsing": false
+              }
+            }
+          ],
+          "javadoc": ""
+        },
+        {
+          "name": "pageText",
+          "parameters": [],
+          "javadoc": "/** Toàn bộ chữ hiển thị trên trang (kèm alt/title/aria-label), viết thường, gộp khoảng trắng. */"
+        },
+        {
+          "name": "clickAnchor",
+          "parameters": [
+            {
+              "name": "hrefParts",
+              "initialExpression": "",
+              "type": {
+                "fullClassName": "java.util.List",
+                "unresolvedClassName": "List",
+                "isArray": false,
+                "isGnericsPlaceHolder": false,
+                "hasImmutableClassName": false,
+                "genericsTypes": [
+                  {
+                    "fullClassName": "java.lang.String",
+                    "unresolvedClassName": "String",
+                    "isArray": false,
+                    "isGnericsPlaceHolder": false,
+                    "hasImmutableClassName": false,
+                    "genericsTypes": [],
+                    "errorOnParsing": false
+                  }
+                ],
+                "errorOnParsing": false
+              }
+            },
+            {
+              "name": "textParts",
+              "initialExpression": "",
+              "type": {
+                "fullClassName": "java.util.List",
+                "unresolvedClassName": "List",
+                "isArray": false,
+                "isGnericsPlaceHolder": false,
+                "hasImmutableClassName": false,
+                "genericsTypes": [
+                  {
+                    "fullClassName": "java.lang.String",
+                    "unresolvedClassName": "String",
+                    "isArray": false,
+                    "isGnericsPlaceHolder": false,
+                    "hasImmutableClassName": false,
+                    "genericsTypes": [],
+                    "errorOnParsing": false
+                  }
+                ],
+                "errorOnParsing": false
+              }
+            }
+          ],
+          "javadoc": "/** Click liên kết đầu tiên có href chứa một trong hrefParts, hoặc chữ chứa một trong textParts. Trả về true nếu click được. */"
+        },
+        {
+          "name": "snap",
+          "parameters": [
+            {
+              "name": "tcId",
+              "initialExpression": "",
+              "type": {
+                "fullClassName": "java.lang.String",
+                "unresolvedClassName": "String",
+                "isArray": false,
+                "isGnericsPlaceHolder": false,
+                "hasImmutableClassName": false,
+                "genericsTypes": [],
+                "errorOnParsing": false
+              }
+            }
+          ],
+          "javadoc": "/** Chụp màn hình vào thư mục Evidence của project, tên file \u003d mã test case. Không bao giờ làm test fail. */"
+        },
+        {
+          "name": "clickAnchor",
+          "parameters": [
+            {
+              "name": "hrefParts",
+              "initialExpression": "",
+              "type": {
+                "fullClassName": "java.util.List",
+                "unresolvedClassName": "List",
+                "isArray": false,
+                "isGnericsPlaceHolder": false,
+                "hasImmutableClassName": false,
+                "genericsTypes": [
+                  {
+                    "fullClassName": "java.lang.String",
+                    "unresolvedClassName": "String",
+                    "isArray": false,
+                    "isGnericsPlaceHolder": false,
+                    "hasImmutableClassName": false,
+                    "genericsTypes": [],
+                    "errorOnParsing": false
+                  }
+                ],
+                "errorOnParsing": false
+              }
+            }
+          ],
+          "javadoc": ""
+        }
+      ]
+    }
+  ],
+  "javadocParsed": true
+}

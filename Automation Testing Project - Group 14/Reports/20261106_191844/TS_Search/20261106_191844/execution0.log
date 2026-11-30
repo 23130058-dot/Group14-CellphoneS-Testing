@@ -24201,3 +24201,7 @@ TC_Search_SP28.run(TC_Search_SP28:7)
   <escapedJava>false</escapedJava>
 </record>
 </log>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+</log>

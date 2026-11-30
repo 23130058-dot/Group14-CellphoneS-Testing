@@ -21,7 +21,7 @@ public class SupportRunner {
 	@Keyword
 	static void run(String tcId, String mode) {
 		KeywordUtil.logInfo("=== ${tcId} | mode=${mode} ===")
-		WebUI.openBrowser('')
+		com.cellphones.PageKeywords.openBrowser()
 		WebUI.maximizeWindow()
 
 		try {

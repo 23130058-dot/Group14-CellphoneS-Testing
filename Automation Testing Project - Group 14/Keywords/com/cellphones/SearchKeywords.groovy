@@ -63,8 +63,61 @@ public class SearchKeywords {
 
 	@Keyword
 	static void closePopups() {
-		WebUI.executeJavaScript('document.querySelectorAll("' + POPUP_CLOSE + '").forEach(function (e) { if (e.offsetParent !== null) { e.click(); } });', null)
+		// Banner/popup có thể hiện trễ vài giây -> thử nhiều vòng, mỗi vòng đóng được gì thì đóng, hết thì dừng.
+		int quiet = 0
+		for (int i = 0; i < 6 && quiet < 2; i++) {
+			String r = String.valueOf(WebUI.executeJavaScript(CLOSE_POPUP_JS, null))
+			if (r == '0') {
+				quiet++
+			} else {
+				quiet = 0
+			}
+			Thread.sleep(700)
+		}
 	}
+
+	/** JS: (1) click nút đóng theo selector, (2) click nút chữ "Đóng/Bỏ qua/×" nằm trong lớp phủ cố định, (3) ẩn lớp nền che toàn màn hình, (4) mở lại scroll. Trả về số thao tác đã làm. */
+	static final String CLOSE_POPUP_JS = '''
+var n = 0;
+function vis(e) { return e && e.getClientRects().length > 0; }
+function fixedAncestor(e) {
+  for (var p = e; p && p !== document.body; p = p.parentElement) {
+    var cs = getComputedStyle(p);
+    if (cs.position === "fixed" || cs.position === "sticky") { return p; }
+  }
+  return null;
+}
+try { document.querySelectorAll("button.cancel-button-top, #popup-close, .modal button.close, .btn-close, [aria-label=Close], [aria-label=close], [aria-label=Đóng], .close-popup, .popup-close, .btn-close-popup, .modal-close, .close-button, .close-btn, button.close, .swal2-close, .swal2-cancel").forEach(function (e) { if (vis(e)) { e.click(); n++; } }); } catch (x) {}
+try {
+  var words = ["đóng", "bỏ qua", "để sau", "không, cảm ơn", "không cảm ơn", "từ chối", "no thanks", "close", "×", "✕", "x"];
+  document.querySelectorAll("button, [role=button], a, span, i, div").forEach(function (e) {
+    if (!vis(e) || e.children.length > 2) { return; }
+    var t = (e.innerText || "").trim().toLowerCase();
+    if (t === "" || words.indexOf(t) < 0) { return; }
+    if (fixedAncestor(e)) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  document.querySelectorAll("[class*=close], [class*=Close], [id*=close], [aria-label*=lose], [title*=lose], [title*=óng]").forEach(function (e) {
+    if (!vis(e)) { return; }
+    var r = e.getBoundingClientRect();
+    if (r.width > 80 || r.height > 80) { return; }
+    if (fixedAncestor(e) || getComputedStyle(e).position === "absolute") { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  var W = window.innerWidth, H = window.innerHeight;
+  document.querySelectorAll("body *").forEach(function (e) {
+    var cs = getComputedStyle(e);
+    if (cs.position !== "fixed") { return; }
+    var r = e.getBoundingClientRect();
+    var z = parseInt(cs.zIndex) || 0;
+    if (z >= 100 && r.width >= W * 0.9 && r.height >= H * 0.9 && cs.display !== "none") { e.style.setProperty("display", "none", "important"); n++; }
+  });
+} catch (x) {}
+try { document.body.style.setProperty("overflow", "auto", "important"); document.documentElement.style.setProperty("overflow", "auto", "important"); } catch (x) {}
+return n;
+'''
 
 	@Keyword
 	static void waitResults() {

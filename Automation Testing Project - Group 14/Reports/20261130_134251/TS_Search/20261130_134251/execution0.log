@@ -1,0 +1,3922 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2026-11-30T06:42:59.050955800Z</date>
+  <millis>1796020979050</millis>
+  <nanos>955800</nanos>
+  <sequence>0</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startSuite</method>
+  <thread>1</thread>
+  <message>Start Test Suite : Test Suites/TS_Search</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="rerunTestFailImmediately">false</property>
+  <property name="retryCount">0</property>
+  <property name="name">TS_Search</property>
+  <property name="description">Tim kiem san pham - Van Vo Chi Dat</property>
+  <property name="id">Test Suites/TS_Search</property>
+</record>
+<record>
+  <date>2026-11-30T06:42:59.089089500Z</date>
+  <millis>1796020979089</millis>
+  <nanos>89500</nanos>
+  <sequence>1</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>userFullName = - Văn Võ Chí Đạt - A</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="userFullName">- Văn Võ Chí Đạt - A</property>
+</record>
+<record>
+  <date>2026-11-30T06:42:59.092094400Z</date>
+  <millis>1796020979092</millis>
+  <nanos>94400</nanos>
+  <sequence>2</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>projectName = Automation Testing Project - Group 14</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="projectName">Automation Testing Project - Group 14</property>
+</record>
+<record>
+  <date>2026-11-30T06:42:59.094088100Z</date>
+  <millis>1796020979094</millis>
+  <nanos>88100</nanos>
+  <sequence>3</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>hostName = 10van - host.docker.internal</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="hostName">10van - host.docker.internal</property>
+</record>
+<record>
+  <date>2026-11-30T06:42:59.095089700Z</date>
+  <millis>1796020979095</millis>
+  <nanos>89700</nanos>
+  <sequence>4</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>os = Windows 11 64bit</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="os">Windows 11 64bit</property>
+</record>
+<record>
+  <date>2026-11-30T06:42:59.095089700Z</date>
+  <millis>1796020979095</millis>
+  <nanos>89700</nanos>
+  <sequence>5</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>hostAddress = 192.168.1.3</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="hostAddress">192.168.1.3</property>
+</record>
+<record>
+  <date>2026-11-30T06:42:59.097625200Z</date>
+  <millis>1796020979097</millis>
+  <nanos>625200</nanos>
+  <sequence>6</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>katalonVersion = 11.7.0</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="katalonVersion">11.7.0</property>
+</record>
+<record>
+  <date>2026-11-30T06:42:59.326365Z</date>
+  <millis>1796020979326</millis>
+  <nanos>365000</nanos>
+  <sequence>7</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Search/TC_Search_SP01</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Search/TC_Search_SP01</property>
+  <property name="description">SP01: Tìm kiếm với tên sản phẩm đầy đủ, hợp lệ</property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Search/TC_Search_SP01</property>
+  <property name="source">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Search\TC_Search_SP01.tc</property>
+  <property name="tag"></property>
+  <property name="isOptional">false</property>
+  <property name="uuid">c39ade8c-fd83-4102-918e-6c162e27786b</property>
+</record>
+<record>
+  <date>2026-11-30T06:42:59.361488800Z</date>
+  <millis>1796020979361</millis>
+  <nanos>488800</nanos>
+  <sequence>9</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>executionBindingVariables = []</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="executionBindingVariables">[]</property>
+</record>
+<record>
+  <date>2026-11-30T06:42:59.878291800Z</date>
+  <millis>1796020979878</millis>
+  <nanos>291800</nanos>
+  <sequence>10</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startKeyword</method>
+  <thread>1</thread>
+  <message>Start action : SearchRunner.run(&amp;quot;SP01&amp;quot;, &amp;quot;iPhone 15&amp;quot;, &amp;quot;iphone 15&amp;quot;, &amp;quot;valid&amp;quot;)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="startLine">7</property>
+  <property name="stepIndex">1</property>
+</record>
+<record>
+  <date>2026-11-30T06:42:59.968952400Z</date>
+  <millis>1796020979968</millis>
+  <nanos>952400</nanos>
+  <sequence>11</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>=== SP01 | mode=valid | keyword=&amp;apos;iPhone 15&amp;apos; ===</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:00.513180300Z</date>
+  <millis>1796020980513</millis>
+  <nanos>180300</nanos>
+  <sequence>14</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Starting &amp;apos;Chrome&amp;apos; driver</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:00.523498900Z</date>
+  <millis>1796020980523</millis>
+  <nanos>498900</nanos>
+  <sequence>15</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>User set preference: [&amp;apos;prefs&amp;apos;, &amp;apos;{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}&amp;apos;]</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:00.525542400Z</date>
+  <millis>1796020980525</millis>
+  <nanos>542400</nanos>
+  <sequence>16</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>User set preference: [&amp;apos;args&amp;apos;, &amp;apos;[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]&amp;apos;]</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:00.526551900Z</date>
+  <millis>1796020980526</millis>
+  <nanos>551900</nanos>
+  <sequence>17</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>User set preference: [&amp;apos;excludeSwitches&amp;apos;, &amp;apos;[enable-automation]&amp;apos;]</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:00.565601500Z</date>
+  <millis>1796020980565</millis>
+  <nanos>601500</nanos>
+  <sequence>18</sequence>
+  <level>WARNING</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>The &amp;quot;Wait for network requests to finish&amp;quot; option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:00.617167100Z</date>
+  <millis>1796020980617</millis>
+  <nanos>167100</nanos>
+  <sequence>19</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Action delay is set to 0 milliseconds</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:03.844427100Z</date>
+  <millis>1796020983844</millis>
+  <nanos>427100</nanos>
+  <sequence>21</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>sessionId = 5681cda66ec03f22c01f2cb1fe2a3faa</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="sessionId">5681cda66ec03f22c01f2cb1fe2a3faa</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:03.846423700Z</date>
+  <millis>1796020983846</millis>
+  <nanos>423700</nanos>
+  <sequence>22</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>browser = Chrome 158.0.8127.37</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="browser">Chrome 158.0.8127.37</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:03.846938600Z</date>
+  <millis>1796020983846</millis>
+  <nanos>938600</nanos>
+  <sequence>23</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>platform = Windows 11</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="platform">Windows 11</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:03.848950500Z</date>
+  <millis>1796020983848</millis>
+  <nanos>950500</nanos>
+  <sequence>24</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>seleniumVersion = 4.46.0</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="seleniumVersion">4.46.0</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:03.861474300Z</date>
+  <millis>1796020983861</millis>
+  <nanos>474300</nanos>
+  <sequence>25</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&amp;quot;&amp;quot;, isApplyToDesiredCapabilities=true }</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="proxyInformation">ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:03.943017Z</date>
+  <millis>1796020983943</millis>
+  <nanos>17000</nanos>
+  <sequence>26</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Browser is opened with url: &amp;apos;&amp;apos;</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.OpenBrowserKeyword.openBrowser</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:04.083535400Z</date>
+  <millis>1796020984083</millis>
+  <nanos>535400</nanos>
+  <sequence>27</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture
+  (Session info: chrome=158.0.8127.37)
+Build info: version: &amp;apos;4.46.0&amp;apos;, revision: &amp;apos;df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc&amp;apos;
+System info: os.name: &amp;apos;Windows 11&amp;apos;, os.arch: &amp;apos;amd64&amp;apos;, os.version: &amp;apos;10.0&amp;apos;, java.version: &amp;apos;21.0.12&amp;apos;
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [5681cda66ec03f22c01f2cb1fe2a3faa, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\10van\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57088}, goog:processID: 16536, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57088/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:13382/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5681cda66ec03f22c01f2cb1fe2a3faa</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:04.102432Z</date>
+  <millis>1796020984102</millis>
+  <nanos>432000</nanos>
+  <sequence>28</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture
+  (Session info: chrome=158.0.8127.37)
+Build info: version: &amp;apos;4.46.0&amp;apos;, revision: &amp;apos;df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc&amp;apos;
+System info: os.name: &amp;apos;Windows 11&amp;apos;, os.arch: &amp;apos;amd64&amp;apos;, os.version: &amp;apos;10.0&amp;apos;, java.version: &amp;apos;21.0.12&amp;apos;
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [5681cda66ec03f22c01f2cb1fe2a3faa, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\10van\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57088}, goog:processID: 16536, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57088/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:13382/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5681cda66ec03f22c01f2cb1fe2a3faa</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:04.238704600Z</date>
+  <millis>1796020984238</millis>
+  <nanos>704600</nanos>
+  <sequence>31</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Current window maximized</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.MaximizeWindowKeyword.maximizeWindow</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:10.331205500Z</date>
+  <millis>1796020990331</millis>
+  <nanos>205500</nanos>
+  <sequence>35</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Navigate to &amp;apos;https://cellphones.com.vn/&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword.navigateToUrl</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:10.555898700Z</date>
+  <millis>1796020990555</millis>
+  <nanos>898700</nanos>
+  <sequence>39</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Wait for page load successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$runKeyword.call</property>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.logging.KeywordLogger$logPassed$0.call(Unknown Source)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword$_waitForPageLoad_closure1.doCall(WaitForPageLoadKeyword.groovy:94)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword$_waitForPageLoad_closure1.doCall(WaitForPageLoadKeyword.groovy)
+java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$runKeyword.call(Unknown Source)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword.waitForPageLoad(WaitForPageLoadKeyword.groovy:95)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword.execute(WaitForPageLoadKeyword.groovy:68)
+com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.waitForPageLoad(WebUiBuiltInKeywords.groovy:2559)
+com.cellphones.SearchKeywords.openHome(SearchKeywords.groovy:136)
+com.cellphones.SearchRunner.run(SearchRunner.groovy:28)
+TC_Search_SP01.run(TC_Search_SP01:7)
+</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:10.955929700Z</date>
+  <millis>1796020990955</millis>
+  <nanos>929700</nanos>
+  <sequence>41</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;
+var n = 0;
+function vis(e) { return e &amp;amp;&amp;amp; e.getClientRects().length &amp;gt; 0; }
+function fixedAncestor(e) {
+  for (var p = e; p &amp;amp;&amp;amp; p !== document.body; p = p.parentElement) {
+    var cs = getComputedStyle(p);
+    if (cs.position === &amp;quot;fixed&amp;quot; || cs.position === &amp;quot;sticky&amp;quot;) { return p; }
+  }
+  return null;
+}
+try { document.querySelectorAll(&amp;quot;button.cancel-button-top, #popup-close, .modal button.close, .btn-close, [aria-label=Close], [aria-label=close], [aria-label=Đóng], .close-popup, .popup-close, .btn-close-popup, .modal-close, .close-button, .close-btn, button.close, .swal2-close, .swal2-cancel&amp;quot;).forEach(function (e) { if (vis(e)) { e.click(); n++; } }); } catch (x) {}
+try {
+  var words = [&amp;quot;đóng&amp;quot;, &amp;quot;bỏ qua&amp;quot;, &amp;quot;để sau&amp;quot;, &amp;quot;không, cảm ơn&amp;quot;, &amp;quot;không cảm ơn&amp;quot;, &amp;quot;từ chối&amp;quot;, &amp;quot;no thanks&amp;quot;, &amp;quot;close&amp;quot;, &amp;quot;×&amp;quot;, &amp;quot;✕&amp;quot;, &amp;quot;x&amp;quot;];
+  document.querySelectorAll(&amp;quot;button, [role=button], a, span, i, div&amp;quot;).forEach(function (e) {
+    if (!vis(e) || e.children.length &amp;gt; 2) { return; }
+    var t = (e.innerText || &amp;quot;&amp;quot;).trim().toLowerCase();
+    if (t === &amp;quot;&amp;quot; || words.indexOf(t) &amp;lt; 0) { return; }
+    if (fixedAncestor(e)) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  document.querySelectorAll(&amp;quot;[class*=close], [class*=Close], [id*=close], [aria-label*=lose], [title*=lose], [title*=óng]&amp;quot;).forEach(function (e) {
+    if (!vis(e)) { return; }
+    var r = e.getBoundingClientRect();
+    if (r.width &amp;gt; 80 || r.height &amp;gt; 80) { return; }
+    if (fixedAncestor(e) || getComputedStyle(e).position === &amp;quot;absolute&amp;quot;) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  var W = window.innerWidth, H = window.innerHeight;
+  document.querySelectorAll(&amp;quot;body *&amp;quot;).forEach(function (e) {
+    var cs = getComputedStyle(e);
+    if (cs.position !== &amp;quot;fixed&amp;quot;) { return; }
+    var r = e.getBoundingClientRect();
+    var z = parseInt(cs.zIndex) || 0;
+    if (z &amp;gt;= 100 &amp;amp;&amp;amp; r.width &amp;gt;= W * 0.9 &amp;amp;&amp;amp; r.height &amp;gt;= H * 0.9 &amp;amp;&amp;amp; cs.display !== &amp;quot;none&amp;quot;) { e.style.setProperty(&amp;quot;display&amp;quot;, &amp;quot;none&amp;quot;, &amp;quot;important&amp;quot;); n++; }
+  });
+} catch (x) {}
+try { document.body.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); document.documentElement.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); } catch (x) {}
+return n;
+&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:15.378243400Z</date>
+  <millis>1796020995378</millis>
+  <nanos>243400</nanos>
+  <sequence>43</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;
+var n = 0;
+function vis(e) { return e &amp;amp;&amp;amp; e.getClientRects().length &amp;gt; 0; }
+function fixedAncestor(e) {
+  for (var p = e; p &amp;amp;&amp;amp; p !== document.body; p = p.parentElement) {
+    var cs = getComputedStyle(p);
+    if (cs.position === &amp;quot;fixed&amp;quot; || cs.position === &amp;quot;sticky&amp;quot;) { return p; }
+  }
+  return null;
+}
+try { document.querySelectorAll(&amp;quot;button.cancel-button-top, #popup-close, .modal button.close, .btn-close, [aria-label=Close], [aria-label=close], [aria-label=Đóng], .close-popup, .popup-close, .btn-close-popup, .modal-close, .close-button, .close-btn, button.close, .swal2-close, .swal2-cancel&amp;quot;).forEach(function (e) { if (vis(e)) { e.click(); n++; } }); } catch (x) {}
+try {
+  var words = [&amp;quot;đóng&amp;quot;, &amp;quot;bỏ qua&amp;quot;, &amp;quot;để sau&amp;quot;, &amp;quot;không, cảm ơn&amp;quot;, &amp;quot;không cảm ơn&amp;quot;, &amp;quot;từ chối&amp;quot;, &amp;quot;no thanks&amp;quot;, &amp;quot;close&amp;quot;, &amp;quot;×&amp;quot;, &amp;quot;✕&amp;quot;, &amp;quot;x&amp;quot;];
+  document.querySelectorAll(&amp;quot;button, [role=button], a, span, i, div&amp;quot;).forEach(function (e) {
+    if (!vis(e) || e.children.length &amp;gt; 2) { return; }
+    var t = (e.innerText || &amp;quot;&amp;quot;).trim().toLowerCase();
+    if (t === &amp;quot;&amp;quot; || words.indexOf(t) &amp;lt; 0) { return; }
+    if (fixedAncestor(e)) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  document.querySelectorAll(&amp;quot;[class*=close], [class*=Close], [id*=close], [aria-label*=lose], [title*=lose], [title*=óng]&amp;quot;).forEach(function (e) {
+    if (!vis(e)) { return; }
+    var r = e.getBoundingClientRect();
+    if (r.width &amp;gt; 80 || r.height &amp;gt; 80) { return; }
+    if (fixedAncestor(e) || getComputedStyle(e).position === &amp;quot;absolute&amp;quot;) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  var W = window.innerWidth, H = window.innerHeight;
+  document.querySelectorAll(&amp;quot;body *&amp;quot;).forEach(function (e) {
+    var cs = getComputedStyle(e);
+    if (cs.position !== &amp;quot;fixed&amp;quot;) { return; }
+    var r = e.getBoundingClientRect();
+    var z = parseInt(cs.zIndex) || 0;
+    if (z &amp;gt;= 100 &amp;amp;&amp;amp; r.width &amp;gt;= W * 0.9 &amp;amp;&amp;amp; r.height &amp;gt;= H * 0.9 &amp;amp;&amp;amp; cs.display !== &amp;quot;none&amp;quot;) { e.style.setProperty(&amp;quot;display&amp;quot;, &amp;quot;none&amp;quot;, &amp;quot;important&amp;quot;); n++; }
+  });
+} catch (x) {}
+try { document.body.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); document.documentElement.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); } catch (x) {}
+return n;
+&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:16.269770500Z</date>
+  <millis>1796020996269</millis>
+  <nanos>770500</nanos>
+  <sequence>45</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;
+var n = 0;
+function vis(e) { return e &amp;amp;&amp;amp; e.getClientRects().length &amp;gt; 0; }
+function fixedAncestor(e) {
+  for (var p = e; p &amp;amp;&amp;amp; p !== document.body; p = p.parentElement) {
+    var cs = getComputedStyle(p);
+    if (cs.position === &amp;quot;fixed&amp;quot; || cs.position === &amp;quot;sticky&amp;quot;) { return p; }
+  }
+  return null;
+}
+try { document.querySelectorAll(&amp;quot;button.cancel-button-top, #popup-close, .modal button.close, .btn-close, [aria-label=Close], [aria-label=close], [aria-label=Đóng], .close-popup, .popup-close, .btn-close-popup, .modal-close, .close-button, .close-btn, button.close, .swal2-close, .swal2-cancel&amp;quot;).forEach(function (e) { if (vis(e)) { e.click(); n++; } }); } catch (x) {}
+try {
+  var words = [&amp;quot;đóng&amp;quot;, &amp;quot;bỏ qua&amp;quot;, &amp;quot;để sau&amp;quot;, &amp;quot;không, cảm ơn&amp;quot;, &amp;quot;không cảm ơn&amp;quot;, &amp;quot;từ chối&amp;quot;, &amp;quot;no thanks&amp;quot;, &amp;quot;close&amp;quot;, &amp;quot;×&amp;quot;, &amp;quot;✕&amp;quot;, &amp;quot;x&amp;quot;];
+  document.querySelectorAll(&amp;quot;button, [role=button], a, span, i, div&amp;quot;).forEach(function (e) {
+    if (!vis(e) || e.children.length &amp;gt; 2) { return; }
+    var t = (e.innerText || &amp;quot;&amp;quot;).trim().toLowerCase();
+    if (t === &amp;quot;&amp;quot; || words.indexOf(t) &amp;lt; 0) { return; }
+    if (fixedAncestor(e)) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  document.querySelectorAll(&amp;quot;[class*=close], [class*=Close], [id*=close], [aria-label*=lose], [title*=lose], [title*=óng]&amp;quot;).forEach(function (e) {
+    if (!vis(e)) { return; }
+    var r = e.getBoundingClientRect();
+    if (r.width &amp;gt; 80 || r.height &amp;gt; 80) { return; }
+    if (fixedAncestor(e) || getComputedStyle(e).position === &amp;quot;absolute&amp;quot;) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  var W = window.innerWidth, H = window.innerHeight;
+  document.querySelectorAll(&amp;quot;body *&amp;quot;).forEach(function (e) {
+    var cs = getComputedStyle(e);
+    if (cs.position !== &amp;quot;fixed&amp;quot;) { return; }
+    var r = e.getBoundingClientRect();
+    var z = parseInt(cs.zIndex) || 0;
+    if (z &amp;gt;= 100 &amp;amp;&amp;amp; r.width &amp;gt;= W * 0.9 &amp;amp;&amp;amp; r.height &amp;gt;= H * 0.9 &amp;amp;&amp;amp; cs.display !== &amp;quot;none&amp;quot;) { e.style.setProperty(&amp;quot;display&amp;quot;, &amp;quot;none&amp;quot;, &amp;quot;important&amp;quot;); n++; }
+  });
+} catch (x) {}
+try { document.body.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); document.documentElement.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); } catch (x) {}
+return n;
+&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:17.048206600Z</date>
+  <millis>1796020997048</millis>
+  <nanos>206600</nanos>
+  <sequence>47</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;
+var n = 0;
+function vis(e) { return e &amp;amp;&amp;amp; e.getClientRects().length &amp;gt; 0; }
+function fixedAncestor(e) {
+  for (var p = e; p &amp;amp;&amp;amp; p !== document.body; p = p.parentElement) {
+    var cs = getComputedStyle(p);
+    if (cs.position === &amp;quot;fixed&amp;quot; || cs.position === &amp;quot;sticky&amp;quot;) { return p; }
+  }
+  return null;
+}
+try { document.querySelectorAll(&amp;quot;button.cancel-button-top, #popup-close, .modal button.close, .btn-close, [aria-label=Close], [aria-label=close], [aria-label=Đóng], .close-popup, .popup-close, .btn-close-popup, .modal-close, .close-button, .close-btn, button.close, .swal2-close, .swal2-cancel&amp;quot;).forEach(function (e) { if (vis(e)) { e.click(); n++; } }); } catch (x) {}
+try {
+  var words = [&amp;quot;đóng&amp;quot;, &amp;quot;bỏ qua&amp;quot;, &amp;quot;để sau&amp;quot;, &amp;quot;không, cảm ơn&amp;quot;, &amp;quot;không cảm ơn&amp;quot;, &amp;quot;từ chối&amp;quot;, &amp;quot;no thanks&amp;quot;, &amp;quot;close&amp;quot;, &amp;quot;×&amp;quot;, &amp;quot;✕&amp;quot;, &amp;quot;x&amp;quot;];
+  document.querySelectorAll(&amp;quot;button, [role=button], a, span, i, div&amp;quot;).forEach(function (e) {
+    if (!vis(e) || e.children.length &amp;gt; 2) { return; }
+    var t = (e.innerText || &amp;quot;&amp;quot;).trim().toLowerCase();
+    if (t === &amp;quot;&amp;quot; || words.indexOf(t) &amp;lt; 0) { return; }
+    if (fixedAncestor(e)) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  document.querySelectorAll(&amp;quot;[class*=close], [class*=Close], [id*=close], [aria-label*=lose], [title*=lose], [title*=óng]&amp;quot;).forEach(function (e) {
+    if (!vis(e)) { return; }
+    var r = e.getBoundingClientRect();
+    if (r.width &amp;gt; 80 || r.height &amp;gt; 80) { return; }
+    if (fixedAncestor(e) || getComputedStyle(e).position === &amp;quot;absolute&amp;quot;) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  var W = window.innerWidth, H = window.innerHeight;
+  document.querySelectorAll(&amp;quot;body *&amp;quot;).forEach(function (e) {
+    var cs = getComputedStyle(e);
+    if (cs.position !== &amp;quot;fixed&amp;quot;) { return; }
+    var r = e.getBoundingClientRect();
+    var z = parseInt(cs.zIndex) || 0;
+    if (z &amp;gt;= 100 &amp;amp;&amp;amp; r.width &amp;gt;= W * 0.9 &amp;amp;&amp;amp; r.height &amp;gt;= H * 0.9 &amp;amp;&amp;amp; cs.display !== &amp;quot;none&amp;quot;) { e.style.setProperty(&amp;quot;display&amp;quot;, &amp;quot;none&amp;quot;, &amp;quot;important&amp;quot;); n++; }
+  });
+} catch (x) {}
+try { document.body.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); document.documentElement.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); } catch (x) {}
+return n;
+&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:18.814920200Z</date>
+  <millis>1796020998814</millis>
+  <nanos>920200</nanos>
+  <sequence>50</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Delayed 1 second(s)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.keyword.builtin.DelayKeyword.delay</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:19.577986600Z</date>
+  <millis>1796020999577</millis>
+  <nanos>986600</nanos>
+  <sequence>56</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Object &amp;apos;css_2113860683&amp;apos; is visible</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout</property>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.logging.KeywordLogger$logPassed$0.call(Unknown Source)
+com.kms.katalon.core.webui.keyword.builtin.WaitForElementVisibleKeyword$_waitForElementVisible_closure1.doCall(WaitForElementVisibleKeyword.groovy:86)
+java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure2.doCall(WebUIKeywordMain.groovy:155)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure2.call(WebUIKeywordMain.groovy)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:152)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$runKeywordUntilTimeout$0.call(Unknown Source)
+com.kms.katalon.core.webui.keyword.builtin.WaitForElementVisibleKeyword.waitForElementVisible(WaitForElementVisibleKeyword.groovy:101)
+com.kms.katalon.core.webui.keyword.builtin.WaitForElementVisibleKeyword.execute(WaitForElementVisibleKeyword.groovy:69)
+com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.waitForElementVisible(WebUiBuiltInKeywords.groovy:515)
+com.cellphones.SearchKeywords.search(SearchKeywords.groovy:144)
+com.cellphones.SearchRunner.run(SearchRunner.groovy:40)
+TC_Search_SP01.run(TC_Search_SP01:7)
+</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:21.339882100Z</date>
+  <millis>1796021001339</millis>
+  <nanos>882100</nanos>
+  <sequence>66</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Object: &amp;apos;css_2113860683&amp;apos; is clicked on</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout</property>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:66)
+java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+com.cellphones.SearchKeywords.search(SearchKeywords.groovy:145)
+com.cellphones.SearchRunner.run(SearchRunner.groovy:40)
+TC_Search_SP01.run(TC_Search_SP01:7)
+</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:23.185074200Z</date>
+  <millis>1796021003185</millis>
+  <nanos>74200</nanos>
+  <sequence>75</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Keys &amp;apos;CONTROL + a&amp;apos; sent to object: &amp;apos;css_2113860683&amp;apos;</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout</property>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.webui.keyword.builtin.SendKeysKeyword$_sendKeys_closure1.doCall(SendKeysKeyword.groovy:65)
+java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+com.kms.katalon.core.webui.keyword.builtin.SendKeysKeyword.sendKeys(SendKeysKeyword.groovy:71)
+com.kms.katalon.core.webui.keyword.builtin.SendKeysKeyword.execute(SendKeysKeyword.groovy:41)
+com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.sendKeys(WebUiBuiltInKeywords.groovy:966)
+com.cellphones.SearchKeywords.search(SearchKeywords.groovy:146)
+com.cellphones.SearchRunner.run(SearchRunner.groovy:40)
+TC_Search_SP01.run(TC_Search_SP01:7)
+</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:23.965160100Z</date>
+  <millis>1796021003965</millis>
+  <nanos>160100</nanos>
+  <sequence>84</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Keys &amp;apos;DELETE + &amp;apos; sent to object: &amp;apos;css_2113860683&amp;apos;</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout</property>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.webui.keyword.builtin.SendKeysKeyword$_sendKeys_closure1.doCall(SendKeysKeyword.groovy:65)
+java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+com.kms.katalon.core.webui.keyword.builtin.SendKeysKeyword.sendKeys(SendKeysKeyword.groovy:71)
+com.kms.katalon.core.webui.keyword.builtin.SendKeysKeyword.execute(SendKeysKeyword.groovy:41)
+com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.sendKeys(WebUiBuiltInKeywords.groovy:966)
+com.cellphones.SearchKeywords.search(SearchKeywords.groovy:147)
+com.cellphones.SearchRunner.run(SearchRunner.groovy:40)
+TC_Search_SP01.run(TC_Search_SP01:7)
+</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:25.228628Z</date>
+  <millis>1796021005228</millis>
+  <nanos>628000</nanos>
+  <sequence>93</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Keys &amp;apos;iPhone 15&amp;apos; sent to object: &amp;apos;css_2113860683&amp;apos;</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout</property>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.webui.keyword.builtin.SendKeysKeyword$_sendKeys_closure1.doCall(SendKeysKeyword.groovy:65)
+java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+com.kms.katalon.core.webui.keyword.builtin.SendKeysKeyword.sendKeys(SendKeysKeyword.groovy:71)
+com.kms.katalon.core.webui.keyword.builtin.SendKeysKeyword.execute(SendKeysKeyword.groovy:41)
+com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.sendKeys(WebUiBuiltInKeywords.groovy:966)
+com.cellphones.SearchKeywords.search(SearchKeywords.groovy:149)
+com.cellphones.SearchRunner.run(SearchRunner.groovy:40)
+TC_Search_SP01.run(TC_Search_SP01:7)
+</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:26.237722600Z</date>
+  <millis>1796021006237</millis>
+  <nanos>722600</nanos>
+  <sequence>96</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Delayed 1 second(s)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.keyword.builtin.DelayKeyword.delay</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:27.637018600Z</date>
+  <millis>1796021007637</millis>
+  <nanos>18600</nanos>
+  <sequence>105</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Keys &amp;apos;ENTER + &amp;apos; sent to object: &amp;apos;css_2113860683&amp;apos;</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout</property>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.webui.keyword.builtin.SendKeysKeyword$_sendKeys_closure1.doCall(SendKeysKeyword.groovy:65)
+java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+com.kms.katalon.core.webui.keyword.builtin.SendKeysKeyword.sendKeys(SendKeysKeyword.groovy:71)
+com.kms.katalon.core.webui.keyword.builtin.SendKeysKeyword.execute(SendKeysKeyword.groovy:41)
+com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.sendKeys(WebUiBuiltInKeywords.groovy:966)
+com.cellphones.SearchKeywords.search(SearchKeywords.groovy:155)
+com.cellphones.SearchRunner.run(SearchRunner.groovy:40)
+TC_Search_SP01.run(TC_Search_SP01:7)
+</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:27.703422Z</date>
+  <millis>1796021007703</millis>
+  <nanos>422000</nanos>
+  <sequence>109</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Wait for page load successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$runKeyword.call</property>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.logging.KeywordLogger$logPassed$0.call(Unknown Source)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword$_waitForPageLoad_closure1.doCall(WaitForPageLoadKeyword.groovy:94)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword$_waitForPageLoad_closure1.doCall(WaitForPageLoadKeyword.groovy)
+java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$runKeyword.call(Unknown Source)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword.waitForPageLoad(WaitForPageLoadKeyword.groovy:95)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword.execute(WaitForPageLoadKeyword.groovy:68)
+com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.waitForPageLoad(WebUiBuiltInKeywords.groovy:2559)
+com.cellphones.SearchKeywords.search(SearchKeywords.groovy:157)
+com.cellphones.SearchRunner.run(SearchRunner.groovy:40)
+TC_Search_SP01.run(TC_Search_SP01:7)
+</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:27.755255Z</date>
+  <millis>1796021007755</millis>
+  <nanos>255000</nanos>
+  <sequence>111</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;
+var n = 0;
+function vis(e) { return e &amp;amp;&amp;amp; e.getClientRects().length &amp;gt; 0; }
+function fixedAncestor(e) {
+  for (var p = e; p &amp;amp;&amp;amp; p !== document.body; p = p.parentElement) {
+    var cs = getComputedStyle(p);
+    if (cs.position === &amp;quot;fixed&amp;quot; || cs.position === &amp;quot;sticky&amp;quot;) { return p; }
+  }
+  return null;
+}
+try { document.querySelectorAll(&amp;quot;button.cancel-button-top, #popup-close, .modal button.close, .btn-close, [aria-label=Close], [aria-label=close], [aria-label=Đóng], .close-popup, .popup-close, .btn-close-popup, .modal-close, .close-button, .close-btn, button.close, .swal2-close, .swal2-cancel&amp;quot;).forEach(function (e) { if (vis(e)) { e.click(); n++; } }); } catch (x) {}
+try {
+  var words = [&amp;quot;đóng&amp;quot;, &amp;quot;bỏ qua&amp;quot;, &amp;quot;để sau&amp;quot;, &amp;quot;không, cảm ơn&amp;quot;, &amp;quot;không cảm ơn&amp;quot;, &amp;quot;từ chối&amp;quot;, &amp;quot;no thanks&amp;quot;, &amp;quot;close&amp;quot;, &amp;quot;×&amp;quot;, &amp;quot;✕&amp;quot;, &amp;quot;x&amp;quot;];
+  document.querySelectorAll(&amp;quot;button, [role=button], a, span, i, div&amp;quot;).forEach(function (e) {
+    if (!vis(e) || e.children.length &amp;gt; 2) { return; }
+    var t = (e.innerText || &amp;quot;&amp;quot;).trim().toLowerCase();
+    if (t === &amp;quot;&amp;quot; || words.indexOf(t) &amp;lt; 0) { return; }
+    if (fixedAncestor(e)) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  document.querySelectorAll(&amp;quot;[class*=close], [class*=Close], [id*=close], [aria-label*=lose], [title*=lose], [title*=óng]&amp;quot;).forEach(function (e) {
+    if (!vis(e)) { return; }
+    var r = e.getBoundingClientRect();
+    if (r.width &amp;gt; 80 || r.height &amp;gt; 80) { return; }
+    if (fixedAncestor(e) || getComputedStyle(e).position === &amp;quot;absolute&amp;quot;) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  var W = window.innerWidth, H = window.innerHeight;
+  document.querySelectorAll(&amp;quot;body *&amp;quot;).forEach(function (e) {
+    var cs = getComputedStyle(e);
+    if (cs.position !== &amp;quot;fixed&amp;quot;) { return; }
+    var r = e.getBoundingClientRect();
+    var z = parseInt(cs.zIndex) || 0;
+    if (z &amp;gt;= 100 &amp;amp;&amp;amp; r.width &amp;gt;= W * 0.9 &amp;amp;&amp;amp; r.height &amp;gt;= H * 0.9 &amp;amp;&amp;amp; cs.display !== &amp;quot;none&amp;quot;) { e.style.setProperty(&amp;quot;display&amp;quot;, &amp;quot;none&amp;quot;, &amp;quot;important&amp;quot;); n++; }
+  });
+} catch (x) {}
+try { document.body.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); document.documentElement.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); } catch (x) {}
+return n;
+&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:28.588669600Z</date>
+  <millis>1796021008588</millis>
+  <nanos>669600</nanos>
+  <sequence>113</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;
+var n = 0;
+function vis(e) { return e &amp;amp;&amp;amp; e.getClientRects().length &amp;gt; 0; }
+function fixedAncestor(e) {
+  for (var p = e; p &amp;amp;&amp;amp; p !== document.body; p = p.parentElement) {
+    var cs = getComputedStyle(p);
+    if (cs.position === &amp;quot;fixed&amp;quot; || cs.position === &amp;quot;sticky&amp;quot;) { return p; }
+  }
+  return null;
+}
+try { document.querySelectorAll(&amp;quot;button.cancel-button-top, #popup-close, .modal button.close, .btn-close, [aria-label=Close], [aria-label=close], [aria-label=Đóng], .close-popup, .popup-close, .btn-close-popup, .modal-close, .close-button, .close-btn, button.close, .swal2-close, .swal2-cancel&amp;quot;).forEach(function (e) { if (vis(e)) { e.click(); n++; } }); } catch (x) {}
+try {
+  var words = [&amp;quot;đóng&amp;quot;, &amp;quot;bỏ qua&amp;quot;, &amp;quot;để sau&amp;quot;, &amp;quot;không, cảm ơn&amp;quot;, &amp;quot;không cảm ơn&amp;quot;, &amp;quot;từ chối&amp;quot;, &amp;quot;no thanks&amp;quot;, &amp;quot;close&amp;quot;, &amp;quot;×&amp;quot;, &amp;quot;✕&amp;quot;, &amp;quot;x&amp;quot;];
+  document.querySelectorAll(&amp;quot;button, [role=button], a, span, i, div&amp;quot;).forEach(function (e) {
+    if (!vis(e) || e.children.length &amp;gt; 2) { return; }
+    var t = (e.innerText || &amp;quot;&amp;quot;).trim().toLowerCase();
+    if (t === &amp;quot;&amp;quot; || words.indexOf(t) &amp;lt; 0) { return; }
+    if (fixedAncestor(e)) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  document.querySelectorAll(&amp;quot;[class*=close], [class*=Close], [id*=close], [aria-label*=lose], [title*=lose], [title*=óng]&amp;quot;).forEach(function (e) {
+    if (!vis(e)) { return; }
+    var r = e.getBoundingClientRect();
+    if (r.width &amp;gt; 80 || r.height &amp;gt; 80) { return; }
+    if (fixedAncestor(e) || getComputedStyle(e).position === &amp;quot;absolute&amp;quot;) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  var W = window.innerWidth, H = window.innerHeight;
+  document.querySelectorAll(&amp;quot;body *&amp;quot;).forEach(function (e) {
+    var cs = getComputedStyle(e);
+    if (cs.position !== &amp;quot;fixed&amp;quot;) { return; }
+    var r = e.getBoundingClientRect();
+    var z = parseInt(cs.zIndex) || 0;
+    if (z &amp;gt;= 100 &amp;amp;&amp;amp; r.width &amp;gt;= W * 0.9 &amp;amp;&amp;amp; r.height &amp;gt;= H * 0.9 &amp;amp;&amp;amp; cs.display !== &amp;quot;none&amp;quot;) { e.style.setProperty(&amp;quot;display&amp;quot;, &amp;quot;none&amp;quot;, &amp;quot;important&amp;quot;); n++; }
+  });
+} catch (x) {}
+try { document.body.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); document.documentElement.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); } catch (x) {}
+return n;
+&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:29.322034600Z</date>
+  <millis>1796021009322</millis>
+  <nanos>34600</nanos>
+  <sequence>115</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;var n = document.querySelectorAll(&amp;quot;.product-info-container, .product-item, .product__link, div.product-info&amp;quot;).length;if (n === 0) { n = Array.from(document.querySelectorAll(&amp;quot;a[href$=&amp;apos;.html&amp;apos;]&amp;quot;)).filter(function (a) { return a.querySelector(&amp;quot;img&amp;quot;) &amp;amp;&amp;amp; !a.closest(&amp;quot;header,footer,nav&amp;quot;); }).length; } return n;&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:30.339159Z</date>
+  <millis>1796021010339</millis>
+  <nanos>159000</nanos>
+  <sequence>118</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Delayed 1 second(s)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.keyword.builtin.DelayKeyword.delay</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:30.395244300Z</date>
+  <millis>1796021010395</millis>
+  <nanos>244300</nanos>
+  <sequence>121</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Current window&amp;apos;s title is: &amp;apos;Kết quả tìm kiếm cho: &amp;quot;iPhone 15&amp;quot;&amp;apos;</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.GetWindowTitleKeyword.getWindowTitle</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:30.427790800Z</date>
+  <millis>1796021010427</millis>
+  <nanos>790800</nanos>
+  <sequence>123</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;return document.body.innerText&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:30.452403100Z</date>
+  <millis>1796021010452</millis>
+  <nanos>403100</nanos>
+  <sequence>124</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>OK</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:30.491965500Z</date>
+  <millis>1796021010491</millis>
+  <nanos>965500</nanos>
+  <sequence>127</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Current window&amp;apos;s url is: &amp;apos;https://cellphones.com.vn/catalogsearch/result?q=iPhone%2015&amp;apos;</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.GetUrlKeyword.getUrl</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:30.495963400Z</date>
+  <millis>1796021010495</millis>
+  <nanos>963400</nanos>
+  <sequence>128</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>OK</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:30.550576800Z</date>
+  <millis>1796021010550</millis>
+  <nanos>576800</nanos>
+  <sequence>130</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;var n = document.querySelectorAll(&amp;quot;.product-info-container, .product-item, .product__link, div.product-info&amp;quot;).length;if (n === 0) { n = Array.from(document.querySelectorAll(&amp;quot;a[href$=&amp;apos;.html&amp;apos;]&amp;quot;)).filter(function (a) { return a.querySelector(&amp;quot;img&amp;quot;) &amp;amp;&amp;amp; !a.closest(&amp;quot;header,footer,nav&amp;quot;); }).length; } return n;&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:30.552596700Z</date>
+  <millis>1796021010552</millis>
+  <nanos>596700</nanos>
+  <sequence>131</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>OK</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:30.569118800Z</date>
+  <millis>1796021010569</millis>
+  <nanos>118800</nanos>
+  <sequence>133</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;return document.body.innerText&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:30.575246700Z</date>
+  <millis>1796021010575</millis>
+  <nanos>246700</nanos>
+  <sequence>134</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>OK</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:31.221724300Z</date>
+  <millis>1796021011221</millis>
+  <nanos>724300</nanos>
+  <sequence>137</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Taking screenshot successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="attachment">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Evidence\SP01.png</property>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.TakeScreenshotKeyword.takeScreenshot</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:32.183129700Z</date>
+  <millis>1796021012183</millis>
+  <nanos>129700</nanos>
+  <sequence>140</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Browser is closed</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.CloseBrowserKeyword.closeBrowser</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:32.184142100Z</date>
+  <millis>1796021012184</millis>
+  <nanos>142100</nanos>
+  <sequence>141</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endKeyword</method>
+  <thread>1</thread>
+  <message>End action : SearchRunner.run(&amp;quot;SP01&amp;quot;, &amp;quot;iPhone 15&amp;quot;, &amp;quot;iphone 15&amp;quot;, &amp;quot;valid&amp;quot;)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:32.185163900Z</date>
+  <millis>1796021012185</millis>
+  <nanos>163900</nanos>
+  <sequence>142</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test Cases/Search/TC_Search_SP01</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:32.186177500Z</date>
+  <millis>1796021012186</millis>
+  <nanos>177500</nanos>
+  <sequence>143</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Search/TC_Search_SP01</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="executionBindingVariables">[]</property>
+  <property name="applitools">false</property>
+  <property name="executedKeywords">{
+  &quot;WebUI.waitForElementVisible&quot;: 1,
+  &quot;WebUI.takeScreenshot&quot;: 1,
+  &quot;WebUI.navigateToUrl&quot;: 1,
+  &quot;WebUI.getWindowTitle&quot;: 1,
+  &quot;WebUI.openBrowser&quot;: 1,
+  &quot;BuiltIn.delay&quot;: 3,
+  &quot;WebUI.closeBrowser&quot;: 1,
+  &quot;WebUI.maximizeWindow&quot;: 1,
+  &quot;WebUI.getUrl&quot;: 1,
+  &quot;WebUI.click&quot;: 1,
+  &quot;WebUI.waitForPageLoad&quot;: 2,
+  &quot;WebUI.sendKeys&quot;: 4,
+  &quot;WebUI.executeJavaScript&quot;: 10
+}</property>
+  <property name="keywordsUsage">{
+  &quot;web_ui&quot;: true,
+  &quot;web_service&quot;: false,
+  &quot;cucumber&quot;: false,
+  &quot;builtin&quot;: true,
+  &quot;mobile&quot;: false,
+  &quot;windows&quot;: false,
+  &quot;testng&quot;: false
+}</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:32.195526800Z</date>
+  <millis>1796021012195</millis>
+  <nanos>526800</nanos>
+  <sequence>144</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Search/TC_Search_SP02</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Search/TC_Search_SP02</property>
+  <property name="description">SP02: Tìm kiếm bằng cách click biểu tượng kính lúp</property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Search/TC_Search_SP02</property>
+  <property name="source">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Search\TC_Search_SP02.tc</property>
+  <property name="tag"></property>
+  <property name="isOptional">false</property>
+  <property name="uuid">9cafb550-4a53-482a-bfad-93307b329fdb</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:32.214503600Z</date>
+  <millis>1796021012214</millis>
+  <nanos>503600</nanos>
+  <sequence>146</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>executionBindingVariables = []</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="executionBindingVariables">[]</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:32.254718700Z</date>
+  <millis>1796021012254</millis>
+  <nanos>718700</nanos>
+  <sequence>147</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startKeyword</method>
+  <thread>1</thread>
+  <message>Start action : SearchRunner.run(&amp;quot;SP02&amp;quot;, &amp;quot;iPhone 15&amp;quot;, &amp;quot;iphone 15&amp;quot;, &amp;quot;valid_button&amp;quot;)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="startLine">7</property>
+  <property name="stepIndex">1</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:32.256716900Z</date>
+  <millis>1796021012256</millis>
+  <nanos>716900</nanos>
+  <sequence>148</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>=== SP02 | mode=valid_button | keyword=&amp;apos;iPhone 15&amp;apos; ===</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:32.260765900Z</date>
+  <millis>1796021012260</millis>
+  <nanos>765900</nanos>
+  <sequence>151</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Starting &amp;apos;Chrome&amp;apos; driver</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:32.261777600Z</date>
+  <millis>1796021012261</millis>
+  <nanos>777600</nanos>
+  <sequence>152</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>User set preference: [&amp;apos;prefs&amp;apos;, &amp;apos;{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}&amp;apos;]</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:32.262860400Z</date>
+  <millis>1796021012262</millis>
+  <nanos>860400</nanos>
+  <sequence>153</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>User set preference: [&amp;apos;args&amp;apos;, &amp;apos;[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]&amp;apos;]</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:32.262860400Z</date>
+  <millis>1796021012262</millis>
+  <nanos>860400</nanos>
+  <sequence>154</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>User set preference: [&amp;apos;excludeSwitches&amp;apos;, &amp;apos;[enable-automation]&amp;apos;]</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:32.267238600Z</date>
+  <millis>1796021012267</millis>
+  <nanos>238600</nanos>
+  <sequence>155</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Action delay is set to 0 milliseconds</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:34.170255200Z</date>
+  <millis>1796021014170</millis>
+  <nanos>255200</nanos>
+  <sequence>157</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>sessionId = b83b35f798fa138fed3a865f56d6fd9b</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="sessionId">b83b35f798fa138fed3a865f56d6fd9b</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:34.171568600Z</date>
+  <millis>1796021014171</millis>
+  <nanos>568600</nanos>
+  <sequence>158</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>browser = Chrome 158.0.8127.37</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="browser">Chrome 158.0.8127.37</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:34.172581800Z</date>
+  <millis>1796021014172</millis>
+  <nanos>581800</nanos>
+  <sequence>159</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>platform = Windows 11</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="platform">Windows 11</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:34.173582600Z</date>
+  <millis>1796021014173</millis>
+  <nanos>582600</nanos>
+  <sequence>160</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>seleniumVersion = 4.46.0</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="seleniumVersion">4.46.0</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:34.175581900Z</date>
+  <millis>1796021014175</millis>
+  <nanos>581900</nanos>
+  <sequence>161</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&amp;quot;&amp;quot;, isApplyToDesiredCapabilities=true }</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="proxyInformation">ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:34.213701Z</date>
+  <millis>1796021014213</millis>
+  <nanos>701000</nanos>
+  <sequence>162</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Browser is opened with url: &amp;apos;&amp;apos;</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.OpenBrowserKeyword.openBrowser</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:34.263161300Z</date>
+  <millis>1796021014263</millis>
+  <nanos>161300</nanos>
+  <sequence>163</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture
+  (Session info: chrome=158.0.8127.37)
+Build info: version: &amp;apos;4.46.0&amp;apos;, revision: &amp;apos;df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc&amp;apos;
+System info: os.name: &amp;apos;Windows 11&amp;apos;, os.arch: &amp;apos;amd64&amp;apos;, os.version: &amp;apos;10.0&amp;apos;, java.version: &amp;apos;21.0.12&amp;apos;
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [b83b35f798fa138fed3a865f56d6fd9b, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\10van\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51967}, goog:processID: 17104, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51967/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:28514/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b83b35f798fa138fed3a865f56d6fd9b</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:34.275682600Z</date>
+  <millis>1796021014275</millis>
+  <nanos>682600</nanos>
+  <sequence>164</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture
+  (Session info: chrome=158.0.8127.37)
+Build info: version: &amp;apos;4.46.0&amp;apos;, revision: &amp;apos;df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc&amp;apos;
+System info: os.name: &amp;apos;Windows 11&amp;apos;, os.arch: &amp;apos;amd64&amp;apos;, os.version: &amp;apos;10.0&amp;apos;, java.version: &amp;apos;21.0.12&amp;apos;
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [b83b35f798fa138fed3a865f56d6fd9b, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\10van\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51967}, goog:processID: 17104, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51967/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:28514/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b83b35f798fa138fed3a865f56d6fd9b</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:34.339187700Z</date>
+  <millis>1796021014339</millis>
+  <nanos>187700</nanos>
+  <sequence>167</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Current window maximized</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.MaximizeWindowKeyword.maximizeWindow</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:36.691964200Z</date>
+  <millis>1796021016691</millis>
+  <nanos>964200</nanos>
+  <sequence>171</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Navigate to &amp;apos;https://cellphones.com.vn/&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword.navigateToUrl</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:36.780940200Z</date>
+  <millis>1796021016780</millis>
+  <nanos>940200</nanos>
+  <sequence>175</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Wait for page load successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$runKeyword.call</property>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.logging.KeywordLogger$logPassed$0.call(Unknown Source)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword$_waitForPageLoad_closure1.doCall(WaitForPageLoadKeyword.groovy:94)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword$_waitForPageLoad_closure1.doCall(WaitForPageLoadKeyword.groovy)
+java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$runKeyword.call(Unknown Source)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword.waitForPageLoad(WaitForPageLoadKeyword.groovy:95)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword.execute(WaitForPageLoadKeyword.groovy:68)
+com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.waitForPageLoad(WebUiBuiltInKeywords.groovy:2559)
+com.cellphones.SearchKeywords.openHome(SearchKeywords.groovy:136)
+com.cellphones.SearchRunner.run(SearchRunner.groovy:28)
+TC_Search_SP02.run(TC_Search_SP02:7)
+</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:36.862298100Z</date>
+  <millis>1796021016862</millis>
+  <nanos>298100</nanos>
+  <sequence>177</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;
+var n = 0;
+function vis(e) { return e &amp;amp;&amp;amp; e.getClientRects().length &amp;gt; 0; }
+function fixedAncestor(e) {
+  for (var p = e; p &amp;amp;&amp;amp; p !== document.body; p = p.parentElement) {
+    var cs = getComputedStyle(p);
+    if (cs.position === &amp;quot;fixed&amp;quot; || cs.position === &amp;quot;sticky&amp;quot;) { return p; }
+  }
+  return null;
+}
+try { document.querySelectorAll(&amp;quot;button.cancel-button-top, #popup-close, .modal button.close, .btn-close, [aria-label=Close], [aria-label=close], [aria-label=Đóng], .close-popup, .popup-close, .btn-close-popup, .modal-close, .close-button, .close-btn, button.close, .swal2-close, .swal2-cancel&amp;quot;).forEach(function (e) { if (vis(e)) { e.click(); n++; } }); } catch (x) {}
+try {
+  var words = [&amp;quot;đóng&amp;quot;, &amp;quot;bỏ qua&amp;quot;, &amp;quot;để sau&amp;quot;, &amp;quot;không, cảm ơn&amp;quot;, &amp;quot;không cảm ơn&amp;quot;, &amp;quot;từ chối&amp;quot;, &amp;quot;no thanks&amp;quot;, &amp;quot;close&amp;quot;, &amp;quot;×&amp;quot;, &amp;quot;✕&amp;quot;, &amp;quot;x&amp;quot;];
+  document.querySelectorAll(&amp;quot;button, [role=button], a, span, i, div&amp;quot;).forEach(function (e) {
+    if (!vis(e) || e.children.length &amp;gt; 2) { return; }
+    var t = (e.innerText || &amp;quot;&amp;quot;).trim().toLowerCase();
+    if (t === &amp;quot;&amp;quot; || words.indexOf(t) &amp;lt; 0) { return; }
+    if (fixedAncestor(e)) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  document.querySelectorAll(&amp;quot;[class*=close], [class*=Close], [id*=close], [aria-label*=lose], [title*=lose], [title*=óng]&amp;quot;).forEach(function (e) {
+    if (!vis(e)) { return; }
+    var r = e.getBoundingClientRect();
+    if (r.width &amp;gt; 80 || r.height &amp;gt; 80) { return; }
+    if (fixedAncestor(e) || getComputedStyle(e).position === &amp;quot;absolute&amp;quot;) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  var W = window.innerWidth, H = window.innerHeight;
+  document.querySelectorAll(&amp;quot;body *&amp;quot;).forEach(function (e) {
+    var cs = getComputedStyle(e);
+    if (cs.position !== &amp;quot;fixed&amp;quot;) { return; }
+    var r = e.getBoundingClientRect();
+    var z = parseInt(cs.zIndex) || 0;
+    if (z &amp;gt;= 100 &amp;amp;&amp;amp; r.width &amp;gt;= W * 0.9 &amp;amp;&amp;amp; r.height &amp;gt;= H * 0.9 &amp;amp;&amp;amp; cs.display !== &amp;quot;none&amp;quot;) { e.style.setProperty(&amp;quot;display&amp;quot;, &amp;quot;none&amp;quot;, &amp;quot;important&amp;quot;); n++; }
+  });
+} catch (x) {}
+try { document.body.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); document.documentElement.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); } catch (x) {}
+return n;
+&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:37.658625700Z</date>
+  <millis>1796021017658</millis>
+  <nanos>625700</nanos>
+  <sequence>179</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;
+var n = 0;
+function vis(e) { return e &amp;amp;&amp;amp; e.getClientRects().length &amp;gt; 0; }
+function fixedAncestor(e) {
+  for (var p = e; p &amp;amp;&amp;amp; p !== document.body; p = p.parentElement) {
+    var cs = getComputedStyle(p);
+    if (cs.position === &amp;quot;fixed&amp;quot; || cs.position === &amp;quot;sticky&amp;quot;) { return p; }
+  }
+  return null;
+}
+try { document.querySelectorAll(&amp;quot;button.cancel-button-top, #popup-close, .modal button.close, .btn-close, [aria-label=Close], [aria-label=close], [aria-label=Đóng], .close-popup, .popup-close, .btn-close-popup, .modal-close, .close-button, .close-btn, button.close, .swal2-close, .swal2-cancel&amp;quot;).forEach(function (e) { if (vis(e)) { e.click(); n++; } }); } catch (x) {}
+try {
+  var words = [&amp;quot;đóng&amp;quot;, &amp;quot;bỏ qua&amp;quot;, &amp;quot;để sau&amp;quot;, &amp;quot;không, cảm ơn&amp;quot;, &amp;quot;không cảm ơn&amp;quot;, &amp;quot;từ chối&amp;quot;, &amp;quot;no thanks&amp;quot;, &amp;quot;close&amp;quot;, &amp;quot;×&amp;quot;, &amp;quot;✕&amp;quot;, &amp;quot;x&amp;quot;];
+  document.querySelectorAll(&amp;quot;button, [role=button], a, span, i, div&amp;quot;).forEach(function (e) {
+    if (!vis(e) || e.children.length &amp;gt; 2) { return; }
+    var t = (e.innerText || &amp;quot;&amp;quot;).trim().toLowerCase();
+    if (t === &amp;quot;&amp;quot; || words.indexOf(t) &amp;lt; 0) { return; }
+    if (fixedAncestor(e)) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  document.querySelectorAll(&amp;quot;[class*=close], [class*=Close], [id*=close], [aria-label*=lose], [title*=lose], [title*=óng]&amp;quot;).forEach(function (e) {
+    if (!vis(e)) { return; }
+    var r = e.getBoundingClientRect();
+    if (r.width &amp;gt; 80 || r.height &amp;gt; 80) { return; }
+    if (fixedAncestor(e) || getComputedStyle(e).position === &amp;quot;absolute&amp;quot;) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  var W = window.innerWidth, H = window.innerHeight;
+  document.querySelectorAll(&amp;quot;body *&amp;quot;).forEach(function (e) {
+    var cs = getComputedStyle(e);
+    if (cs.position !== &amp;quot;fixed&amp;quot;) { return; }
+    var r = e.getBoundingClientRect();
+    var z = parseInt(cs.zIndex) || 0;
+    if (z &amp;gt;= 100 &amp;amp;&amp;amp; r.width &amp;gt;= W * 0.9 &amp;amp;&amp;amp; r.height &amp;gt;= H * 0.9 &amp;amp;&amp;amp; cs.display !== &amp;quot;none&amp;quot;) { e.style.setProperty(&amp;quot;display&amp;quot;, &amp;quot;none&amp;quot;, &amp;quot;important&amp;quot;); n++; }
+  });
+} catch (x) {}
+try { document.body.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); document.documentElement.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); } catch (x) {}
+return n;
+&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:39.382695700Z</date>
+  <millis>1796021019382</millis>
+  <nanos>695700</nanos>
+  <sequence>182</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Delayed 1 second(s)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.keyword.builtin.DelayKeyword.delay</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:44.930278200Z</date>
+  <millis>1796021024930</millis>
+  <nanos>278200</nanos>
+  <sequence>188</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Object &amp;apos;css_2113860683&amp;apos; is visible</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout</property>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.logging.KeywordLogger$logPassed$0.call(Unknown Source)
+com.kms.katalon.core.webui.keyword.builtin.WaitForElementVisibleKeyword$_waitForElementVisible_closure1.doCall(WaitForElementVisibleKeyword.groovy:86)
+java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure2.doCall(WebUIKeywordMain.groovy:155)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure2.call(WebUIKeywordMain.groovy)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:152)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$runKeywordUntilTimeout$0.call(Unknown Source)
+com.kms.katalon.core.webui.keyword.builtin.WaitForElementVisibleKeyword.waitForElementVisible(WaitForElementVisibleKeyword.groovy:101)
+com.kms.katalon.core.webui.keyword.builtin.WaitForElementVisibleKeyword.execute(WaitForElementVisibleKeyword.groovy:69)
+com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.waitForElementVisible(WebUiBuiltInKeywords.groovy:515)
+com.cellphones.SearchKeywords.search(SearchKeywords.groovy:144)
+com.cellphones.SearchRunner.run(SearchRunner.groovy:40)
+TC_Search_SP02.run(TC_Search_SP02:7)
+</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:46.842937900Z</date>
+  <millis>1796021026842</millis>
+  <nanos>937900</nanos>
+  <sequence>198</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Object: &amp;apos;css_2113860683&amp;apos; is clicked on</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout</property>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:66)
+java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+com.cellphones.SearchKeywords.search(SearchKeywords.groovy:145)
+com.cellphones.SearchRunner.run(SearchRunner.groovy:40)
+TC_Search_SP02.run(TC_Search_SP02:7)
+</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:47.877556800Z</date>
+  <millis>1796021027877</millis>
+  <nanos>556800</nanos>
+  <sequence>207</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Keys &amp;apos;CONTROL + a&amp;apos; sent to object: &amp;apos;css_2113860683&amp;apos;</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout</property>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.webui.keyword.builtin.SendKeysKeyword$_sendKeys_closure1.doCall(SendKeysKeyword.groovy:65)
+java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+com.kms.katalon.core.webui.keyword.builtin.SendKeysKeyword.sendKeys(SendKeysKeyword.groovy:71)
+com.kms.katalon.core.webui.keyword.builtin.SendKeysKeyword.execute(SendKeysKeyword.groovy:41)
+com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.sendKeys(WebUiBuiltInKeywords.groovy:966)
+com.cellphones.SearchKeywords.search(SearchKeywords.groovy:146)
+com.cellphones.SearchRunner.run(SearchRunner.groovy:40)
+TC_Search_SP02.run(TC_Search_SP02:7)
+</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:48.847151200Z</date>
+  <millis>1796021028847</millis>
+  <nanos>151200</nanos>
+  <sequence>216</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Keys &amp;apos;DELETE + &amp;apos; sent to object: &amp;apos;css_2113860683&amp;apos;</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout</property>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.webui.keyword.builtin.SendKeysKeyword$_sendKeys_closure1.doCall(SendKeysKeyword.groovy:65)
+java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+com.kms.katalon.core.webui.keyword.builtin.SendKeysKeyword.sendKeys(SendKeysKeyword.groovy:71)
+com.kms.katalon.core.webui.keyword.builtin.SendKeysKeyword.execute(SendKeysKeyword.groovy:41)
+com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.sendKeys(WebUiBuiltInKeywords.groovy:966)
+com.cellphones.SearchKeywords.search(SearchKeywords.groovy:147)
+com.cellphones.SearchRunner.run(SearchRunner.groovy:40)
+TC_Search_SP02.run(TC_Search_SP02:7)
+</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:49.684406800Z</date>
+  <millis>1796021029684</millis>
+  <nanos>406800</nanos>
+  <sequence>225</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Keys &amp;apos;iPhone 15&amp;apos; sent to object: &amp;apos;css_2113860683&amp;apos;</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout</property>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.webui.keyword.builtin.SendKeysKeyword$_sendKeys_closure1.doCall(SendKeysKeyword.groovy:65)
+java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+com.kms.katalon.core.webui.keyword.builtin.SendKeysKeyword.sendKeys(SendKeysKeyword.groovy:71)
+com.kms.katalon.core.webui.keyword.builtin.SendKeysKeyword.execute(SendKeysKeyword.groovy:41)
+com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.sendKeys(WebUiBuiltInKeywords.groovy:966)
+com.cellphones.SearchKeywords.search(SearchKeywords.groovy:149)
+com.cellphones.SearchRunner.run(SearchRunner.groovy:40)
+TC_Search_SP02.run(TC_Search_SP02:7)
+</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:50.694812500Z</date>
+  <millis>1796021030694</millis>
+  <nanos>812500</nanos>
+  <sequence>228</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Delayed 1 second(s)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.keyword.builtin.DelayKeyword.delay</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:50.920302800Z</date>
+  <millis>1796021030920</millis>
+  <nanos>302800</nanos>
+  <sequence>230</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;var i = document.querySelector(&amp;quot;input#inp-search, input[placeholder*=&amp;apos;Bạn muốn mua gì&amp;apos;], input[type=&amp;apos;search&amp;apos;], input[name=&amp;apos;search&amp;apos;], input[name=&amp;apos;q&amp;apos;]&amp;quot;); if (!i) { return false; }var scopes = [i.closest(&amp;quot;form&amp;quot;), i.parentElement, i.parentElement ? i.parentElement.parentElement : null];var sel = &amp;quot;button, [type=submit], [role=button], .btn-search, .search-btn, svg, i, img&amp;quot;;for (var s = 0; s &amp;lt; scopes.length; s++) { if (!scopes[s]) { continue; } var list = scopes[s].querySelectorAll(sel); for (var k = 0; k &amp;lt; list.length; k++) {  var e = list[k];  if (e !== i &amp;amp;&amp;amp; e.getClientRects().length &amp;gt; 0 &amp;amp;&amp;amp; !e.matches(&amp;quot;[type=reset], .btn-clear, .clear&amp;quot;)) {   if (typeof e.click === &amp;quot;function&amp;quot;) { e.click(); } else { e.dispatchEvent(new MouseEvent(&amp;quot;click&amp;quot;, {bubbles: true, cancelable: true})); }   return true;  } }}return false;&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:50.923804Z</date>
+  <millis>1796021030923</millis>
+  <nanos>804000</nanos>
+  <sequence>231</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>OK</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:50.985982Z</date>
+  <millis>1796021030985</millis>
+  <nanos>982000</nanos>
+  <sequence>235</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Wait for page load successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$runKeyword.call</property>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.logging.KeywordLogger$logPassed$0.call(Unknown Source)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword$_waitForPageLoad_closure1.doCall(WaitForPageLoadKeyword.groovy:94)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword$_waitForPageLoad_closure1.doCall(WaitForPageLoadKeyword.groovy)
+java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$runKeyword.call(Unknown Source)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword.waitForPageLoad(WaitForPageLoadKeyword.groovy:95)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword.execute(WaitForPageLoadKeyword.groovy:68)
+com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.waitForPageLoad(WebUiBuiltInKeywords.groovy:2559)
+com.cellphones.SearchKeywords.search(SearchKeywords.groovy:157)
+com.cellphones.SearchRunner.run(SearchRunner.groovy:40)
+TC_Search_SP02.run(TC_Search_SP02:7)
+</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:51.167641500Z</date>
+  <millis>1796021031167</millis>
+  <nanos>641500</nanos>
+  <sequence>237</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;
+var n = 0;
+function vis(e) { return e &amp;amp;&amp;amp; e.getClientRects().length &amp;gt; 0; }
+function fixedAncestor(e) {
+  for (var p = e; p &amp;amp;&amp;amp; p !== document.body; p = p.parentElement) {
+    var cs = getComputedStyle(p);
+    if (cs.position === &amp;quot;fixed&amp;quot; || cs.position === &amp;quot;sticky&amp;quot;) { return p; }
+  }
+  return null;
+}
+try { document.querySelectorAll(&amp;quot;button.cancel-button-top, #popup-close, .modal button.close, .btn-close, [aria-label=Close], [aria-label=close], [aria-label=Đóng], .close-popup, .popup-close, .btn-close-popup, .modal-close, .close-button, .close-btn, button.close, .swal2-close, .swal2-cancel&amp;quot;).forEach(function (e) { if (vis(e)) { e.click(); n++; } }); } catch (x) {}
+try {
+  var words = [&amp;quot;đóng&amp;quot;, &amp;quot;bỏ qua&amp;quot;, &amp;quot;để sau&amp;quot;, &amp;quot;không, cảm ơn&amp;quot;, &amp;quot;không cảm ơn&amp;quot;, &amp;quot;từ chối&amp;quot;, &amp;quot;no thanks&amp;quot;, &amp;quot;close&amp;quot;, &amp;quot;×&amp;quot;, &amp;quot;✕&amp;quot;, &amp;quot;x&amp;quot;];
+  document.querySelectorAll(&amp;quot;button, [role=button], a, span, i, div&amp;quot;).forEach(function (e) {
+    if (!vis(e) || e.children.length &amp;gt; 2) { return; }
+    var t = (e.innerText || &amp;quot;&amp;quot;).trim().toLowerCase();
+    if (t === &amp;quot;&amp;quot; || words.indexOf(t) &amp;lt; 0) { return; }
+    if (fixedAncestor(e)) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  document.querySelectorAll(&amp;quot;[class*=close], [class*=Close], [id*=close], [aria-label*=lose], [title*=lose], [title*=óng]&amp;quot;).forEach(function (e) {
+    if (!vis(e)) { return; }
+    var r = e.getBoundingClientRect();
+    if (r.width &amp;gt; 80 || r.height &amp;gt; 80) { return; }
+    if (fixedAncestor(e) || getComputedStyle(e).position === &amp;quot;absolute&amp;quot;) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  var W = window.innerWidth, H = window.innerHeight;
+  document.querySelectorAll(&amp;quot;body *&amp;quot;).forEach(function (e) {
+    var cs = getComputedStyle(e);
+    if (cs.position !== &amp;quot;fixed&amp;quot;) { return; }
+    var r = e.getBoundingClientRect();
+    var z = parseInt(cs.zIndex) || 0;
+    if (z &amp;gt;= 100 &amp;amp;&amp;amp; r.width &amp;gt;= W * 0.9 &amp;amp;&amp;amp; r.height &amp;gt;= H * 0.9 &amp;amp;&amp;amp; cs.display !== &amp;quot;none&amp;quot;) { e.style.setProperty(&amp;quot;display&amp;quot;, &amp;quot;none&amp;quot;, &amp;quot;important&amp;quot;); n++; }
+  });
+} catch (x) {}
+try { document.body.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); document.documentElement.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); } catch (x) {}
+return n;
+&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:51.975551700Z</date>
+  <millis>1796021031975</millis>
+  <nanos>551700</nanos>
+  <sequence>239</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;
+var n = 0;
+function vis(e) { return e &amp;amp;&amp;amp; e.getClientRects().length &amp;gt; 0; }
+function fixedAncestor(e) {
+  for (var p = e; p &amp;amp;&amp;amp; p !== document.body; p = p.parentElement) {
+    var cs = getComputedStyle(p);
+    if (cs.position === &amp;quot;fixed&amp;quot; || cs.position === &amp;quot;sticky&amp;quot;) { return p; }
+  }
+  return null;
+}
+try { document.querySelectorAll(&amp;quot;button.cancel-button-top, #popup-close, .modal button.close, .btn-close, [aria-label=Close], [aria-label=close], [aria-label=Đóng], .close-popup, .popup-close, .btn-close-popup, .modal-close, .close-button, .close-btn, button.close, .swal2-close, .swal2-cancel&amp;quot;).forEach(function (e) { if (vis(e)) { e.click(); n++; } }); } catch (x) {}
+try {
+  var words = [&amp;quot;đóng&amp;quot;, &amp;quot;bỏ qua&amp;quot;, &amp;quot;để sau&amp;quot;, &amp;quot;không, cảm ơn&amp;quot;, &amp;quot;không cảm ơn&amp;quot;, &amp;quot;từ chối&amp;quot;, &amp;quot;no thanks&amp;quot;, &amp;quot;close&amp;quot;, &amp;quot;×&amp;quot;, &amp;quot;✕&amp;quot;, &amp;quot;x&amp;quot;];
+  document.querySelectorAll(&amp;quot;button, [role=button], a, span, i, div&amp;quot;).forEach(function (e) {
+    if (!vis(e) || e.children.length &amp;gt; 2) { return; }
+    var t = (e.innerText || &amp;quot;&amp;quot;).trim().toLowerCase();
+    if (t === &amp;quot;&amp;quot; || words.indexOf(t) &amp;lt; 0) { return; }
+    if (fixedAncestor(e)) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  document.querySelectorAll(&amp;quot;[class*=close], [class*=Close], [id*=close], [aria-label*=lose], [title*=lose], [title*=óng]&amp;quot;).forEach(function (e) {
+    if (!vis(e)) { return; }
+    var r = e.getBoundingClientRect();
+    if (r.width &amp;gt; 80 || r.height &amp;gt; 80) { return; }
+    if (fixedAncestor(e) || getComputedStyle(e).position === &amp;quot;absolute&amp;quot;) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  var W = window.innerWidth, H = window.innerHeight;
+  document.querySelectorAll(&amp;quot;body *&amp;quot;).forEach(function (e) {
+    var cs = getComputedStyle(e);
+    if (cs.position !== &amp;quot;fixed&amp;quot;) { return; }
+    var r = e.getBoundingClientRect();
+    var z = parseInt(cs.zIndex) || 0;
+    if (z &amp;gt;= 100 &amp;amp;&amp;amp; r.width &amp;gt;= W * 0.9 &amp;amp;&amp;amp; r.height &amp;gt;= H * 0.9 &amp;amp;&amp;amp; cs.display !== &amp;quot;none&amp;quot;) { e.style.setProperty(&amp;quot;display&amp;quot;, &amp;quot;none&amp;quot;, &amp;quot;important&amp;quot;); n++; }
+  });
+} catch (x) {}
+try { document.body.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); document.documentElement.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); } catch (x) {}
+return n;
+&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:52.759895500Z</date>
+  <millis>1796021032759</millis>
+  <nanos>895500</nanos>
+  <sequence>241</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;
+var n = 0;
+function vis(e) { return e &amp;amp;&amp;amp; e.getClientRects().length &amp;gt; 0; }
+function fixedAncestor(e) {
+  for (var p = e; p &amp;amp;&amp;amp; p !== document.body; p = p.parentElement) {
+    var cs = getComputedStyle(p);
+    if (cs.position === &amp;quot;fixed&amp;quot; || cs.position === &amp;quot;sticky&amp;quot;) { return p; }
+  }
+  return null;
+}
+try { document.querySelectorAll(&amp;quot;button.cancel-button-top, #popup-close, .modal button.close, .btn-close, [aria-label=Close], [aria-label=close], [aria-label=Đóng], .close-popup, .popup-close, .btn-close-popup, .modal-close, .close-button, .close-btn, button.close, .swal2-close, .swal2-cancel&amp;quot;).forEach(function (e) { if (vis(e)) { e.click(); n++; } }); } catch (x) {}
+try {
+  var words = [&amp;quot;đóng&amp;quot;, &amp;quot;bỏ qua&amp;quot;, &amp;quot;để sau&amp;quot;, &amp;quot;không, cảm ơn&amp;quot;, &amp;quot;không cảm ơn&amp;quot;, &amp;quot;từ chối&amp;quot;, &amp;quot;no thanks&amp;quot;, &amp;quot;close&amp;quot;, &amp;quot;×&amp;quot;, &amp;quot;✕&amp;quot;, &amp;quot;x&amp;quot;];
+  document.querySelectorAll(&amp;quot;button, [role=button], a, span, i, div&amp;quot;).forEach(function (e) {
+    if (!vis(e) || e.children.length &amp;gt; 2) { return; }
+    var t = (e.innerText || &amp;quot;&amp;quot;).trim().toLowerCase();
+    if (t === &amp;quot;&amp;quot; || words.indexOf(t) &amp;lt; 0) { return; }
+    if (fixedAncestor(e)) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  document.querySelectorAll(&amp;quot;[class*=close], [class*=Close], [id*=close], [aria-label*=lose], [title*=lose], [title*=óng]&amp;quot;).forEach(function (e) {
+    if (!vis(e)) { return; }
+    var r = e.getBoundingClientRect();
+    if (r.width &amp;gt; 80 || r.height &amp;gt; 80) { return; }
+    if (fixedAncestor(e) || getComputedStyle(e).position === &amp;quot;absolute&amp;quot;) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  var W = window.innerWidth, H = window.innerHeight;
+  document.querySelectorAll(&amp;quot;body *&amp;quot;).forEach(function (e) {
+    var cs = getComputedStyle(e);
+    if (cs.position !== &amp;quot;fixed&amp;quot;) { return; }
+    var r = e.getBoundingClientRect();
+    var z = parseInt(cs.zIndex) || 0;
+    if (z &amp;gt;= 100 &amp;amp;&amp;amp; r.width &amp;gt;= W * 0.9 &amp;amp;&amp;amp; r.height &amp;gt;= H * 0.9 &amp;amp;&amp;amp; cs.display !== &amp;quot;none&amp;quot;) { e.style.setProperty(&amp;quot;display&amp;quot;, &amp;quot;none&amp;quot;, &amp;quot;important&amp;quot;); n++; }
+  });
+} catch (x) {}
+try { document.body.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); document.documentElement.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); } catch (x) {}
+return n;
+&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:53.528182400Z</date>
+  <millis>1796021033528</millis>
+  <nanos>182400</nanos>
+  <sequence>243</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;var n = document.querySelectorAll(&amp;quot;.product-info-container, .product-item, .product__link, div.product-info&amp;quot;).length;if (n === 0) { n = Array.from(document.querySelectorAll(&amp;quot;a[href$=&amp;apos;.html&amp;apos;]&amp;quot;)).filter(function (a) { return a.querySelector(&amp;quot;img&amp;quot;) &amp;amp;&amp;amp; !a.closest(&amp;quot;header,footer,nav&amp;quot;); }).length; } return n;&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:54.541113100Z</date>
+  <millis>1796021034541</millis>
+  <nanos>113100</nanos>
+  <sequence>246</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Delayed 1 second(s)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.keyword.builtin.DelayKeyword.delay</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:54.597172600Z</date>
+  <millis>1796021034597</millis>
+  <nanos>172600</nanos>
+  <sequence>249</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Current window&amp;apos;s title is: &amp;apos;CellphoneS - Điện thoại, laptop, tablet, phụ kiện chính hãng&amp;apos;</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.GetWindowTitleKeyword.getWindowTitle</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:54.658220Z</date>
+  <millis>1796021034658</millis>
+  <nanos>220000</nanos>
+  <sequence>251</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;return document.body.innerText&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:54.664737700Z</date>
+  <millis>1796021034664</millis>
+  <nanos>737700</nanos>
+  <sequence>252</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>OK</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:54.730213300Z</date>
+  <millis>1796021034730</millis>
+  <nanos>213300</nanos>
+  <sequence>255</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Current window&amp;apos;s url is: &amp;apos;https://cellphones.com.vn/?version=2&amp;apos;</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.GetUrlKeyword.getUrl</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:54.732213400Z</date>
+  <millis>1796021034732</millis>
+  <nanos>213400</nanos>
+  <sequence>256</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>OK</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:54.862580500Z</date>
+  <millis>1796021034862</millis>
+  <nanos>580500</nanos>
+  <sequence>258</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;var n = document.querySelectorAll(&amp;quot;.product-info-container, .product-item, .product__link, div.product-info&amp;quot;).length;if (n === 0) { n = Array.from(document.querySelectorAll(&amp;quot;a[href$=&amp;apos;.html&amp;apos;]&amp;quot;)).filter(function (a) { return a.querySelector(&amp;quot;img&amp;quot;) &amp;amp;&amp;amp; !a.closest(&amp;quot;header,footer,nav&amp;quot;); }).length; } return n;&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:54.865114400Z</date>
+  <millis>1796021034865</millis>
+  <nanos>114400</nanos>
+  <sequence>259</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>OK</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:54.939164300Z</date>
+  <millis>1796021034939</millis>
+  <nanos>164300</nanos>
+  <sequence>261</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;return document.body.innerText&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:54.944671900Z</date>
+  <millis>1796021034944</millis>
+  <nanos>671900</nanos>
+  <sequence>262</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>OK</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:55.794159300Z</date>
+  <millis>1796021035794</millis>
+  <nanos>159300</nanos>
+  <sequence>265</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Taking screenshot successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="attachment">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Evidence\SP02.png</property>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.TakeScreenshotKeyword.takeScreenshot</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:56.551863200Z</date>
+  <millis>1796021036551</millis>
+  <nanos>863200</nanos>
+  <sequence>268</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Browser is closed</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.CloseBrowserKeyword.closeBrowser</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:56.551863200Z</date>
+  <millis>1796021036551</millis>
+  <nanos>863200</nanos>
+  <sequence>269</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endKeyword</method>
+  <thread>1</thread>
+  <message>End action : SearchRunner.run(&amp;quot;SP02&amp;quot;, &amp;quot;iPhone 15&amp;quot;, &amp;quot;iphone 15&amp;quot;, &amp;quot;valid_button&amp;quot;)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:56.552864200Z</date>
+  <millis>1796021036552</millis>
+  <nanos>864200</nanos>
+  <sequence>270</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test Cases/Search/TC_Search_SP02</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:56.554373900Z</date>
+  <millis>1796021036554</millis>
+  <nanos>373900</nanos>
+  <sequence>271</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Search/TC_Search_SP02</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="executionBindingVariables">[]</property>
+  <property name="applitools">false</property>
+  <property name="executedKeywords">{
+  &quot;WebUI.waitForElementVisible&quot;: 1,
+  &quot;WebUI.takeScreenshot&quot;: 1,
+  &quot;WebUI.navigateToUrl&quot;: 1,
+  &quot;WebUI.getWindowTitle&quot;: 1,
+  &quot;WebUI.openBrowser&quot;: 1,
+  &quot;BuiltIn.delay&quot;: 3,
+  &quot;WebUI.closeBrowser&quot;: 1,
+  &quot;WebUI.maximizeWindow&quot;: 1,
+  &quot;WebUI.getUrl&quot;: 1,
+  &quot;WebUI.click&quot;: 1,
+  &quot;WebUI.waitForPageLoad&quot;: 2,
+  &quot;WebUI.sendKeys&quot;: 3,
+  &quot;WebUI.executeJavaScript&quot;: 10
+}</property>
+  <property name="keywordsUsage">{
+  &quot;web_ui&quot;: true,
+  &quot;web_service&quot;: false,
+  &quot;cucumber&quot;: false,
+  &quot;builtin&quot;: true,
+  &quot;mobile&quot;: false,
+  &quot;windows&quot;: false,
+  &quot;testng&quot;: false
+}</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:56.559394700Z</date>
+  <millis>1796021036559</millis>
+  <nanos>394700</nanos>
+  <sequence>272</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Search/TC_Search_SP03</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Search/TC_Search_SP03</property>
+  <property name="description">SP03: Tìm kiếm theo tên hãng</property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Search/TC_Search_SP03</property>
+  <property name="source">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Search\TC_Search_SP03.tc</property>
+  <property name="tag"></property>
+  <property name="isOptional">false</property>
+  <property name="uuid">685aec70-e6d5-47d4-9c12-c8ea7daaaae9</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:56.569900300Z</date>
+  <millis>1796021036569</millis>
+  <nanos>900300</nanos>
+  <sequence>274</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>executionBindingVariables = []</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="executionBindingVariables">[]</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:56.602568600Z</date>
+  <millis>1796021036602</millis>
+  <nanos>568600</nanos>
+  <sequence>275</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startKeyword</method>
+  <thread>1</thread>
+  <message>Start action : SearchRunner.run(&amp;quot;SP03&amp;quot;, &amp;quot;Samsung&amp;quot;, &amp;quot;samsung&amp;quot;, &amp;quot;valid&amp;quot;)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="startLine">7</property>
+  <property name="stepIndex">1</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:56.604075700Z</date>
+  <millis>1796021036604</millis>
+  <nanos>75700</nanos>
+  <sequence>276</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>=== SP03 | mode=valid | keyword=&amp;apos;Samsung&amp;apos; ===</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:56.606097400Z</date>
+  <millis>1796021036606</millis>
+  <nanos>97400</nanos>
+  <sequence>279</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Starting &amp;apos;Chrome&amp;apos; driver</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:56.607095800Z</date>
+  <millis>1796021036607</millis>
+  <nanos>95800</nanos>
+  <sequence>280</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>User set preference: [&amp;apos;prefs&amp;apos;, &amp;apos;{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}&amp;apos;]</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:56.608096500Z</date>
+  <millis>1796021036608</millis>
+  <nanos>96500</nanos>
+  <sequence>281</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>User set preference: [&amp;apos;args&amp;apos;, &amp;apos;[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]&amp;apos;]</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:56.609095200Z</date>
+  <millis>1796021036609</millis>
+  <nanos>95200</nanos>
+  <sequence>282</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>User set preference: [&amp;apos;excludeSwitches&amp;apos;, &amp;apos;[enable-automation]&amp;apos;]</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:56.611097100Z</date>
+  <millis>1796021036611</millis>
+  <nanos>97100</nanos>
+  <sequence>283</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Action delay is set to 0 milliseconds</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:58.633073200Z</date>
+  <millis>1796021038633</millis>
+  <nanos>73200</nanos>
+  <sequence>285</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>sessionId = 595b1e6496f02ea8aab6f9729fe7dbd5</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="sessionId">595b1e6496f02ea8aab6f9729fe7dbd5</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:58.635602300Z</date>
+  <millis>1796021038635</millis>
+  <nanos>602300</nanos>
+  <sequence>286</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>browser = Chrome 158.0.8127.37</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="browser">Chrome 158.0.8127.37</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:58.637616500Z</date>
+  <millis>1796021038637</millis>
+  <nanos>616500</nanos>
+  <sequence>287</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>platform = Windows 11</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="platform">Windows 11</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:58.638617800Z</date>
+  <millis>1796021038638</millis>
+  <nanos>617800</nanos>
+  <sequence>288</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>seleniumVersion = 4.46.0</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="seleniumVersion">4.46.0</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:58.639617900Z</date>
+  <millis>1796021038639</millis>
+  <nanos>617900</nanos>
+  <sequence>289</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&amp;quot;&amp;quot;, isApplyToDesiredCapabilities=true }</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="proxyInformation">ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }</property>
+</record>
+<record>
+  <date>2026-11-30T06:43:58.671219300Z</date>
+  <millis>1796021038671</millis>
+  <nanos>219300</nanos>
+  <sequence>290</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Browser is opened with url: &amp;apos;&amp;apos;</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.OpenBrowserKeyword.openBrowser</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:43:58.733922400Z</date>
+  <millis>1796021038733</millis>
+  <nanos>922400</nanos>
+  <sequence>291</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture
+  (Session info: chrome=158.0.8127.37)
+Build info: version: &amp;apos;4.46.0&amp;apos;, revision: &amp;apos;df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc&amp;apos;
+System info: os.name: &amp;apos;Windows 11&amp;apos;, os.arch: &amp;apos;amd64&amp;apos;, os.version: &amp;apos;10.0&amp;apos;, java.version: &amp;apos;21.0.12&amp;apos;
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [595b1e6496f02ea8aab6f9729fe7dbd5, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\10van\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53021}, goog:processID: 22520, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53021/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:48014/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 595b1e6496f02ea8aab6f9729fe7dbd5</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:58.746126Z</date>
+  <millis>1796021038746</millis>
+  <nanos>126000</nanos>
+  <sequence>292</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture
+  (Session info: chrome=158.0.8127.37)
+Build info: version: &amp;apos;4.46.0&amp;apos;, revision: &amp;apos;df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc&amp;apos;
+System info: os.name: &amp;apos;Windows 11&amp;apos;, os.arch: &amp;apos;amd64&amp;apos;, os.version: &amp;apos;10.0&amp;apos;, java.version: &amp;apos;21.0.12&amp;apos;
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [595b1e6496f02ea8aab6f9729fe7dbd5, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\10van\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53021}, goog:processID: 22520, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53021/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:48014/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 595b1e6496f02ea8aab6f9729fe7dbd5</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-11-30T06:43:58.793977300Z</date>
+  <millis>1796021038793</millis>
+  <nanos>977300</nanos>
+  <sequence>295</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Current window maximized</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.MaximizeWindowKeyword.maximizeWindow</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:44:00.164495300Z</date>
+  <millis>1796021040164</millis>
+  <nanos>495300</nanos>
+  <sequence>299</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Navigate to &amp;apos;https://cellphones.com.vn/&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword.navigateToUrl</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:44:00.235317500Z</date>
+  <millis>1796021040235</millis>
+  <nanos>317500</nanos>
+  <sequence>303</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Wait for page load successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$runKeyword.call</property>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.logging.KeywordLogger$logPassed$0.call(Unknown Source)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword$_waitForPageLoad_closure1.doCall(WaitForPageLoadKeyword.groovy:94)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword$_waitForPageLoad_closure1.doCall(WaitForPageLoadKeyword.groovy)
+java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$runKeyword.call(Unknown Source)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword.waitForPageLoad(WaitForPageLoadKeyword.groovy:95)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword.execute(WaitForPageLoadKeyword.groovy:68)
+com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.waitForPageLoad(WebUiBuiltInKeywords.groovy:2559)
+com.cellphones.SearchKeywords.openHome(SearchKeywords.groovy:136)
+com.cellphones.SearchRunner.run(SearchRunner.groovy:28)
+TC_Search_SP03.run(TC_Search_SP03:7)
+</property>
+</record>
+<record>
+  <date>2026-11-30T06:44:00.291532400Z</date>
+  <millis>1796021040291</millis>
+  <nanos>532400</nanos>
+  <sequence>305</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;
+var n = 0;
+function vis(e) { return e &amp;amp;&amp;amp; e.getClientRects().length &amp;gt; 0; }
+function fixedAncestor(e) {
+  for (var p = e; p &amp;amp;&amp;amp; p !== document.body; p = p.parentElement) {
+    var cs = getComputedStyle(p);
+    if (cs.position === &amp;quot;fixed&amp;quot; || cs.position === &amp;quot;sticky&amp;quot;) { return p; }
+  }
+  return null;
+}
+try { document.querySelectorAll(&amp;quot;button.cancel-button-top, #popup-close, .modal button.close, .btn-close, [aria-label=Close], [aria-label=close], [aria-label=Đóng], .close-popup, .popup-close, .btn-close-popup, .modal-close, .close-button, .close-btn, button.close, .swal2-close, .swal2-cancel&amp;quot;).forEach(function (e) { if (vis(e)) { e.click(); n++; } }); } catch (x) {}
+try {
+  var words = [&amp;quot;đóng&amp;quot;, &amp;quot;bỏ qua&amp;quot;, &amp;quot;để sau&amp;quot;, &amp;quot;không, cảm ơn&amp;quot;, &amp;quot;không cảm ơn&amp;quot;, &amp;quot;từ chối&amp;quot;, &amp;quot;no thanks&amp;quot;, &amp;quot;close&amp;quot;, &amp;quot;×&amp;quot;, &amp;quot;✕&amp;quot;, &amp;quot;x&amp;quot;];
+  document.querySelectorAll(&amp;quot;button, [role=button], a, span, i, div&amp;quot;).forEach(function (e) {
+    if (!vis(e) || e.children.length &amp;gt; 2) { return; }
+    var t = (e.innerText || &amp;quot;&amp;quot;).trim().toLowerCase();
+    if (t === &amp;quot;&amp;quot; || words.indexOf(t) &amp;lt; 0) { return; }
+    if (fixedAncestor(e)) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  document.querySelectorAll(&amp;quot;[class*=close], [class*=Close], [id*=close], [aria-label*=lose], [title*=lose], [title*=óng]&amp;quot;).forEach(function (e) {
+    if (!vis(e)) { return; }
+    var r = e.getBoundingClientRect();
+    if (r.width &amp;gt; 80 || r.height &amp;gt; 80) { return; }
+    if (fixedAncestor(e) || getComputedStyle(e).position === &amp;quot;absolute&amp;quot;) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  var W = window.innerWidth, H = window.innerHeight;
+  document.querySelectorAll(&amp;quot;body *&amp;quot;).forEach(function (e) {
+    var cs = getComputedStyle(e);
+    if (cs.position !== &amp;quot;fixed&amp;quot;) { return; }
+    var r = e.getBoundingClientRect();
+    var z = parseInt(cs.zIndex) || 0;
+    if (z &amp;gt;= 100 &amp;amp;&amp;amp; r.width &amp;gt;= W * 0.9 &amp;amp;&amp;amp; r.height &amp;gt;= H * 0.9 &amp;amp;&amp;amp; cs.display !== &amp;quot;none&amp;quot;) { e.style.setProperty(&amp;quot;display&amp;quot;, &amp;quot;none&amp;quot;, &amp;quot;important&amp;quot;); n++; }
+  });
+} catch (x) {}
+try { document.body.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); document.documentElement.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); } catch (x) {}
+return n;
+&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:44:02.055060200Z</date>
+  <millis>1796021042055</millis>
+  <nanos>60200</nanos>
+  <sequence>307</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;
+var n = 0;
+function vis(e) { return e &amp;amp;&amp;amp; e.getClientRects().length &amp;gt; 0; }
+function fixedAncestor(e) {
+  for (var p = e; p &amp;amp;&amp;amp; p !== document.body; p = p.parentElement) {
+    var cs = getComputedStyle(p);
+    if (cs.position === &amp;quot;fixed&amp;quot; || cs.position === &amp;quot;sticky&amp;quot;) { return p; }
+  }
+  return null;
+}
+try { document.querySelectorAll(&amp;quot;button.cancel-button-top, #popup-close, .modal button.close, .btn-close, [aria-label=Close], [aria-label=close], [aria-label=Đóng], .close-popup, .popup-close, .btn-close-popup, .modal-close, .close-button, .close-btn, button.close, .swal2-close, .swal2-cancel&amp;quot;).forEach(function (e) { if (vis(e)) { e.click(); n++; } }); } catch (x) {}
+try {
+  var words = [&amp;quot;đóng&amp;quot;, &amp;quot;bỏ qua&amp;quot;, &amp;quot;để sau&amp;quot;, &amp;quot;không, cảm ơn&amp;quot;, &amp;quot;không cảm ơn&amp;quot;, &amp;quot;từ chối&amp;quot;, &amp;quot;no thanks&amp;quot;, &amp;quot;close&amp;quot;, &amp;quot;×&amp;quot;, &amp;quot;✕&amp;quot;, &amp;quot;x&amp;quot;];
+  document.querySelectorAll(&amp;quot;button, [role=button], a, span, i, div&amp;quot;).forEach(function (e) {
+    if (!vis(e) || e.children.length &amp;gt; 2) { return; }
+    var t = (e.innerText || &amp;quot;&amp;quot;).trim().toLowerCase();
+    if (t === &amp;quot;&amp;quot; || words.indexOf(t) &amp;lt; 0) { return; }
+    if (fixedAncestor(e)) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  document.querySelectorAll(&amp;quot;[class*=close], [class*=Close], [id*=close], [aria-label*=lose], [title*=lose], [title*=óng]&amp;quot;).forEach(function (e) {
+    if (!vis(e)) { return; }
+    var r = e.getBoundingClientRect();
+    if (r.width &amp;gt; 80 || r.height &amp;gt; 80) { return; }
+    if (fixedAncestor(e) || getComputedStyle(e).position === &amp;quot;absolute&amp;quot;) { e.click(); n++; }
+  });
+} catch (x) {}
+try {
+  var W = window.innerWidth, H = window.innerHeight;
+  document.querySelectorAll(&amp;quot;body *&amp;quot;).forEach(function (e) {
+    var cs = getComputedStyle(e);
+    if (cs.position !== &amp;quot;fixed&amp;quot;) { return; }
+    var r = e.getBoundingClientRect();
+    var z = parseInt(cs.zIndex) || 0;
+    if (z &amp;gt;= 100 &amp;amp;&amp;amp; r.width &amp;gt;= W * 0.9 &amp;amp;&amp;amp; r.height &amp;gt;= H * 0.9 &amp;amp;&amp;amp; cs.display !== &amp;quot;none&amp;quot;) { e.style.setProperty(&amp;quot;display&amp;quot;, &amp;quot;none&amp;quot;, &amp;quot;important&amp;quot;); n++; }
+  });
+} catch (x) {}
+try { document.body.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); document.documentElement.style.setProperty(&amp;quot;overflow&amp;quot;, &amp;quot;auto&amp;quot;, &amp;quot;important&amp;quot;); } catch (x) {}
+return n;
+&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:44:03.788407Z</date>
+  <millis>1796021043788</millis>
+  <nanos>407000</nanos>
+  <sequence>310</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Delayed 1 second(s)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.keyword.builtin.DelayKeyword.delay</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>INCOMPLETE</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test case INCOMPLETE</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endKeyword</method>
+  <thread>1</thread>
+  <message>End action</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>INCOMPLETE</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test case INCOMPLETE</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Search/TC_Search_SP03</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999997</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Search/TC_Search_SP04</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Search/TC_Search_SP04</property>
+  <property name="description">SP04: Tìm kiếm theo loại sản phẩm</property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Search/TC_Search_SP04</property>
+  <property name="source">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Search\TC_Search_SP04.tc</property>
+  <property name="tag"></property>
+  <property name="uuid">6924e3ab-6774-4128-b519-f63d8f11a612</property>
+  <property name="currentRetryCount">0</property>
+  <property name="isOptional">false</property>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>INCOMPLETE</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test case INCOMPLETE</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Search/TC_Search_SP04</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999997</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Search/TC_Search_SP05</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Search/TC_Search_SP05</property>
+  <property name="description">SP05: Tìm kiếm không phân biệt chữ hoa, chữ thường</property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Search/TC_Search_SP05</property>
+  <property name="source">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Search\TC_Search_SP05.tc</property>
+  <property name="tag"></property>
+  <property name="uuid">bde1b199-b5f2-4910-9b18-6ce388c75d60</property>
+  <property name="currentRetryCount">0</property>
+  <property name="isOptional">false</property>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>INCOMPLETE</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test case INCOMPLETE</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Search/TC_Search_SP05</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999997</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Search/TC_Search_SP07</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Search/TC_Search_SP07</property>
+  <property name="description">SP07: Tìm kiếm với khoảng trắng thừa ở đầu và cuối từ khóa</property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Search/TC_Search_SP07</property>
+  <property name="source">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Search\TC_Search_SP07.tc</property>
+  <property name="tag"></property>
+  <property name="uuid">e5c95cbc-eb2f-4ad5-9391-4665d8106c71</property>
+  <property name="currentRetryCount">0</property>
+  <property name="isOptional">false</property>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>INCOMPLETE</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test case INCOMPLETE</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Search/TC_Search_SP07</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999997</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Search/TC_Search_SP08</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Search/TC_Search_SP08</property>
+  <property name="description">SP08: Tìm kiếm với nhiều khoảng trắng giữa các từ</property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Search/TC_Search_SP08</property>
+  <property name="source">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Search\TC_Search_SP08.tc</property>
+  <property name="tag"></property>
+  <property name="uuid">1ecdd540-fa8d-4ab3-a938-5b80533ed347</property>
+  <property name="currentRetryCount">0</property>
+  <property name="isOptional">false</property>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>INCOMPLETE</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test case INCOMPLETE</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Search/TC_Search_SP08</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999997</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Search/TC_Search_SP09</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Search/TC_Search_SP09</property>
+  <property name="description">SP09: Tìm kiếm theo tên model gồm chữ và số</property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Search/TC_Search_SP09</property>
+  <property name="source">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Search\TC_Search_SP09.tc</property>
+  <property name="tag"></property>
+  <property name="uuid">bf5db95f-f95f-405a-ab33-dee23ad6807a</property>
+  <property name="currentRetryCount">0</property>
+  <property name="isOptional">false</property>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>INCOMPLETE</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test case INCOMPLETE</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Search/TC_Search_SP09</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999997</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Search/TC_Search_SP10</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Search/TC_Search_SP10</property>
+  <property name="description">SP10: Tìm kiếm với từ khóa chưa đầy đủ (một phần của tên)</property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Search/TC_Search_SP10</property>
+  <property name="source">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Search\TC_Search_SP10.tc</property>
+  <property name="tag"></property>
+  <property name="uuid">71d9572e-3438-49fe-87b4-05394c938568</property>
+  <property name="currentRetryCount">0</property>
+  <property name="isOptional">false</property>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>INCOMPLETE</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test case INCOMPLETE</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Search/TC_Search_SP10</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999997</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Search/TC_Search_SP13</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Search/TC_Search_SP13</property>
+  <property name="description">SP13: Tìm kiếm với từ khóa không tồn tại</property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Search/TC_Search_SP13</property>
+  <property name="source">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Search\TC_Search_SP13.tc</property>
+  <property name="tag"></property>
+  <property name="uuid">2298a0f6-844e-4231-b137-b7dd0d8df5e3</property>
+  <property name="currentRetryCount">0</property>
+  <property name="isOptional">false</property>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>INCOMPLETE</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test case INCOMPLETE</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Search/TC_Search_SP13</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999997</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Search/TC_Search_SP14</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Search/TC_Search_SP14</property>
+  <property name="description">SP14: Tìm kiếm khi để trống ô tìm kiếm</property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Search/TC_Search_SP14</property>
+  <property name="source">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Search\TC_Search_SP14.tc</property>
+  <property name="tag"></property>
+  <property name="uuid">086cd40d-6e48-4a48-a287-2bcdeee85cf1</property>
+  <property name="currentRetryCount">0</property>
+  <property name="isOptional">false</property>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>INCOMPLETE</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test case INCOMPLETE</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Search/TC_Search_SP14</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999997</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Search/TC_Search_SP15</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Search/TC_Search_SP15</property>
+  <property name="description">SP15: Tìm kiếm khi chỉ nhập khoảng trắng</property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Search/TC_Search_SP15</property>
+  <property name="source">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Search\TC_Search_SP15.tc</property>
+  <property name="tag"></property>
+  <property name="uuid">6d88e087-cb83-4aca-9e18-09f29454ebb1</property>
+  <property name="currentRetryCount">0</property>
+  <property name="isOptional">false</property>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>INCOMPLETE</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test case INCOMPLETE</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Search/TC_Search_SP15</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999997</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Search/TC_Search_SP16</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Search/TC_Search_SP16</property>
+  <property name="description">SP16: Tìm kiếm với ký tự đặc biệt</property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Search/TC_Search_SP16</property>
+  <property name="source">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Search\TC_Search_SP16.tc</property>
+  <property name="tag"></property>
+  <property name="uuid">17ff0559-3ad2-4800-8510-4299a90741f9</property>
+  <property name="currentRetryCount">0</property>
+  <property name="isOptional">false</property>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>INCOMPLETE</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test case INCOMPLETE</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Search/TC_Search_SP16</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999997</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Search/TC_Search_SP17</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Search/TC_Search_SP17</property>
+  <property name="description">SP17: Tìm kiếm với đoạn mã script (kiểm tra XSS)</property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Search/TC_Search_SP17</property>
+  <property name="source">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Search\TC_Search_SP17.tc</property>
+  <property name="tag"></property>
+  <property name="uuid">265112ae-0cff-401c-845c-8fa76d7ede13</property>
+  <property name="currentRetryCount">0</property>
+  <property name="isOptional">false</property>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>INCOMPLETE</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test case INCOMPLETE</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Search/TC_Search_SP17</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999997</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Search/TC_Search_SP18</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Search/TC_Search_SP18</property>
+  <property name="description">SP18: Tìm kiếm với chuỗi SQL Injection</property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Search/TC_Search_SP18</property>
+  <property name="source">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Search\TC_Search_SP18.tc</property>
+  <property name="tag"></property>
+  <property name="uuid">71ac558c-faa2-4412-8e04-5a958b23a6f3</property>
+  <property name="currentRetryCount">0</property>
+  <property name="isOptional">false</property>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>INCOMPLETE</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test case INCOMPLETE</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Search/TC_Search_SP18</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999997</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Search/TC_Search_SP19</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Search/TC_Search_SP19</property>
+  <property name="description">SP19: Tìm kiếm với từ khóa 1 ký tự (biên dưới)</property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Search/TC_Search_SP19</property>
+  <property name="source">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Search\TC_Search_SP19.tc</property>
+  <property name="tag"></property>
+  <property name="uuid">380e14cb-b01f-4545-950c-1ecce6e90cc2</property>
+  <property name="currentRetryCount">0</property>
+  <property name="isOptional">false</property>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>INCOMPLETE</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test case INCOMPLETE</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Search/TC_Search_SP19</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999997</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Search/TC_Search_SP20</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Search/TC_Search_SP20</property>
+  <property name="description">SP20: Tìm kiếm với từ khóa rất dài (255 ký tự)</property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Search/TC_Search_SP20</property>
+  <property name="source">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Search\TC_Search_SP20.tc</property>
+  <property name="tag"></property>
+  <property name="uuid">fe574367-04ea-493c-886d-b6502c34f59a</property>
+  <property name="currentRetryCount">0</property>
+  <property name="isOptional">false</property>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>INCOMPLETE</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test case INCOMPLETE</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Search/TC_Search_SP20</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999997</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Search/TC_Search_SP22</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Search/TC_Search_SP22</property>
+  <property name="description">SP22: Click vào sản phẩm trong kết quả tìm kiếm</property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Search/TC_Search_SP22</property>
+  <property name="source">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Search\TC_Search_SP22.tc</property>
+  <property name="tag"></property>
+  <property name="uuid">35a3f39d-0aed-434c-b7a1-9e54fd0e1e31</property>
+  <property name="currentRetryCount">0</property>
+  <property name="isOptional">false</property>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>INCOMPLETE</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test case INCOMPLETE</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Search/TC_Search_SP22</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999997</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Search/TC_Search_SP23</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Search/TC_Search_SP23</property>
+  <property name="description">SP23: Xem thêm kết quả (nút [Xem thêm] hoặc phân trang)</property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Search/TC_Search_SP23</property>
+  <property name="source">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Search\TC_Search_SP23.tc</property>
+  <property name="tag"></property>
+  <property name="uuid">23572816-3c35-4c7f-91ff-7d65eb47380e</property>
+  <property name="currentRetryCount">0</property>
+  <property name="isOptional">false</property>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>INCOMPLETE</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test case INCOMPLETE</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Search/TC_Search_SP23</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999997</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Search/TC_Search_SP24</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Search/TC_Search_SP24</property>
+  <property name="description">SP24: Từ khóa hiển thị lại sau khi tìm kiếm</property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Search/TC_Search_SP24</property>
+  <property name="source">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Search\TC_Search_SP24.tc</property>
+  <property name="tag"></property>
+  <property name="uuid">c1e294c0-a35c-457d-9d48-c7898fa1a103</property>
+  <property name="currentRetryCount">0</property>
+  <property name="isOptional">false</property>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>INCOMPLETE</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test case INCOMPLETE</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Search/TC_Search_SP24</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999997</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Search/TC_Search_SP25</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Search/TC_Search_SP25</property>
+  <property name="description">SP25: Tìm kiếm từ trang khác (trang chi tiết sản phẩm)</property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Search/TC_Search_SP25</property>
+  <property name="source">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Search\TC_Search_SP25.tc</property>
+  <property name="tag"></property>
+  <property name="uuid">ce2c2bfa-c469-4e48-98e9-fe35e87e878d</property>
+  <property name="currentRetryCount">0</property>
+  <property name="isOptional">false</property>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>INCOMPLETE</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test case INCOMPLETE</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Search/TC_Search_SP25</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999997</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Search/TC_Search_SP27</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Search/TC_Search_SP27</property>
+  <property name="description">SP27: Quay lại trang trước bằng nút Back của trình duyệt</property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Search/TC_Search_SP27</property>
+  <property name="source">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Search\TC_Search_SP27.tc</property>
+  <property name="tag"></property>
+  <property name="uuid">14ad00fa-22cd-4e74-aa48-ac23438d822d</property>
+  <property name="currentRetryCount">0</property>
+  <property name="isOptional">false</property>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>INCOMPLETE</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test case INCOMPLETE</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Search/TC_Search_SP27</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999997</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Search/TC_Search_SP28</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Search/TC_Search_SP28</property>
+  <property name="description">SP28: Tìm kiếm liên tiếp nhiều từ khóa khác nhau</property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Search/TC_Search_SP28</property>
+  <property name="source">D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Search\TC_Search_SP28.tc</property>
+  <property name="tag"></property>
+  <property name="uuid">dea83676-a239-4dc9-afb8-2d607ec05770</property>
+  <property name="currentRetryCount">0</property>
+  <property name="isOptional">false</property>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>INCOMPLETE</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test case INCOMPLETE</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999998</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Search/TC_Search_SP28</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+<record>
+  <date>2026-11-30T06:44:03.788Z</date>
+  <millis>1796021043788</millis>
+  <nanos>0</nanos>
+  <sequence>999999</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endSuite</method>
+  <thread>1</thread>
+  <message>End Test Suite : Test Suites/TS_Search</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+
+</log>

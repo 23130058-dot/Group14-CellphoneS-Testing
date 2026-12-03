@@ -11,7 +11,7 @@ Repo lưu trữ tài liệu thiết kế kiểm thử (Test Design, Test Cases, 
 
 | STT | Họ và tên | MSSV | Chức năng phụ trách |
 | :---: | :--- | :---: | :--- |
-| 1 | Lê Thanh Trường | 231303565 | Trang chủ & Điều hướng, Chi tiết sản phẩm, Đăng nhập Smember |
+| 1 | Lê Thanh Trường | 23130356 | Trang chủ & Điều hướng, Chi tiết sản phẩm, Đăng nhập Smember |
 | 2 | Văn Võ Chí Đạt | 23130058 | Tìm kiếm sản phẩm, Hỗ trợ khách hàng, Thu cũ đổi mới |
 | 3 | Nguyễn Trần Xuân Đào | 23130044 | |
 | 4 | Nguyễn Hữu Huy | 23130136 | |

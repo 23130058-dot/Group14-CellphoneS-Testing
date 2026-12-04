@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>TI06: Hiển thị số hotline hỗ trợ thu cũ đổi mới</description>
+   <name>TC_TradeIn_TI06</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4bc77a57-6657-5d12-b037-3b069264d7e5</testCaseGuid>
+</TestCaseEntity>

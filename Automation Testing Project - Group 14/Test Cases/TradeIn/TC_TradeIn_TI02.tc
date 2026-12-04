@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>TI02: Hiển thị các nhóm thiết bị được thu cũ</description>
+   <name>TC_TradeIn_TI02</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>59af3754-8f96-52ee-b4b6-5bf7115e7c35</testCaseGuid>
+</TestCaseEntity>

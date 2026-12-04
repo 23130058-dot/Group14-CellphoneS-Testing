@@ -1,0 +1,10 @@
+{
+  "keywordFileContentHash": "3BAE1B8334884822B78FFF1BA959DFA3",
+  "keywordClasses": [
+    {
+      "name": "com.cellphones.cart.CartKeywords",
+      "keywordMethods": []
+    }
+  ],
+  "javadocParsed": true
+}

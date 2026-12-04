@@ -1,0 +1,68 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS_Support,Chrome 158.0.8127.37,Ho tro khach hang - Van Vo Chi Dat,,30-11-2026 13:44:26,30-11-2026 13:50:40,6m - 14.346s,FAILED
+,,,,,,,
+Test Cases/Support/TC_Support_CS01,Chrome 158.0.8127.37,CS01: Hiển thị trang Liên hệ,,30-11-2026 13:44:26,30-11-2026 13:44:41,14.284s,PASSED
+"SupportRunner.run(""CS01"", ""contact_load"")",Chrome 158.0.8127.37,,,30-11-2026 13:44:27,30-11-2026 13:44:41,13.762s,PASSED
+,,,,,,,
+Test Cases/Support/TC_Support_CS02,Chrome 158.0.8127.37,"CS02: Hotline mua hàng, bảo hành và kỹ thuật hiển thị đúng",,30-11-2026 13:44:41,30-11-2026 13:44:54,13.254s,PASSED
+"SupportRunner.run(""CS02"", ""hotline_sales_tech"")",Chrome 158.0.8127.37,,,30-11-2026 13:44:41,30-11-2026 13:44:54,13.184s,PASSED
+,,,,,,,
+Test Cases/Support/TC_Support_CS03,Chrome 158.0.8127.37,CS03: Hotline khiếu nại hiển thị đúng,,30-11-2026 13:44:54,30-11-2026 13:45:06,12.507s,PASSED
+"SupportRunner.run(""CS03"", ""hotline_complaint"")",Chrome 158.0.8127.37,,,30-11-2026 13:44:54,30-11-2026 13:45:06,12.448s,PASSED
+,,,,,,,
+Test Cases/Support/TC_Support_CS04,Chrome 158.0.8127.37,CS04: Email chăm sóc khách hàng hiển thị,,30-11-2026 13:45:06,30-11-2026 13:45:20,13.553s,PASSED
+"SupportRunner.run(""CS04"", ""email"")",Chrome 158.0.8127.37,,,30-11-2026 13:45:07,30-11-2026 13:45:20,13.489s,PASSED
+,,,,,,,
+Test Cases/Support/TC_Support_CS05,Chrome 158.0.8127.37,CS05: Form Hỏi và đáp có nút Gửi câu hỏi,,30-11-2026 13:45:20,30-11-2026 13:45:31,11.243s,PASSED
+"SupportRunner.run(""CS05"", ""qa_form"")",Chrome 158.0.8127.37,,,30-11-2026 13:45:20,30-11-2026 13:45:31,11.196s,PASSED
+,,,,,,,
+Test Cases/Support/TC_Support_CS06,Chrome 158.0.8127.37,"CS06: Hiển thị trang hướng dẫn hủy giao dịch, đổi trả",,30-11-2026 13:45:31,30-11-2026 13:45:43,12.060s,PASSED
+"SupportRunner.run(""CS06"", ""policy_load"")",Chrome 158.0.8127.37,,,30-11-2026 13:45:31,30-11-2026 13:45:43,12.014s,PASSED
+,,,,,,,
+Test Cases/Support/TC_Support_CS07,Chrome 158.0.8127.37,CS07: Bảng thời hạn đổi trả có đủ nhóm sản phẩm,,30-11-2026 13:45:43,30-11-2026 13:46:09,25.791s,PASSED
+"SupportRunner.run(""CS07"", ""policy_table"")",Chrome 158.0.8127.37,,,30-11-2026 13:45:43,30-11-2026 13:46:09,25.745s,PASSED
+,,,,,,,
+Test Cases/Support/TC_Support_CS08,Chrome 158.0.8127.37,CS08: Thời gian hoàn tiền được nêu đầy đủ,,30-11-2026 13:46:09,30-11-2026 13:46:28,19.044s,PASSED
+"SupportRunner.run(""CS08"", ""refund_time"")",Chrome 158.0.8127.37,,,30-11-2026 13:46:09,30-11-2026 13:46:28,18.971s,PASSED
+,,,,,,,
+Test Cases/Support/TC_Support_CS09,Chrome 158.0.8127.37,CS09: Hotline nhất quán giữa các trang hỗ trợ,,30-11-2026 13:46:28,30-11-2026 13:47:07,38.886s,PASSED
+"SupportRunner.run(""CS09"", ""hotline_consistent"")",Chrome 158.0.8127.37,,,30-11-2026 13:46:28,30-11-2026 13:47:07,38.840s,PASSED
+,,,,,,,
+Test Cases/Support/TC_Support_CS10,Chrome 158.0.8127.37,CS10: Hiển thị trang biểu phí bảo hành mở rộng,,30-11-2026 13:47:07,30-11-2026 13:47:20,13.086s,FAILED
+"SupportRunner.run(""CS10"", ""warranty_load"")",Chrome 158.0.8127.37,,,30-11-2026 13:47:07,30-11-2026 13:47:20,13.025s,PASSED
+,,,,,,,
+Test Cases/Support/TC_Support_CS11,Chrome 158.0.8127.37,CS11: Bảng phí bảo hành mở rộng có dữ liệu,,30-11-2026 13:47:20,30-11-2026 13:47:32,11.821s,PASSED
+"SupportRunner.run(""CS11"", ""warranty_fee_table"")",Chrome 158.0.8127.37,,,30-11-2026 13:47:20,30-11-2026 13:47:32,11.767s,PASSED
+,,,,,,,
+Test Cases/Support/TC_Support_CS12,Chrome 158.0.8127.37,CS12: Hiển thị danh sách cửa hàng khu vực Hồ Chí Minh,,30-11-2026 13:47:32,30-11-2026 13:47:48,15.903s,PASSED
+"SupportRunner.run(""CS12"", ""store_load"")",Chrome 158.0.8127.37,,,30-11-2026 13:47:32,30-11-2026 13:47:48,15.856s,PASSED
+,,,,,,,
+Test Cases/Support/TC_Support_CS13,Chrome 158.0.8127.37,CS13: Số lượng cửa hàng nhất quán trên trang,,30-11-2026 13:47:48,30-11-2026 13:48:02,14.364s,FAILED
+"SupportRunner.run(""CS13"", ""store_count"")",Chrome 158.0.8127.37,,,30-11-2026 13:47:48,30-11-2026 13:48:02,14.320s,PASSED
+,,,,,,,
+Test Cases/Support/TC_Support_CS14,Chrome 158.0.8127.37,"CS14: Liên kết ""Cửa hàng gần bạn"" trên trang chủ",,30-11-2026 13:48:02,30-11-2026 13:48:26,23.723s,PASSED
+"SupportRunner.run(""CS14"", ""store_link"")",Chrome 158.0.8127.37,,,30-11-2026 13:48:02,30-11-2026 13:48:26,23.681s,PASSED
+,,,,,,,
+Test Cases/Support/TC_Support_CS15,Chrome 158.0.8127.37,CS15: Truy cập trang hỗ trợ không tồn tại,,30-11-2026 13:48:26,30-11-2026 13:48:37,10.663s,PASSED
+"SupportRunner.run(""CS15"", ""bad_url"")",Chrome 158.0.8127.37,,,30-11-2026 13:48:26,30-11-2026 13:48:37,10.612s,PASSED
+,,,,,,,
+Test Cases/Support/TC_Support_CS16,Chrome 158.0.8127.37,CS16: Nút Back sau khi chuyển từ trang Liên hệ sang trang cửa hàng,,30-11-2026 13:48:37,30-11-2026 13:49:02,24.918s,PASSED
+"SupportRunner.run(""CS16"", ""back"")",Chrome 158.0.8127.37,,,30-11-2026 13:48:37,30-11-2026 13:49:02,24.874s,PASSED
+,,,,,,,
+Test Cases/Support/TC_Support_CS17,Chrome 158.0.8127.37,CS17: Các liên kết trên trang Liên hệ không bị lỗi 404/5xx,,30-11-2026 13:49:02,30-11-2026 13:49:21,19.097s,PASSED
+"SupportRunner.run(""CS17"", ""contact_links_ok"")",Chrome 158.0.8127.37,,,30-11-2026 13:49:02,30-11-2026 13:49:21,19.044s,PASSED
+,,,,,,,
+Test Cases/Support/TC_Support_CS18,Chrome 158.0.8127.37,CS18: Tiêu đề tab trang Liên hệ nêu đúng nội dung,,30-11-2026 13:49:21,30-11-2026 13:49:34,13.150s,PASSED
+"SupportRunner.run(""CS18"", ""title"")",Chrome 158.0.8127.37,,,30-11-2026 13:49:21,30-11-2026 13:49:34,13.104s,PASSED
+,,,,,,,
+Test Cases/Support/TC_Support_CS19,Chrome 158.0.8127.37,CS19: Tải lại trang Liên hệ vẫn hiển thị đúng,,30-11-2026 13:49:34,30-11-2026 13:49:51,17.051s,PASSED
+"SupportRunner.run(""CS19"", ""refresh"")",Chrome 158.0.8127.37,,,30-11-2026 13:49:34,30-11-2026 13:49:51,17.007s,PASSED
+,,,,,,,
+Test Cases/Support/TC_Support_CS20,Chrome 158.0.8127.37,CS20: Trang Liên hệ trên màn hình điện thoại (375x812) không bị tràn ngang,,30-11-2026 13:49:51,30-11-2026 13:50:06,14.834s,PASSED
+"SupportRunner.run(""CS20"", ""contact_mobile"")",Chrome 158.0.8127.37,,,30-11-2026 13:49:51,30-11-2026 13:50:06,14.792s,PASSED
+,,,,,,,
+Test Cases/Support/TC_Support_CS21,Chrome 158.0.8127.37,CS21: Các liên kết trên trang chính sách đổi trả không bị lỗi 404/5xx,,30-11-2026 13:50:06,30-11-2026 13:50:22,16.331s,PASSED
+"SupportRunner.run(""CS21"", ""policy_links_ok"")",Chrome 158.0.8127.37,,,30-11-2026 13:50:06,30-11-2026 13:50:22,16.255s,PASSED
+,,,,,,,
+Test Cases/Support/TC_Support_CS22,Chrome 158.0.8127.37,CS22: Trang danh sách cửa hàng trên màn hình điện thoại (375x812) không bị tràn ngang,,30-11-2026 13:50:22,30-11-2026 13:50:40,18.340s,PASSED
+"SupportRunner.run(""CS22"", ""store_mobile"")",Chrome 158.0.8127.37,,,30-11-2026 13:50:22,30-11-2026 13:50:40,18.303s,PASSED

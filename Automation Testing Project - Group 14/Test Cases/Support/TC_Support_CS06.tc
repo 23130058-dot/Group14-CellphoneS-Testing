@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>CS06: Hiển thị trang hướng dẫn hủy giao dịch, đổi trả</description>
+   <name>TC_Support_CS06</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>83ca2cd0-2786-56b3-b35e-940d8f7979e9</testCaseGuid>
+</TestCaseEntity>

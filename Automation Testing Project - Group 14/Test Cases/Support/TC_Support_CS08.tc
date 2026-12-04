@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>CS08: Thời gian hoàn tiền được nêu đầy đủ</description>
+   <name>TC_Support_CS08</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2c26e791-f752-51c9-a869-039ebc25f27f</testCaseGuid>
+</TestCaseEntity>

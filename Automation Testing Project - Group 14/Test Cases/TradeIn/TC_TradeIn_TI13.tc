@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>TI13: Các liên kết thu cũ trên trang không bị lỗi 404/5xx</description>
+   <name>TC_TradeIn_TI13</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>616b748e-8757-5ceb-9164-94e8211428e3</testCaseGuid>
+</TestCaseEntity>

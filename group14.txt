@@ -1,0 +1,15 @@
+1. GitHub Repository URL: https://github.com/23130058-dot/Group14-CellphoneS-Testing.git
+2. Google Sheets – Test Cases URL: https://docs.google.com/spreadsheets/d/1K91o9XWDfxUNe-twF3BeKf6NZqsdJHsZ8UgfBs3nUhc/edit?gid=869819848#gid=869819848
+3. Google Sheets – Task Assignment & Progress URL: https://docs.google.com/spreadsheets/d/1HXJeVlUH-saugx10vgXaDn2PYFjT1ZVZUWV_kYXoF2o/edit?gid=980400955#gid=980400955
+4. Google Sheets – Defect List URL: https://docs.google.com/spreadsheets/d/13S03up7qn5CUnCvWl_VtThE84om_gH7aBz3Bult_bUc/edit?gid=939169136#gid=939169136
+5. Google Slides – Final Presentation URL: https://docs.google.com/presentation/d/1YsHS6qhapuZRl2jM1Tuuz-5rRgEsyH65B03EieqGySA/edit?slide=id.p1#slide=id.p1
+6. Google Drive – Test Report & Evidence URL: https://drive.google.com/drive/folders/1NOsKK7lIlFld2t4Ep5_K80brxe9ODsO3
+7. Website URL được lựa chọn để kiểm thử: https://cellphones.com.vn/
+8. Danh sách thành viên và GitHub Username:
+| STT | Họ và tên | MSSV | GitHub Username |
+| :---: | :--- | :---: | :--- |
+| 1 | Lê Thanh Trường | 23130356 | 23130356-lang |
+| 2 | Văn Võ Chí Đạt | 23130058 | 23130058-dot |
+| 3 | Nguyễn Trần Xuân Đào | 23130044 | NgTrXuanDao | 
+| 4 | Nguyễn Hữu Huy | 23130136 | NguyenHuuHuy12 |
+| 5 | Nguyễn Thanh Tú | 23130362 | nguyenthanhtu66 |

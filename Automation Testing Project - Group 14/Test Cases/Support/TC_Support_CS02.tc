@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>CS02: Hotline mua hàng, bảo hành và kỹ thuật hiển thị đúng</description>
+   <name>TC_Support_CS02</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5b9441c7-f380-51f2-8a9d-1d59a3780944</testCaseGuid>
+</TestCaseEntity>

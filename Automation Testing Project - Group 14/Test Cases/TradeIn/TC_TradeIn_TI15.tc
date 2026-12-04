@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>TI15: Tải lại trang (Refresh) vẫn hiển thị đúng</description>
+   <name>TC_TradeIn_TI15</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c0f03f44-1ce6-5fc5-9983-0dde2aef2f3f</testCaseGuid>
+</TestCaseEntity>

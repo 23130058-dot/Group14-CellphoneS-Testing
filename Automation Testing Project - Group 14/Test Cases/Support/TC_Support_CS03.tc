@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>CS03: Hotline khiếu nại hiển thị đúng</description>
+   <name>TC_Support_CS03</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d3936461-5670-5373-99c6-57b155756e22</testCaseGuid>
+</TestCaseEntity>

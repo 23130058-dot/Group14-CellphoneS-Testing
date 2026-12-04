@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>CS05: Form Hỏi và đáp có nút Gửi câu hỏi</description>
+   <name>TC_Support_CS05</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d3ec6fac-88f1-52ea-ace8-dbc8ca657c4c</testCaseGuid>
+</TestCaseEntity>

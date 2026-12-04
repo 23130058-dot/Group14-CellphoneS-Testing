@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>TI01: Hiển thị trang Thu cũ đổi mới</description>
+   <name>TC_TradeIn_TI01</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6499d3ba-1548-5614-8997-47ef7fd6bfae</testCaseGuid>
+</TestCaseEntity>

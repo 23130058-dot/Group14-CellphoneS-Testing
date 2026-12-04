@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>CS07: Bảng thời hạn đổi trả có đủ nhóm sản phẩm</description>
+   <name>TC_Support_CS07</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1d4935ef-2f9b-56b8-ba8c-39687b3e7bdb</testCaseGuid>
+</TestCaseEntity>

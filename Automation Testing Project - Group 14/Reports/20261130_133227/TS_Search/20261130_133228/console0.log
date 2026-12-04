@@ -1,0 +1,24 @@
+[0.025s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "groovy.lang.GroovyClassLoader"). To use archived non-system classes, this property must not be set
+2026-11-30 13:32:35.119 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\10van\.katalon\packages\KS-11.7.0\configuration\org.eclipse.osgi\166\0\.cp\resources\logback\logback-execution.xml
+2026-11-30 13:32:35.125 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: D:\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Include\config\log.properties
+2026-11-30 13:32:36.267 WARN  c.k.execution.application.ExecutionMain  - No AI service configuration provided, skipping AI service initialization
+2026-11-30 13:32:36.324 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/TS_Search
+2026-11-30 13:32:36.466 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = - Văn Võ Chí Đạt - A
+2026-11-30 13:32:36.470 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = Automation Testing Project - Group 14
+2026-11-30 13:32:36.473 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = 10van - host.docker.internal
+2026-11-30 13:32:36.474 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-11-30 13:32:36.475 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.3
+2026-11-30 13:32:36.476 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.7.0
+2026-11-30 13:32:36.726 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-11-30 13:32:36.727 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Search/TC_Search_SP01
+2026-11-30 13:32:37.232 DEBUG testcase.TC_Search_SP01                  - 1: SearchRunner.run("SP01", "iPhone 15", "iphone 15", "valid")
+2026-11-30 13:32:37.356 INFO  com.kms.katalon.core.util.KeywordUtil    - === SP01 | mode=valid | keyword='iPhone 15' ===
+2026-11-30 13:32:37.880 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-11-30 13:32:37.919 WARN  c.k.k.core.webui.driver.DriverFactory    - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+2026-11-30 13:32:37.967 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-11-30 13:32:41.166 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 0224a19fc243eca2772451763676c70f
+2026-11-30 13:32:41.168 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.37
+2026-11-30 13:32:41.170 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-11-30 13:32:41.171 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-11-30 13:32:41.181 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-11-30 13:33:07.161 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out

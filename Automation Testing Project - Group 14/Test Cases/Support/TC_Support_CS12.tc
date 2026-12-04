@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>CS12: Hiển thị danh sách cửa hàng khu vực Hồ Chí Minh</description>
+   <name>TC_Support_CS12</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>98e748d0-e661-540d-8493-7940b30fc17b</testCaseGuid>
+</TestCaseEntity>

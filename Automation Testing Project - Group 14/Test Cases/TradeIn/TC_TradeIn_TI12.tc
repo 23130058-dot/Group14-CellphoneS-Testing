@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>TI12: Nút Back của trình duyệt sau khi chọn nhóm thiết bị</description>
+   <name>TC_TradeIn_TI12</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3d9563c9-3bed-54ad-bd49-e3227693506b</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>CS22: Trang danh sách cửa hàng trên màn hình điện thoại (375x812) không bị tràn ngang</description>
+   <name>TC_Support_CS22</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8ec75b3b-2561-5cf9-80e2-e161b514e811</testCaseGuid>
+</TestCaseEntity>

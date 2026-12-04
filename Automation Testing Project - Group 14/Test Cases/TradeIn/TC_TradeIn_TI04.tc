@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>TI04: Chọn nhóm Samsung chuyển đến trang thu cũ Samsung</description>
+   <name>TC_TradeIn_TI04</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c470afe1-709c-534c-aa45-53982c34c4d1</testCaseGuid>
+</TestCaseEntity>

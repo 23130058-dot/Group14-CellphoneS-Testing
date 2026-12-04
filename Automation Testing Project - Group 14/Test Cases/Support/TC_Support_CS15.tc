@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>CS15: Truy cập trang hỗ trợ không tồn tại</description>
+   <name>TC_Support_CS15</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d1f2d583-0b84-5392-a8e7-222199f2f2d6</testCaseGuid>
+</TestCaseEntity>

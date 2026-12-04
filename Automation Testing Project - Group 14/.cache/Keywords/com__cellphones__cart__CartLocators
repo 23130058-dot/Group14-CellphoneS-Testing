@@ -1,0 +1,10 @@
+{
+  "keywordFileContentHash": "0F7E4A719B3A3D59341DDD48C282D664",
+  "keywordClasses": [
+    {
+      "name": "com.cellphones.cart.CartLocators",
+      "keywordMethods": []
+    }
+  ],
+  "javadocParsed": true
+}

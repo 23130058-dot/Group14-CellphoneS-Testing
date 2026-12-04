@@ -1,0 +1,1164 @@
+[0.008s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "groovy.lang.GroovyClassLoader"). To use archived non-system classes, this property must not be set
+2026-12-04 20:31:31.468 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\Admin\.katalon\packages\KS-11.7.0\configuration\org.eclipse.osgi\166\0\.cp\resources\logback\logback-execution.xml
+2026-12-04 20:31:31.469 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: D:\Dam bao chat luong va kiem thu phan mem\Final_Project\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Include\config\log.properties
+2026-12-04 20:31:31.956 WARN  c.k.execution.application.ExecutionMain  - No AI service configuration provided, skipping AI service initialization
+2026-12-04 20:31:31.979 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/TS_Cart
+2026-12-04 20:31:32.050 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Tú Nguyễn Thanh
+2026-12-04 20:31:32.052 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = Automation Testing Project - Group 14
+2026-12-04 20:31:32.053 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = Admin - Admin-PC
+2026-12-04 20:31:32.053 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-04 20:31:32.054 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 26.210.82.130
+2026-12-04 20:31:32.054 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.7.0
+2026-12-04 20:31:32.166 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 20:31:32.166 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Cart/TC_Cart_01
+2026-12-04 20:31:32.396 DEBUG testcase.TC_Cart_01                      - 1: CartKeywords.startBrowser()
+2026-12-04 20:31:32.607 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 20:31:32.611 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-04 20:31:32.612 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-04 20:31:32.612 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-04 20:31:32.621 WARN  c.k.k.core.webui.driver.DriverFactory    - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+2026-12-04 20:31:32.638 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 20:31:33.639 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 41a151d7b802122ef3311a9caa0e2ddd
+2026-12-04 20:31:33.640 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 20:31:33.640 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 20:31:33.641 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 20:31:33.645 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 20:31:33.703 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [41a151d7b802122ef3311a9caa0e2ddd, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58939}, goog:processID: 32312, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58939/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:39960/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 41a151d7b802122ef3311a9caa0e2ddd
+2026-12-04 20:31:33.709 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [41a151d7b802122ef3311a9caa0e2ddd, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58939}, goog:processID: 32312, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58939/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:39960/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 41a151d7b802122ef3311a9caa0e2ddd
+2026-12-04 20:31:36.516 DEBUG testcase.TC_Cart_01                      - 2: try
+2026-12-04 20:31:36.520 DEBUG testcase.TC_Cart_01                      - 1: CartKeywords.openProduct(PRODUCT_A_URL)
+2026-12-04 20:31:39.313 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Trang chi tiết sản phẩm hiển thị nút [Thêm vào giỏ]
+2026-12-04 20:31:39.314 DEBUG testcase.TC_Cart_01                      - 2: CartKeywords.checkEq(CartKeywords.getCartBadge(), 0, "Bước 2: Icon giỏ hàng hiển thị số 0")
+2026-12-04 20:32:09.050 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Bước 2: Icon giỏ hàng hiển thị số 0 | actual=[0] expected=[0]
+2026-12-04 20:32:09.052 DEBUG testcase.TC_Cart_01                      - 3: CartKeywords.clickAddToCart()
+2026-12-04 20:32:19.090 WARN  k.c.w.k.b.WaitForElementClickableKeyword - Waiting for element timed out
+2026-12-04 20:32:29.110 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out
+2026-12-04 20:32:30.401 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Unable to click on object 'dyn' (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'dyn'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at com.cellphones.cart.CartKeywords.click(CartKeywords.groovy:68)
+	at com.cellphones.cart.CartKeywords.clickAddToCart(CartKeywords.groovy:292)
+	at TC_Cart_01.run(TC_Cart_01:18)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_46.run(S1204_46.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button data-slot="button" class="cpsui:flex cpsui:items-center cpsui:justify-center cpsui:gap-2x-small cpsui:cursor-pointer cpsui:disabled:cursor-not-allowed cpsui:border cpsui:border-[1px] cpsui:text-base cpsui:px-medium cpsui:py-1x-small cpsui:min-h-[40px] cpsui:rounded-base cpsui:border-primary-500 cpsui:text-primary-500 cpsui:bg-pure-white  cpsui:hover:bg-primary-50  cpsui:disabled:border-black-300 cpsui:disabled:text-black-300 cpsui:disabled:bg-pure-white lg:text-md h-full flex-col p-1.5 text-base font-semibold whitespace-nowrap lg:flex-row">...</button> is not clickable at point (1485, 915). Other element would receive the click: <div data-state="open" data-slot="dialog-overlay" class="cpsui:data-[state=open]:animate-in cpsui:data-[state=closed]:animate-out cpsui:data-[state=closed]:fade-out-0 cpsui:data-[state=open]:fade-in-0 cpsui:fixed cpsui:inset-0 cpsui:z-9999 cpsui:bg-overlay-black-500 cpsui:backdrop-blur-[3px]" data-aria-hidden="true" aria-hidden="true" style="pointer-events: auto;"></div>
+  (Session info: chrome=158.0.8127.91)
+Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [41a151d7b802122ef3311a9caa0e2ddd, clickElement {id=f.1CECCB965760AE84180226112E67DC6B.d.974B11EEF43A538BE2E41142F038AAA9.e.3883}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58939}, goog:processID: 32312, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58939/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:39960/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[CChromeDriver: chrome on windows (41a151d7b802122ef3311a9caa0e2ddd)] -> xpath: //*[self::button or self::a][contains(normalize-space(.),'Thêm vào giỏ')]]
+Session ID: 41a151d7b802122ef3311a9caa0e2ddd
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:626)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:225)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.call(WebDriverDecorator.java:326)
+	at org.openqa.selenium.support.decorators.DefaultDecorated.call(DefaultDecorated.java:48)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.lambda$createProxyFactory$0(WebDriverDecorator.java:416)
+	at net.bytebuddy.renamed.java.lang.Object$ByteBuddy$yMyKkq5s.click(Unknown Source)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:63)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at com.cellphones.cart.CartKeywords.click(CartKeywords.groovy:68)
+	at com.cellphones.cart.CartKeywords.clickAddToCart(CartKeywords.groovy:292)
+	at Script1793972607671.run(Script1793972607671.groovy:18)
+	... 13 more
+)
+2026-12-04 20:32:30.404 DEBUG testcase.TC_Cart_01                      - 3: Finally
+2026-12-04 20:32:30.405 DEBUG testcase.TC_Cart_01                      - 1: CartKeywords.stopBrowser()
+2026-12-04 20:32:30.622 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Cart/TC_Cart_01 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'dyn'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at com.cellphones.cart.CartKeywords.click(CartKeywords.groovy:68)
+	at com.cellphones.cart.CartKeywords.clickAddToCart(CartKeywords.groovy:292)
+	at TC_Cart_01.run(TC_Cart_01:18)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_46.run(S1204_46.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button data-slot="button" class="cpsui:flex cpsui:items-center cpsui:justify-center cpsui:gap-2x-small cpsui:cursor-pointer cpsui:disabled:cursor-not-allowed cpsui:border cpsui:border-[1px] cpsui:text-base cpsui:px-medium cpsui:py-1x-small cpsui:min-h-[40px] cpsui:rounded-base cpsui:border-primary-500 cpsui:text-primary-500 cpsui:bg-pure-white  cpsui:hover:bg-primary-50  cpsui:disabled:border-black-300 cpsui:disabled:text-black-300 cpsui:disabled:bg-pure-white lg:text-md h-full flex-col p-1.5 text-base font-semibold whitespace-nowrap lg:flex-row">...</button> is not clickable at point (1485, 915). Other element would receive the click: <div data-state="open" data-slot="dialog-overlay" class="cpsui:data-[state=open]:animate-in cpsui:data-[state=closed]:animate-out cpsui:data-[state=closed]:fade-out-0 cpsui:data-[state=open]:fade-in-0 cpsui:fixed cpsui:inset-0 cpsui:z-9999 cpsui:bg-overlay-black-500 cpsui:backdrop-blur-[3px]" data-aria-hidden="true" aria-hidden="true" style="pointer-events: auto;"></div>
+  (Session info: chrome=158.0.8127.91)
+Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [41a151d7b802122ef3311a9caa0e2ddd, clickElement {id=f.1CECCB965760AE84180226112E67DC6B.d.974B11EEF43A538BE2E41142F038AAA9.e.3883}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58939}, goog:processID: 32312, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58939/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:39960/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[CChromeDriver: chrome on windows (41a151d7b802122ef3311a9caa0e2ddd)] -> xpath: //*[self::button or self::a][contains(normalize-space(.),'Thêm vào giỏ')]]
+Session ID: 41a151d7b802122ef3311a9caa0e2ddd
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:626)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:225)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.call(WebDriverDecorator.java:326)
+	at org.openqa.selenium.support.decorators.DefaultDecorated.call(DefaultDecorated.java:48)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.lambda$createProxyFactory$0(WebDriverDecorator.java:416)
+	at net.bytebuddy.renamed.java.lang.Object$ByteBuddy$yMyKkq5s.click(Unknown Source)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:63)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 21 more
+
+2026-12-04 20:32:30.626 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Cart/TC_Cart_01
+2026-12-04 20:32:30.638 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 20:32:30.638 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Cart/TC_Cart_02
+2026-12-04 20:32:30.704 DEBUG testcase.TC_Cart_02                      - 1: CartKeywords.startBrowser()
+2026-12-04 20:32:30.707 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 20:32:30.707 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-04 20:32:30.708 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-04 20:32:30.708 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-04 20:32:30.710 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 20:32:31.315 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 2daf9098b897f475b1eaed21db4f6658
+2026-12-04 20:32:31.316 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 20:32:31.316 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 20:32:31.317 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 20:32:31.318 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 20:32:31.351 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [2daf9098b897f475b1eaed21db4f6658, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59572}, goog:processID: 11208, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59572/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:1826/session..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 2daf9098b897f475b1eaed21db4f6658
+2026-12-04 20:32:31.355 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [2daf9098b897f475b1eaed21db4f6658, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59572}, goog:processID: 11208, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59572/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:1826/session..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 2daf9098b897f475b1eaed21db4f6658
+2026-12-04 20:32:34.978 DEBUG testcase.TC_Cart_02                      - 2: try
+2026-12-04 20:32:34.980 DEBUG testcase.TC_Cart_02                      - 1: CartKeywords.openProduct(PRODUCT_A_URL)
+2026-12-04 20:32:39.684 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Trang chi tiết sản phẩm hiển thị nút [Thêm vào giỏ]
+2026-12-04 20:32:39.685 DEBUG testcase.TC_Cart_02                      - 2: CartKeywords.clickAddToCart()
+2026-12-04 20:32:43.568 DEBUG testcase.TC_Cart_02                      - 3: CartKeywords.verifyLoginPopupDisplayed()
+2026-12-04 20:32:43.819 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Popup yêu cầu đăng nhập hiển thị thông báo "Vui lòng đăng nhập tài khoản Smember..."
+2026-12-04 20:32:44.066 ERROR com.kms.katalon.core.util.KeywordUtil    - ❌ FAIL: Popup hiển thị tiêu đề Smember
+2026-12-04 20:32:44.067 DEBUG testcase.TC_Cart_02                      - 3: Finally
+2026-12-04 20:32:44.069 DEBUG testcase.TC_Cart_02                      - 1: CartKeywords.stopBrowser()
+2026-12-04 20:32:44.203 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Cart/TC_Cart_02 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: FAIL: Popup hiển thị tiêu đề Smember
+	at com.kms.katalon.core.util.KeywordUtil.markFailedAndStop(KeywordUtil.java:31)
+	at com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:78)
+	at com.cellphones.cart.CartKeywords.verifyLoginPopupDisplayed(CartKeywords.groovy:176)
+	at TC_Cart_02.run(TC_Cart_02:18)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_46.run(S1204_46.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-04 20:32:44.204 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Cart/TC_Cart_02
+2026-12-04 20:32:44.212 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 20:32:44.212 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Cart/TC_Cart_03
+2026-12-04 20:32:44.250 DEBUG testcase.TC_Cart_03                      - 1: CartKeywords.startBrowser()
+2026-12-04 20:32:44.251 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 20:32:44.252 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-04 20:32:44.252 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-04 20:32:44.252 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-04 20:32:44.254 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 20:32:44.786 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = dfb7661de1208fb7088c57776ecfb278
+2026-12-04 20:32:44.786 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 20:32:44.786 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 20:32:44.787 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 20:32:44.787 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 20:32:44.809 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [dfb7661de1208fb7088c57776ecfb278, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54712}, goog:processID: 29244, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54712/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:43572/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: dfb7661de1208fb7088c57776ecfb278
+2026-12-04 20:32:44.813 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [dfb7661de1208fb7088c57776ecfb278, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54712}, goog:processID: 29244, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54712/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:43572/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: dfb7661de1208fb7088c57776ecfb278
+2026-12-04 20:32:48.468 DEBUG testcase.TC_Cart_03                      - 2: try
+2026-12-04 20:32:48.470 DEBUG testcase.TC_Cart_03                      - 1: CartKeywords.clickHeaderCart()
+2026-12-04 20:33:21.235 ERROR com.kms.katalon.core.util.KeywordUtil    - ❌ Không tìm thấy nút Giỏ hàng trên header -> dùng Spy Web lấy xpath và đưa vào CartLocators.HEADER_CART_CANDIDATES
+2026-12-04 20:33:21.237 DEBUG testcase.TC_Cart_03                      - 3: Finally
+2026-12-04 20:33:21.239 DEBUG testcase.TC_Cart_03                      - 1: CartKeywords.stopBrowser()
+2026-12-04 20:33:21.362 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Cart/TC_Cart_03 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Không tìm thấy nút Giỏ hàng trên header -> dùng Spy Web lấy xpath và đưa vào CartLocators.HEADER_CART_CANDIDATES
+	at com.kms.katalon.core.util.KeywordUtil.markFailedAndStop(KeywordUtil.java:31)
+	at com.cellphones.cart.CartKeywords.clickHeaderCart(CartKeywords.groovy:252)
+	at TC_Cart_03.run(TC_Cart_03:16)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_46.run(S1204_46.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-04 20:33:21.363 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Cart/TC_Cart_03
+2026-12-04 20:33:21.366 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 20:33:21.367 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Cart/TC_Cart_04
+2026-12-04 20:33:21.415 DEBUG testcase.TC_Cart_04                      - 1: CartKeywords.startBrowser()
+2026-12-04 20:33:21.417 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 20:33:21.418 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-04 20:33:21.418 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-04 20:33:21.418 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-04 20:33:21.419 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 20:33:21.910 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a1a1f5101149cb42d639e2723f0fbc3c
+2026-12-04 20:33:21.910 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 20:33:21.910 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 20:33:21.910 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 20:33:21.911 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 20:33:21.929 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [a1a1f5101149cb42d639e2723f0fbc3c, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59449}, goog:processID: 9572, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59449/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:21691/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: a1a1f5101149cb42d639e2723f0fbc3c
+2026-12-04 20:33:21.933 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [a1a1f5101149cb42d639e2723f0fbc3c, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59449}, goog:processID: 9572, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59449/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:21691/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: a1a1f5101149cb42d639e2723f0fbc3c
+2026-12-04 20:33:25.297 DEBUG testcase.TC_Cart_04                      - 2: try
+2026-12-04 20:33:25.298 DEBUG testcase.TC_Cart_04                      - 1: CartKeywords.loginViaHeader()
+2026-12-04 20:33:31.629 INFO  com.kms.katalon.core.util.KeywordUtil    - Sau khi bấm Đăng nhập -> URL: https://smember.com.vn/login?action=login&client_id=cps&redirect_uri=https%3A%2F%2Fcellphones.com.vn%2F&response_type=authorization_code&state=RTrkNwNn7iuIjwjBqeFDtxdLIXKdnuCJSD59nFbT&version=2 | số tab: 1
+2026-12-04 20:33:32.706 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Form nhập SĐT/Mật khẩu xuất hiện
+2026-12-04 20:33:35.852 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: SĐT được điền vào ô input
+2026-12-04 20:33:56.143 ERROR com.kms.katalon.core.util.KeywordUtil    - ❌ FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+2026-12-04 20:33:56.144 DEBUG testcase.TC_Cart_04                      - 3: Finally
+2026-12-04 20:33:56.146 DEBUG testcase.TC_Cart_04                      - 1: CartKeywords.stopBrowser()
+2026-12-04 20:33:56.332 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Cart/TC_Cart_04 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+	at com.kms.katalon.core.util.KeywordUtil.markFailedAndStop(KeywordUtil.java:31)
+	at com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:78)
+	at com.cellphones.cart.CartKeywords.waitLoginPopupClosed(CartKeywords.groovy:201)
+	at com.cellphones.cart.CartKeywords.loginViaHeader(CartKeywords.groovy:210)
+	at TC_Cart_04.run(TC_Cart_04:16)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_46.run(S1204_46.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-04 20:33:56.333 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Cart/TC_Cart_04
+2026-12-04 20:33:56.336 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 20:33:56.336 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Cart/TC_Cart_04
+2026-12-04 20:33:56.343 DEBUG testcase.TC_Cart_04                      - 1: CartKeywords.startBrowser()
+2026-12-04 20:33:56.343 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 20:33:56.344 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-04 20:33:56.344 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-04 20:33:56.344 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-04 20:33:56.345 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 20:33:56.836 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 0edbd6551a5a8a422056544294e146bc
+2026-12-04 20:33:56.837 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 20:33:56.837 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 20:33:56.837 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 20:33:56.837 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 20:33:56.857 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [0edbd6551a5a8a422056544294e146bc, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49841}, goog:processID: 28536, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49841/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:5827/session..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 0edbd6551a5a8a422056544294e146bc
+2026-12-04 20:33:56.861 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [0edbd6551a5a8a422056544294e146bc, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49841}, goog:processID: 28536, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49841/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:5827/session..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 0edbd6551a5a8a422056544294e146bc
+2026-12-04 20:34:00.121 DEBUG testcase.TC_Cart_04                      - 2: try
+2026-12-04 20:34:00.122 DEBUG testcase.TC_Cart_04                      - 1: CartKeywords.loginViaHeader()
+2026-12-04 20:34:06.691 INFO  com.kms.katalon.core.util.KeywordUtil    - Sau khi bấm Đăng nhập -> URL: https://smember.com.vn/login?action=login&client_id=cps&redirect_uri=https%3A%2F%2Fcellphones.com.vn%2F&response_type=authorization_code&state=uEjcKGJ9Xm6fAUk57Zqh0B8fJTPxZTtZGQfOyM3G&version=2 | số tab: 1
+2026-12-04 20:34:08.341 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Form nhập SĐT/Mật khẩu xuất hiện
+2026-12-04 20:34:11.236 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: SĐT được điền vào ô input
+2026-12-04 20:34:31.378 ERROR com.kms.katalon.core.util.KeywordUtil    - ❌ FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+2026-12-04 20:34:31.379 DEBUG testcase.TC_Cart_04                      - 3: Finally
+2026-12-04 20:34:31.379 DEBUG testcase.TC_Cart_04                      - 1: CartKeywords.stopBrowser()
+2026-12-04 20:34:31.541 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Cart/TC_Cart_04 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+	at com.kms.katalon.core.util.KeywordUtil.markFailedAndStop(KeywordUtil.java:31)
+	at com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:78)
+	at com.cellphones.cart.CartKeywords.waitLoginPopupClosed(CartKeywords.groovy:201)
+	at com.cellphones.cart.CartKeywords.loginViaHeader(CartKeywords.groovy:210)
+	at TC_Cart_04.run(TC_Cart_04:16)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_46.run(S1204_46.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-04 20:34:31.541 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Cart/TC_Cart_04
+2026-12-04 20:34:31.544 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 20:34:31.544 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Cart/TC_Cart_05
+2026-12-04 20:34:31.586 DEBUG testcase.TC_Cart_05                      - 1: CartRunner.run("Cart-05")
+2026-12-04 20:34:31.593 INFO  com.kms.katalon.core.util.KeywordUtil    - === Cart-05 ===
+2026-12-04 20:34:31.594 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 20:34:31.594 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-04 20:34:31.594 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[user-data-dir=C:/katalon_profiles/cellphones, --disable-notifications, --no-default-browser-check]']
+2026-12-04 20:34:31.594 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-04 20:34:31.597 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 20:34:32.113 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 774ae6850ac8bd67ca62c2166a2fb633
+2026-12-04 20:34:32.114 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 20:34:32.114 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 20:34:32.114 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 20:34:32.115 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 20:34:32.133 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [774ae6850ac8bd67ca62c2166a2fb633, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:/katalon_profiles/cellphones}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49704}, goog:processID: 33344, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49704/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:22625/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 774ae6850ac8bd67ca62c2166a2fb633
+2026-12-04 20:34:32.135 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [774ae6850ac8bd67ca62c2166a2fb633, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:/katalon_profiles/cellphones}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49704}, goog:processID: 33344, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49704/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:22625/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 774ae6850ac8bd67ca62c2166a2fb633
+2026-12-04 20:34:40.187 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Cart/TC_Cart_05 FAILED.
+Reason:
+org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"(//div[contains(@class,'cart-item') or contains(@class,'product-item')])[1]//input[contains(@class,'qty') or contains(@class,'quantity') or @type='number' or @type='text']"}
+  (Session info: chrome=158.0.8127.91)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [774ae6850ac8bd67ca62c2166a2fb633, findElement {using=xpath, value=(//div[contains(@class,'cart-item') or contains(@class,'product-item')])[1]//input[contains(@class,'qty') or contains(@class,'quantity') or @type='number' or @type='text']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:/katalon_profiles/cellphones}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49704}, goog:processID: 33344, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49704/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:22625/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 774ae6850ac8bd67ca62c2166a2fb633
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:626)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:406)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:400)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.call(WebDriverDecorator.java:326)
+	at org.openqa.selenium.support.decorators.DefaultDecorated.call(DefaultDecorated.java:48)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.lambda$createProxyFactory$0(WebDriverDecorator.java:416)
+	at org.openqa.selenium.remote.RemoteWebDriver$ByteBuddy$Nf6Jtke0.findElement(Unknown Source)
+	at com.cellphones.cart.CartKeywords.rowChild(CartKeywords.groovy:355)
+	at com.cellphones.cart.CartKeywords.getQty(CartKeywords.groovy:359)
+	at com.cellphones.cart.CartKeywords.resetCart(CartKeywords.groovy:399)
+	at com.cellphones.cart.CartRunner.c05(CartRunner.groovy:87)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.cellphones.cart.CartRunner.run(CartRunner.groovy:32)
+	at TC_Cart_05.run(TC_Cart_05:27)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_46.run(S1204_46.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-04 20:34:40.189 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Cart/TC_Cart_05 FAILED.
+Reason:
+org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"(//div[contains(@class,'cart-item') or contains(@class,'product-item')])[1]//input[contains(@class,'qty') or contains(@class,'quantity') or @type='number' or @type='text']"}
+  (Session info: chrome=158.0.8127.91)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [774ae6850ac8bd67ca62c2166a2fb633, findElement {using=xpath, value=(//div[contains(@class,'cart-item') or contains(@class,'product-item')])[1]//input[contains(@class,'qty') or contains(@class,'quantity') or @type='number' or @type='text']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:/katalon_profiles/cellphones}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49704}, goog:processID: 33344, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49704/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:22625/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 774ae6850ac8bd67ca62c2166a2fb633
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:626)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:406)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:400)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.call(WebDriverDecorator.java:326)
+	at org.openqa.selenium.support.decorators.DefaultDecorated.call(DefaultDecorated.java:48)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.lambda$createProxyFactory$0(WebDriverDecorator.java:416)
+	at org.openqa.selenium.remote.RemoteWebDriver$ByteBuddy$Nf6Jtke0.findElement(Unknown Source)
+	at com.cellphones.cart.CartKeywords.rowChild(CartKeywords.groovy:355)
+	at com.cellphones.cart.CartKeywords.getQty(CartKeywords.groovy:359)
+	at com.cellphones.cart.CartKeywords.resetCart(CartKeywords.groovy:399)
+	at com.cellphones.cart.CartRunner.c05(CartRunner.groovy:87)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.cellphones.cart.CartRunner.run(CartRunner.groovy:32)
+	at TC_Cart_05.run(TC_Cart_05:27)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_46.run(S1204_46.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-04 20:34:40.190 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Cart/TC_Cart_05
+2026-12-04 20:34:40.192 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 20:34:40.192 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Cart/TC_Cart_07
+2026-12-04 20:34:40.209 DEBUG testcase.TC_Cart_07                      - 1: CartRunner.run("Cart-07")
+2026-12-04 20:34:40.210 INFO  com.kms.katalon.core.util.KeywordUtil    - === Cart-07 ===
+2026-12-04 20:34:40.211 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 20:34:40.211 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-04 20:34:40.211 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-04 20:34:40.211 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-04 20:34:40.212 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 20:34:40.743 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = aada15cc0e31236b5acf3668a5fbb84a
+2026-12-04 20:34:40.744 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 20:34:40.746 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 20:34:40.747 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 20:34:40.747 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 20:34:40.769 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [aada15cc0e31236b5acf3668a5fbb84a, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56638}, goog:processID: 30340, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56638/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:29285/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: aada15cc0e31236b5acf3668a5fbb84a
+2026-12-04 20:34:40.772 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [aada15cc0e31236b5acf3668a5fbb84a, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56638}, goog:processID: 30340, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56638/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:29285/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: aada15cc0e31236b5acf3668a5fbb84a
+2026-12-04 20:34:51.094 INFO  com.kms.katalon.core.util.KeywordUtil    - Sau khi bấm Đăng nhập -> URL: https://smember.com.vn/login?action=login&client_id=cps&redirect_uri=https%3A%2F%2Fcellphones.com.vn%2F&response_type=authorization_code&state=B2LVBKBwsSCL0t1f5mYG2dkeh1kXLzGV3ChtgrEo | số tab: 1
+2026-12-04 20:34:52.309 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Form nhập SĐT/Mật khẩu xuất hiện
+2026-12-04 20:34:55.434 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: SĐT được điền vào ô input
+2026-12-04 20:35:15.028 ERROR com.kms.katalon.core.util.KeywordUtil    - ❌ FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+2026-12-04 20:35:15.200 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Cart/TC_Cart_07 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+	at com.kms.katalon.core.util.KeywordUtil.markFailedAndStop(KeywordUtil.java:31)
+	at com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:78)
+	at com.cellphones.cart.CartKeywords.waitLoginPopupClosed(CartKeywords.groovy:201)
+	at com.cellphones.cart.CartKeywords.loginViaHeader(CartKeywords.groovy:210)
+	at com.cellphones.cart.CartRunner.c07(CartRunner.groovy:121)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.cellphones.cart.CartRunner.run(CartRunner.groovy:32)
+	at TC_Cart_07.run(TC_Cart_07:7)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_46.run(S1204_46.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-04 20:35:15.200 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Cart/TC_Cart_07
+2026-12-04 20:35:15.202 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 20:35:15.202 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Cart/TC_Cart_06
+2026-12-04 20:35:15.230 DEBUG testcase.TC_Cart_06                      - 1: CartRunner.run("Cart-06")
+2026-12-04 20:35:15.230 INFO  com.kms.katalon.core.util.KeywordUtil    - === Cart-06 ===
+2026-12-04 20:35:15.231 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 20:35:15.231 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-04 20:35:15.231 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-04 20:35:15.231 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-04 20:35:15.232 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 20:35:15.764 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 566475a288e0282a7558795759efc19f
+2026-12-04 20:35:15.764 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 20:35:15.764 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 20:35:15.765 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 20:35:15.765 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 20:35:15.785 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [566475a288e0282a7558795759efc19f, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51603}, goog:processID: 33480, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51603/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:3487/session..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 566475a288e0282a7558795759efc19f
+2026-12-04 20:35:15.788 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [566475a288e0282a7558795759efc19f, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51603}, goog:processID: 33480, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51603/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:3487/session..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 566475a288e0282a7558795759efc19f
+2026-12-04 20:35:25.958 INFO  com.kms.katalon.core.util.KeywordUtil    - Sau khi bấm Đăng nhập -> URL: https://smember.com.vn/login?action=login&client_id=cps&redirect_uri=https%3A%2F%2Fcellphones.com.vn%2F&response_type=authorization_code&state=d0uGxtdi1NI6Iv9ZWoWIQVbndJg7dxllhEhF3vQ6 | số tab: 1
+2026-12-04 20:35:27.068 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Form nhập SĐT/Mật khẩu xuất hiện
+2026-12-04 20:35:30.308 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: SĐT được điền vào ô input
+2026-12-04 20:35:49.700 ERROR com.kms.katalon.core.util.KeywordUtil    - ❌ FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+2026-12-04 20:35:49.875 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Cart/TC_Cart_06 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+	at com.kms.katalon.core.util.KeywordUtil.markFailedAndStop(KeywordUtil.java:31)
+	at com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:78)
+	at com.cellphones.cart.CartKeywords.waitLoginPopupClosed(CartKeywords.groovy:201)
+	at com.cellphones.cart.CartKeywords.loginViaHeader(CartKeywords.groovy:210)
+	at com.cellphones.cart.CartRunner.c06(CartRunner.groovy:97)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.cellphones.cart.CartRunner.run(CartRunner.groovy:32)
+	at TC_Cart_06.run(TC_Cart_06:27)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_46.run(S1204_46.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-04 20:35:49.877 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Cart/TC_Cart_06
+2026-12-04 20:35:49.879 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 20:35:49.879 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Cart/TC_Cart_08
+2026-12-04 20:35:49.899 DEBUG testcase.TC_Cart_08                      - 1: CartRunner.run("Cart-08")
+2026-12-04 20:35:49.899 INFO  com.kms.katalon.core.util.KeywordUtil    - === Cart-08 ===
+2026-12-04 20:35:49.900 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 20:35:49.900 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-04 20:35:49.901 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-04 20:35:49.901 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-04 20:35:49.901 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 20:35:50.422 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = e94213f3dad4761050ddcc3db5963af0
+2026-12-04 20:35:50.426 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 20:35:50.426 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 20:35:50.426 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 20:35:50.427 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 20:35:50.447 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [e94213f3dad4761050ddcc3db5963af0, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51200}, goog:processID: 7704, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51200/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:44783/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: e94213f3dad4761050ddcc3db5963af0
+2026-12-04 20:35:50.451 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [e94213f3dad4761050ddcc3db5963af0, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51200}, goog:processID: 7704, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51200/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:44783/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: e94213f3dad4761050ddcc3db5963af0
+2026-12-04 20:36:01.296 INFO  com.kms.katalon.core.util.KeywordUtil    - Sau khi bấm Đăng nhập -> URL: https://smember.com.vn/login?action=login&client_id=cps&redirect_uri=https%3A%2F%2Fcellphones.com.vn%2F&response_type=authorization_code&state=ko0uVoQ5mu8qAspYCCFqMlZnln5ImmaBv0GJ2MQs | số tab: 1
+2026-12-04 20:36:02.056 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Form nhập SĐT/Mật khẩu xuất hiện
+2026-12-04 20:36:05.361 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: SĐT được điền vào ô input
+2026-12-04 20:36:24.113 ERROR com.kms.katalon.core.util.KeywordUtil    - ❌ FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+2026-12-04 20:36:24.304 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Cart/TC_Cart_08 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+	at com.kms.katalon.core.util.KeywordUtil.markFailedAndStop(KeywordUtil.java:31)
+	at com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:78)
+	at com.cellphones.cart.CartKeywords.waitLoginPopupClosed(CartKeywords.groovy:201)
+	at com.cellphones.cart.CartKeywords.loginViaHeader(CartKeywords.groovy:210)
+	at com.cellphones.cart.CartRunner.prep(CartRunner.groovy:42)
+	at com.cellphones.cart.CartRunner.c08(CartRunner.groovy:139)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.cellphones.cart.CartRunner.run(CartRunner.groovy:32)
+	at TC_Cart_08.run(TC_Cart_08:7)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_46.run(S1204_46.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-04 20:36:24.306 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Cart/TC_Cart_08
+2026-12-04 20:36:24.309 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 20:36:24.309 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Cart/TC_Cart_09
+2026-12-04 20:36:24.324 DEBUG testcase.TC_Cart_09                      - 1: CartRunner.run("Cart-09")
+2026-12-04 20:36:24.325 INFO  com.kms.katalon.core.util.KeywordUtil    - === Cart-09 ===
+2026-12-04 20:36:24.327 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 20:36:24.327 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-04 20:36:24.327 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-04 20:36:24.327 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-04 20:36:24.328 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 20:36:24.888 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 05dee99190793a1cd81919db913211c2
+2026-12-04 20:36:24.888 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 20:36:24.889 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 20:36:24.889 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 20:36:24.889 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 20:36:24.910 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [05dee99190793a1cd81919db913211c2, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65041}, goog:processID: 32088, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65041/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:17467/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 05dee99190793a1cd81919db913211c2
+2026-12-04 20:36:24.914 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [05dee99190793a1cd81919db913211c2, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65041}, goog:processID: 32088, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65041/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:17467/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 05dee99190793a1cd81919db913211c2
+2026-12-04 20:36:35.781 INFO  com.kms.katalon.core.util.KeywordUtil    - Sau khi bấm Đăng nhập -> URL: https://smember.com.vn/login?action=login&client_id=cps&redirect_uri=https%3A%2F%2Fcellphones.com.vn%2F&response_type=authorization_code&state=ELOpaCzYz6WTNcsV1gSeVfguRSMATpchmUGSaYhi&version=2 | số tab: 1
+2026-12-04 20:36:36.861 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Form nhập SĐT/Mật khẩu xuất hiện
+2026-12-04 20:36:40.072 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: SĐT được điền vào ô input
+2026-12-04 20:36:59.980 ERROR com.kms.katalon.core.util.KeywordUtil    - ❌ FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+2026-12-04 20:37:00.153 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Cart/TC_Cart_09 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+	at com.kms.katalon.core.util.KeywordUtil.markFailedAndStop(KeywordUtil.java:31)
+	at com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:78)
+	at com.cellphones.cart.CartKeywords.waitLoginPopupClosed(CartKeywords.groovy:201)
+	at com.cellphones.cart.CartKeywords.loginViaHeader(CartKeywords.groovy:210)
+	at com.cellphones.cart.CartRunner.c09(CartRunner.groovy:154)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.cellphones.cart.CartRunner.run(CartRunner.groovy:32)
+	at TC_Cart_09.run(TC_Cart_09:7)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_46.run(S1204_46.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-04 20:37:00.154 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Cart/TC_Cart_09
+2026-12-04 20:37:00.155 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 20:37:00.156 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Cart/TC_Cart_11
+2026-12-04 20:37:00.169 DEBUG testcase.TC_Cart_11                      - 1: CartRunner.run("Cart-11")
+2026-12-04 20:37:00.170 INFO  com.kms.katalon.core.util.KeywordUtil    - === Cart-11 ===
+2026-12-04 20:37:00.170 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 20:37:00.171 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-04 20:37:00.171 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-04 20:37:00.172 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-04 20:37:00.173 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 20:37:00.713 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 6a89c9187d4ffa6ab1d737098fca2d25
+2026-12-04 20:37:00.714 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 20:37:00.714 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 20:37:00.714 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 20:37:00.714 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 20:37:00.730 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [6a89c9187d4ffa6ab1d737098fca2d25, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60484}, goog:processID: 33620, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60484/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:22843/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 6a89c9187d4ffa6ab1d737098fca2d25
+2026-12-04 20:37:00.735 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [6a89c9187d4ffa6ab1d737098fca2d25, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60484}, goog:processID: 33620, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60484/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:22843/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 6a89c9187d4ffa6ab1d737098fca2d25
+2026-12-04 20:37:10.098 INFO  com.kms.katalon.core.util.KeywordUtil    - Sau khi bấm Đăng nhập -> URL: https://smember.com.vn/login?action=login&client_id=cps&redirect_uri=https%3A%2F%2Fcellphones.com.vn%2F&response_type=authorization_code&state=WoLiV0uTEuZEC6qMwQjGWSGc4B5zwhZR2Y00SXoH&version=2 | số tab: 1
+2026-12-04 20:37:11.098 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Form nhập SĐT/Mật khẩu xuất hiện
+2026-12-04 20:37:14.159 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: SĐT được điền vào ô input
+2026-12-04 20:37:33.551 ERROR com.kms.katalon.core.util.KeywordUtil    - ❌ FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+2026-12-04 20:37:33.783 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Cart/TC_Cart_11 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+	at com.kms.katalon.core.util.KeywordUtil.markFailedAndStop(KeywordUtil.java:31)
+	at com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:78)
+	at com.cellphones.cart.CartKeywords.waitLoginPopupClosed(CartKeywords.groovy:201)
+	at com.cellphones.cart.CartKeywords.loginViaHeader(CartKeywords.groovy:210)
+	at com.cellphones.cart.CartRunner.prep(CartRunner.groovy:42)
+	at com.cellphones.cart.CartRunner.c11(CartRunner.groovy:176)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.cellphones.cart.CartRunner.run(CartRunner.groovy:32)
+	at TC_Cart_11.run(TC_Cart_11:7)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_46.run(S1204_46.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-04 20:37:33.784 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Cart/TC_Cart_11
+2026-12-04 20:37:33.787 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 20:37:33.787 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Cart/TC_Cart_10
+2026-12-04 20:37:33.801 DEBUG testcase.TC_Cart_10                      - 1: CartRunner.run("Cart-10")
+2026-12-04 20:37:33.802 INFO  com.kms.katalon.core.util.KeywordUtil    - === Cart-10 ===
+2026-12-04 20:37:33.802 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 20:37:33.803 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-04 20:37:33.803 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-04 20:37:33.803 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-04 20:37:33.803 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 20:37:34.350 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 2c43b95a8801ccab031166e71e787707
+2026-12-04 20:37:34.350 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 20:37:34.350 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 20:37:34.350 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 20:37:34.351 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 20:37:34.370 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [2c43b95a8801ccab031166e71e787707, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62129}, goog:processID: 13516, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62129/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:12334/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 2c43b95a8801ccab031166e71e787707
+2026-12-04 20:37:34.374 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [2c43b95a8801ccab031166e71e787707, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62129}, goog:processID: 13516, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62129/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:12334/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 2c43b95a8801ccab031166e71e787707
+2026-12-04 20:37:44.853 INFO  com.kms.katalon.core.util.KeywordUtil    - Sau khi bấm Đăng nhập -> URL: https://smember.com.vn/login?action=login&client_id=cps&redirect_uri=https%3A%2F%2Fcellphones.com.vn%2F&response_type=authorization_code&state=zGURChhKnu6diYEv4mCVlDBw2YYyzRwiIAxliIVN&version=2 | số tab: 1
+2026-12-04 20:37:46.049 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Form nhập SĐT/Mật khẩu xuất hiện
+2026-12-04 20:37:50.458 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: SĐT được điền vào ô input
+2026-12-04 20:38:10.209 ERROR com.kms.katalon.core.util.KeywordUtil    - ❌ FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+2026-12-04 20:38:10.432 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Cart/TC_Cart_10 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+	at com.kms.katalon.core.util.KeywordUtil.markFailedAndStop(KeywordUtil.java:31)
+	at com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:78)
+	at com.cellphones.cart.CartKeywords.waitLoginPopupClosed(CartKeywords.groovy:201)
+	at com.cellphones.cart.CartKeywords.loginViaHeader(CartKeywords.groovy:210)
+	at com.cellphones.cart.CartRunner.prep(CartRunner.groovy:42)
+	at com.cellphones.cart.CartRunner.c10(CartRunner.groovy:170)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.cellphones.cart.CartRunner.run(CartRunner.groovy:32)
+	at TC_Cart_10.run(TC_Cart_10:7)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_46.run(S1204_46.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-04 20:38:10.433 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Cart/TC_Cart_10
+2026-12-04 20:38:10.435 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 20:38:10.435 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Cart/TC_Cart_12
+2026-12-04 20:38:10.451 DEBUG testcase.TC_Cart_12                      - 1: CartRunner.run("Cart-12")
+2026-12-04 20:38:10.452 INFO  com.kms.katalon.core.util.KeywordUtil    - === Cart-12 ===
+2026-12-04 20:38:10.452 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 20:38:10.453 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-04 20:38:10.453 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-04 20:38:10.453 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-04 20:38:10.453 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 20:38:10.982 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = f63458c83953a8452451c58492a096ee
+2026-12-04 20:38:10.982 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 20:38:10.982 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 20:38:10.983 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 20:38:10.983 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 20:38:11.003 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [f63458c83953a8452451c58492a096ee, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57447}, goog:processID: 13196, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57447/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:2967/session..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: f63458c83953a8452451c58492a096ee
+2026-12-04 20:38:11.005 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [f63458c83953a8452451c58492a096ee, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57447}, goog:processID: 13196, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57447/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:2967/session..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: f63458c83953a8452451c58492a096ee
+2026-12-04 20:38:20.928 INFO  com.kms.katalon.core.util.KeywordUtil    - Sau khi bấm Đăng nhập -> URL: https://smember.com.vn/login?action=login&client_id=cps&redirect_uri=https%3A%2F%2Fcellphones.com.vn%2F&response_type=authorization_code&state=A4T1RXI1DxG9xHnpg3LuxAQa7GGA499BEFE2TX87&version=2 | số tab: 1
+2026-12-04 20:38:21.910 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Form nhập SĐT/Mật khẩu xuất hiện
+2026-12-04 20:38:25.155 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: SĐT được điền vào ô input
+2026-12-04 20:38:45.044 ERROR com.kms.katalon.core.util.KeywordUtil    - ❌ FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+2026-12-04 20:38:45.230 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Cart/TC_Cart_12 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+	at com.kms.katalon.core.util.KeywordUtil.markFailedAndStop(KeywordUtil.java:31)
+	at com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:78)
+	at com.cellphones.cart.CartKeywords.waitLoginPopupClosed(CartKeywords.groovy:201)
+	at com.cellphones.cart.CartKeywords.loginViaHeader(CartKeywords.groovy:210)
+	at com.cellphones.cart.CartRunner.prep(CartRunner.groovy:42)
+	at com.cellphones.cart.CartRunner.c12(CartRunner.groovy:189)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.cellphones.cart.CartRunner.run(CartRunner.groovy:32)
+	at TC_Cart_12.run(TC_Cart_12:7)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_46.run(S1204_46.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-04 20:38:45.231 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Cart/TC_Cart_12
+2026-12-04 20:38:45.234 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 20:38:45.234 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Cart/TC_Cart_13
+2026-12-04 20:38:45.248 DEBUG testcase.TC_Cart_13                      - 1: CartRunner.run("Cart-13")
+2026-12-04 20:38:45.249 INFO  com.kms.katalon.core.util.KeywordUtil    - === Cart-13 ===
+2026-12-04 20:38:45.250 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 20:38:45.250 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-04 20:38:45.250 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-04 20:38:45.250 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-04 20:38:45.251 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 20:38:45.798 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = cbc6d137d7f50d50b1c3f16cb2e38418
+2026-12-04 20:38:45.799 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 20:38:45.799 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 20:38:45.799 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 20:38:45.799 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 20:38:45.815 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [cbc6d137d7f50d50b1c3f16cb2e38418, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58400}, goog:processID: 28580, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58400/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:36545/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: cbc6d137d7f50d50b1c3f16cb2e38418
+2026-12-04 20:38:45.820 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [cbc6d137d7f50d50b1c3f16cb2e38418, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58400}, goog:processID: 28580, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58400/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:36545/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: cbc6d137d7f50d50b1c3f16cb2e38418
+2026-12-04 20:38:55.095 INFO  com.kms.katalon.core.util.KeywordUtil    - Sau khi bấm Đăng nhập -> URL: https://smember.com.vn/login?action=login&client_id=cps&redirect_uri=https%3A%2F%2Fcellphones.com.vn%2F&response_type=authorization_code&state=LfvvBJ617xtX9OIcPS9pqWPXTfBamc6SubYxVijI | số tab: 1
+2026-12-04 20:38:56.097 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Form nhập SĐT/Mật khẩu xuất hiện
+2026-12-04 20:38:59.393 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: SĐT được điền vào ô input
+2026-12-04 20:39:18.752 ERROR com.kms.katalon.core.util.KeywordUtil    - ❌ FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+2026-12-04 20:39:18.935 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Cart/TC_Cart_13 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+	at com.kms.katalon.core.util.KeywordUtil.markFailedAndStop(KeywordUtil.java:31)
+	at com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:78)
+	at com.cellphones.cart.CartKeywords.waitLoginPopupClosed(CartKeywords.groovy:201)
+	at com.cellphones.cart.CartKeywords.loginViaHeader(CartKeywords.groovy:210)
+	at com.cellphones.cart.CartRunner.prep(CartRunner.groovy:42)
+	at com.cellphones.cart.CartRunner.c13(CartRunner.groovy:195)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.cellphones.cart.CartRunner.run(CartRunner.groovy:32)
+	at TC_Cart_13.run(TC_Cart_13:7)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_46.run(S1204_46.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-04 20:39:18.936 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Cart/TC_Cart_13
+2026-12-04 20:39:18.937 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 20:39:18.937 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Cart/TC_Cart_14
+2026-12-04 20:39:18.954 DEBUG testcase.TC_Cart_14                      - 1: CartRunner.run("Cart-14")
+2026-12-04 20:39:18.954 INFO  com.kms.katalon.core.util.KeywordUtil    - === Cart-14 ===
+2026-12-04 20:39:18.955 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 20:39:18.955 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-04 20:39:18.955 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-04 20:39:18.955 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-04 20:39:18.956 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 20:39:19.469 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 3d24647a8e1f62ed45654a206c2fd08b
+2026-12-04 20:39:19.469 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 20:39:19.470 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 20:39:19.470 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 20:39:19.470 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 20:39:19.485 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [3d24647a8e1f62ed45654a206c2fd08b, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51473}, goog:processID: 32808, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51473/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:10755/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 3d24647a8e1f62ed45654a206c2fd08b
+2026-12-04 20:39:19.491 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [3d24647a8e1f62ed45654a206c2fd08b, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51473}, goog:processID: 32808, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51473/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:10755/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 3d24647a8e1f62ed45654a206c2fd08b
+2026-12-04 20:39:29.585 INFO  com.kms.katalon.core.util.KeywordUtil    - Sau khi bấm Đăng nhập -> URL: https://smember.com.vn/login?action=login&client_id=cps&redirect_uri=https%3A%2F%2Fcellphones.com.vn%2F&response_type=authorization_code&state=Suko06PDQTaC6Lbtz2Od7DGh0vy6EEiS5BStaANR | số tab: 1
+2026-12-04 20:39:30.476 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Form nhập SĐT/Mật khẩu xuất hiện
+2026-12-04 20:39:33.604 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: SĐT được điền vào ô input
+2026-12-04 20:39:53.333 ERROR com.kms.katalon.core.util.KeywordUtil    - ❌ FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+2026-12-04 20:39:53.509 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Cart/TC_Cart_14 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+	at com.kms.katalon.core.util.KeywordUtil.markFailedAndStop(KeywordUtil.java:31)
+	at com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:78)
+	at com.cellphones.cart.CartKeywords.waitLoginPopupClosed(CartKeywords.groovy:201)
+	at com.cellphones.cart.CartKeywords.loginViaHeader(CartKeywords.groovy:210)
+	at com.cellphones.cart.CartRunner.prep(CartRunner.groovy:42)
+	at com.cellphones.cart.CartRunner.prepB2B(CartRunner.groovy:52)
+	at com.cellphones.cart.CartRunner.c14(CartRunner.groovy:206)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.cellphones.cart.CartRunner.run(CartRunner.groovy:32)
+	at TC_Cart_14.run(TC_Cart_14:7)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_46.run(S1204_46.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-04 20:39:53.510 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Cart/TC_Cart_14
+2026-12-04 20:39:53.512 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 20:39:53.512 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Cart/TC_Cart_15
+2026-12-04 20:39:53.526 DEBUG testcase.TC_Cart_15                      - 1: CartRunner.run("Cart-15")
+2026-12-04 20:39:53.526 INFO  com.kms.katalon.core.util.KeywordUtil    - === Cart-15 ===
+2026-12-04 20:39:53.527 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 20:39:53.527 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-04 20:39:53.527 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-04 20:39:53.528 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-04 20:39:53.529 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 20:39:54.108 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 784e2102a772930b820017f4b912d2f5
+2026-12-04 20:39:54.108 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 20:39:54.109 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 20:39:54.109 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 20:39:54.109 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 20:39:54.124 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [784e2102a772930b820017f4b912d2f5, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61307}, goog:processID: 26940, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61307/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:18656/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 784e2102a772930b820017f4b912d2f5
+2026-12-04 20:39:54.128 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [784e2102a772930b820017f4b912d2f5, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61307}, goog:processID: 26940, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61307/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:18656/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 784e2102a772930b820017f4b912d2f5
+2026-12-04 20:40:03.227 INFO  com.kms.katalon.core.util.KeywordUtil    - Sau khi bấm Đăng nhập -> URL: https://smember.com.vn/login?action=login&client_id=cps&redirect_uri=https%3A%2F%2Fcellphones.com.vn%2F&response_type=authorization_code&state=KUf9R6RrOrjSeAQiV1GFBVoAXtojPqL5rhjeMysO | số tab: 1
+2026-12-04 20:40:04.195 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Form nhập SĐT/Mật khẩu xuất hiện
+2026-12-04 20:40:07.341 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: SĐT được điền vào ô input
+2026-12-04 20:40:27.437 ERROR com.kms.katalon.core.util.KeywordUtil    - ❌ FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+2026-12-04 20:40:27.596 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Cart/TC_Cart_15 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+	at com.kms.katalon.core.util.KeywordUtil.markFailedAndStop(KeywordUtil.java:31)
+	at com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:78)
+	at com.cellphones.cart.CartKeywords.waitLoginPopupClosed(CartKeywords.groovy:201)
+	at com.cellphones.cart.CartKeywords.loginViaHeader(CartKeywords.groovy:210)
+	at com.cellphones.cart.CartRunner.prep(CartRunner.groovy:42)
+	at com.cellphones.cart.CartRunner.prepB2B(CartRunner.groovy:52)
+	at com.cellphones.cart.CartRunner.c15(CartRunner.groovy:213)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.cellphones.cart.CartRunner.run(CartRunner.groovy:32)
+	at TC_Cart_15.run(TC_Cart_15:7)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_46.run(S1204_46.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-04 20:40:27.597 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Cart/TC_Cart_15
+2026-12-04 20:40:27.600 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 20:40:27.600 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Cart/TC_Cart_16
+2026-12-04 20:40:27.614 DEBUG testcase.TC_Cart_16                      - 1: CartRunner.run("Cart-16")
+2026-12-04 20:40:27.615 INFO  com.kms.katalon.core.util.KeywordUtil    - === Cart-16 ===
+2026-12-04 20:40:27.615 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 20:40:27.615 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-04 20:40:27.616 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-04 20:40:27.616 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-04 20:40:27.618 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 20:40:28.124 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 43d661128e899d81ae2e27b74e222a1a
+2026-12-04 20:40:28.125 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 20:40:28.125 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 20:40:28.125 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 20:40:28.125 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 20:40:28.141 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [43d661128e899d81ae2e27b74e222a1a, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58215}, goog:processID: 31236, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58215/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:20243/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 43d661128e899d81ae2e27b74e222a1a
+2026-12-04 20:40:28.143 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [43d661128e899d81ae2e27b74e222a1a, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58215}, goog:processID: 31236, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58215/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:20243/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 43d661128e899d81ae2e27b74e222a1a
+2026-12-04 20:40:38.900 INFO  com.kms.katalon.core.util.KeywordUtil    - Sau khi bấm Đăng nhập -> URL: https://smember.com.vn/login?action=login&client_id=cps&redirect_uri=https%3A%2F%2Fcellphones.com.vn%2F&response_type=authorization_code&state=hQ8bsFpoAoBF1kQ4WK3hJYXXFZoy0hjFmoKVaiDg | số tab: 1
+2026-12-04 20:40:39.881 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Form nhập SĐT/Mật khẩu xuất hiện
+2026-12-04 20:40:43.111 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: SĐT được điền vào ô input
+2026-12-04 20:41:02.487 ERROR com.kms.katalon.core.util.KeywordUtil    - ❌ FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+2026-12-04 20:41:02.684 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Cart/TC_Cart_16 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+	at com.kms.katalon.core.util.KeywordUtil.markFailedAndStop(KeywordUtil.java:31)
+	at com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:78)
+	at com.cellphones.cart.CartKeywords.waitLoginPopupClosed(CartKeywords.groovy:201)
+	at com.cellphones.cart.CartKeywords.loginViaHeader(CartKeywords.groovy:210)
+	at com.cellphones.cart.CartRunner.prep(CartRunner.groovy:42)
+	at com.cellphones.cart.CartRunner.prepB2B(CartRunner.groovy:52)
+	at com.cellphones.cart.CartRunner.c16(CartRunner.groovy:224)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.cellphones.cart.CartRunner.run(CartRunner.groovy:32)
+	at TC_Cart_16.run(TC_Cart_16:7)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_46.run(S1204_46.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-04 20:41:02.684 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Cart/TC_Cart_16
+2026-12-04 20:41:02.687 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 20:41:02.687 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Cart/TC_Cart_17
+2026-12-04 20:41:02.701 DEBUG testcase.TC_Cart_17                      - 1: CartRunner.run("Cart-17")
+2026-12-04 20:41:02.702 INFO  com.kms.katalon.core.util.KeywordUtil    - === Cart-17 ===
+2026-12-04 20:41:02.702 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 20:41:02.702 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-04 20:41:02.702 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-04 20:41:02.702 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-04 20:41:02.703 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 20:41:03.241 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = f552c278aa5c068e0b52adf9d13e4502
+2026-12-04 20:41:03.241 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 20:41:03.242 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 20:41:03.242 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 20:41:03.242 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 20:41:03.257 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [f552c278aa5c068e0b52adf9d13e4502, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59408}, goog:processID: 26928, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59408/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:40213/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: f552c278aa5c068e0b52adf9d13e4502
+2026-12-04 20:41:03.260 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [f552c278aa5c068e0b52adf9d13e4502, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59408}, goog:processID: 26928, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59408/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:40213/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: f552c278aa5c068e0b52adf9d13e4502
+2026-12-04 20:41:12.987 INFO  com.kms.katalon.core.util.KeywordUtil    - Sau khi bấm Đăng nhập -> URL: https://smember.com.vn/login?action=login&client_id=cps&redirect_uri=https%3A%2F%2Fcellphones.com.vn%2F&response_type=authorization_code&state=nPEf0oW1DJTXKXlUKtGNzZM9yWq49IWusfvOr3XJ&version=2 | số tab: 1
+2026-12-04 20:41:13.987 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Form nhập SĐT/Mật khẩu xuất hiện
+2026-12-04 20:41:17.293 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: SĐT được điền vào ô input
+2026-12-04 20:41:36.910 ERROR com.kms.katalon.core.util.KeywordUtil    - ❌ FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+2026-12-04 20:41:37.074 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Cart/TC_Cart_17 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+	at com.kms.katalon.core.util.KeywordUtil.markFailedAndStop(KeywordUtil.java:31)
+	at com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:78)
+	at com.cellphones.cart.CartKeywords.waitLoginPopupClosed(CartKeywords.groovy:201)
+	at com.cellphones.cart.CartKeywords.loginViaHeader(CartKeywords.groovy:210)
+	at com.cellphones.cart.CartRunner.prep(CartRunner.groovy:42)
+	at com.cellphones.cart.CartRunner.prepB2B(CartRunner.groovy:52)
+	at com.cellphones.cart.CartRunner.c17(CartRunner.groovy:234)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.cellphones.cart.CartRunner.run(CartRunner.groovy:32)
+	at TC_Cart_17.run(TC_Cart_17:7)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_46.run(S1204_46.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-04 20:41:37.077 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Cart/TC_Cart_17
+2026-12-04 20:41:37.079 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 20:41:37.079 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Cart/TC_Cart_18
+2026-12-04 20:41:37.091 DEBUG testcase.TC_Cart_18                      - 1: CartRunner.run("Cart-18")
+2026-12-04 20:41:37.091 INFO  com.kms.katalon.core.util.KeywordUtil    - === Cart-18 ===
+2026-12-04 20:41:37.092 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 20:41:37.092 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-04 20:41:37.092 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-04 20:41:37.092 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-04 20:41:37.093 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 20:41:37.580 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 26c26984acac9644a70d4385945b3877
+2026-12-04 20:41:37.580 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 20:41:37.580 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 20:41:37.580 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 20:41:37.581 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 20:41:37.595 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [26c26984acac9644a70d4385945b3877, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51456}, goog:processID: 25316, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51456/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:47824/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 26c26984acac9644a70d4385945b3877
+2026-12-04 20:41:37.597 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [26c26984acac9644a70d4385945b3877, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51456}, goog:processID: 25316, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51456/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:47824/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 26c26984acac9644a70d4385945b3877
+2026-12-04 20:41:46.980 INFO  com.kms.katalon.core.util.KeywordUtil    - Sau khi bấm Đăng nhập -> URL: https://smember.com.vn/login?action=login&client_id=cps&redirect_uri=https%3A%2F%2Fcellphones.com.vn%2F&response_type=authorization_code&state=4oIZsSwpkljGp8Sfu7rx9x0jEGnqtJKS6guKQATs&version=2 | số tab: 1
+2026-12-04 20:41:47.845 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Form nhập SĐT/Mật khẩu xuất hiện
+2026-12-04 20:41:51.091 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: SĐT được điền vào ô input
+2026-12-04 20:42:10.665 ERROR com.kms.katalon.core.util.KeywordUtil    - ❌ FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+2026-12-04 20:42:10.825 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Cart/TC_Cart_18 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+	at com.kms.katalon.core.util.KeywordUtil.markFailedAndStop(KeywordUtil.java:31)
+	at com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:78)
+	at com.cellphones.cart.CartKeywords.waitLoginPopupClosed(CartKeywords.groovy:201)
+	at com.cellphones.cart.CartKeywords.loginViaHeader(CartKeywords.groovy:210)
+	at com.cellphones.cart.CartRunner.prep(CartRunner.groovy:42)
+	at com.cellphones.cart.CartRunner.prepB2B(CartRunner.groovy:52)
+	at com.cellphones.cart.CartRunner.c18(CartRunner.groovy:245)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.cellphones.cart.CartRunner.run(CartRunner.groovy:32)
+	at TC_Cart_18.run(TC_Cart_18:7)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_46.run(S1204_46.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-04 20:42:10.825 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Cart/TC_Cart_18
+2026-12-04 20:42:10.825 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 20:42:10.825 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Cart/TC_Cart_19
+2026-12-04 20:42:10.844 DEBUG testcase.TC_Cart_19                      - 1: CartRunner.run("Cart-19")
+2026-12-04 20:42:10.845 INFO  com.kms.katalon.core.util.KeywordUtil    - === Cart-19 ===
+2026-12-04 20:42:10.845 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 20:42:10.845 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-04 20:42:10.845 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-04 20:42:10.845 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-04 20:42:10.845 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 20:42:11.375 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 4c1620a60fe4dbd1890cf2fa8ddfc68e
+2026-12-04 20:42:11.375 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 20:42:11.375 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 20:42:11.375 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 20:42:11.375 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 20:42:11.391 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [4c1620a60fe4dbd1890cf2fa8ddfc68e, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55520}, goog:processID: 28460, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55520/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:43664/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 4c1620a60fe4dbd1890cf2fa8ddfc68e
+2026-12-04 20:42:11.393 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [4c1620a60fe4dbd1890cf2fa8ddfc68e, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55520}, goog:processID: 28460, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55520/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:43664/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 4c1620a60fe4dbd1890cf2fa8ddfc68e
+2026-12-04 20:42:20.384 INFO  com.kms.katalon.core.util.KeywordUtil    - Sau khi bấm Đăng nhập -> URL: https://smember.com.vn/login?action=login&client_id=cps&redirect_uri=https%3A%2F%2Fcellphones.com.vn%2F&response_type=authorization_code&state=p5tfYPwiFUeKEnZ1yQBVK62Eb1d1HKRPzIN9Yivs | số tab: 1
+2026-12-04 20:42:22.475 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Form nhập SĐT/Mật khẩu xuất hiện
+2026-12-04 20:42:25.381 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: SĐT được điền vào ô input
+2026-12-04 20:42:43.123 ERROR com.kms.katalon.core.util.KeywordUtil    - ❌ FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+2026-12-04 20:42:43.280 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Cart/TC_Cart_19 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+	at com.kms.katalon.core.util.KeywordUtil.markFailedAndStop(KeywordUtil.java:31)
+	at com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:78)
+	at com.cellphones.cart.CartKeywords.waitLoginPopupClosed(CartKeywords.groovy:201)
+	at com.cellphones.cart.CartKeywords.loginViaHeader(CartKeywords.groovy:210)
+	at com.cellphones.cart.CartRunner.prep(CartRunner.groovy:42)
+	at com.cellphones.cart.CartRunner.c19(CartRunner.groovy:257)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.cellphones.cart.CartRunner.run(CartRunner.groovy:32)
+	at TC_Cart_19.run(TC_Cart_19:7)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_46.run(S1204_46.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-04 20:42:43.280 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Cart/TC_Cart_19
+2026-12-04 20:42:43.283 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 20:42:43.283 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Cart/TC_Cart_20
+2026-12-04 20:42:43.301 DEBUG testcase.TC_Cart_20                      - 1: CartRunner.run("Cart-20")
+2026-12-04 20:42:43.301 INFO  com.kms.katalon.core.util.KeywordUtil    - === Cart-20 ===
+2026-12-04 20:42:43.301 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 20:42:43.302 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-04 20:42:43.302 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-04 20:42:43.302 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-04 20:42:43.303 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 20:42:43.812 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = bd5781e042dd892d5d1b953ec59e8b24
+2026-12-04 20:42:43.812 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 20:42:43.812 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 20:42:43.812 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 20:42:43.813 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 20:42:43.830 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [bd5781e042dd892d5d1b953ec59e8b24, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50857}, goog:processID: 19240, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50857/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:4633/session..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: bd5781e042dd892d5d1b953ec59e8b24
+2026-12-04 20:42:43.834 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture\n  (Session info: chrome=158.0.8127.91)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [bd5781e042dd892d5d1b953ec59e8b24, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.91, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50857}, goog:processID: 19240, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50857/devtoo..., se:cdpVersion: 158.0.8127.91, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:4633/session..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: bd5781e042dd892d5d1b953ec59e8b24
+2026-12-04 20:42:54.149 INFO  com.kms.katalon.core.util.KeywordUtil    - Sau khi bấm Đăng nhập -> URL: https://smember.com.vn/login?action=login&client_id=cps&redirect_uri=https%3A%2F%2Fcellphones.com.vn%2F&response_type=authorization_code&state=wkPS85DvEJzrhAvEk55kP07ho1IcuUqtV3bzFlSq&version=2 | số tab: 1
+2026-12-04 20:42:55.146 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Form nhập SĐT/Mật khẩu xuất hiện
+2026-12-04 20:42:58.395 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: SĐT được điền vào ô input
+2026-12-04 20:43:17.632 ERROR com.kms.katalon.core.util.KeywordUtil    - ❌ FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+2026-12-04 20:43:17.771 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Cart/TC_Cart_20 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: FAIL: Popup đăng nhập tự động đóng sau khi đăng nhập thành công
+	at com.kms.katalon.core.util.KeywordUtil.markFailedAndStop(KeywordUtil.java:31)
+	at com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:78)
+	at com.cellphones.cart.CartKeywords.waitLoginPopupClosed(CartKeywords.groovy:201)
+	at com.cellphones.cart.CartKeywords.loginViaHeader(CartKeywords.groovy:210)
+	at com.cellphones.cart.CartRunner.prep(CartRunner.groovy:42)
+	at com.cellphones.cart.CartRunner.c20(CartRunner.groovy:266)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.cellphones.cart.CartRunner.run(CartRunner.groovy:32)
+	at TC_Cart_20.run(TC_Cart_20:7)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_46.run(S1204_46.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-04 20:43:17.772 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Cart/TC_Cart_20
+2026-12-04 20:43:17.794 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-04 20:43:17.794 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/TS_Cart
+2026-12-04 20:43:17.794 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

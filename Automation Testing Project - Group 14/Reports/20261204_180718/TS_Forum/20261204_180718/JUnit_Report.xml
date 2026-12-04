@@ -1,0 +1,3739 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="TS_Forum" time="86.776" tests="11" passed="10" failures="1" errors="0" incompleted="0" skipped="0">
+   <testsuite name="TS_Forum" tests="11" passed="10" failures="1" errors="0" incompleted="0" skipped="0" time="86.776" timestamp="2026-12-04T11:07:21.222Z" hostname="Admin - Admin-PC" id="Test Suites/TS_Forum" status="FAILED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="D:\\Dam bao chat luong va kiem thu phan mem\\Final_Project\\Group14-CellphoneS-Testing\\Automation Testing Project - Group 14\\Reports\\20261204_180718\\TS_Forum\\20261204_180718"/>
+         <property name="logFiles" value="D:\\Dam bao chat luong va kiem thu phan mem\\Final_Project\\Group14-CellphoneS-Testing\\Automation Testing Project - Group 14\\Reports\\20261204_180718\\TS_Forum\\20261204_180718\\console0.log, D:\\Dam bao chat luong va kiem thu phan mem\\Final_Project\\Group14-CellphoneS-Testing\\Automation Testing Project - Group 14\\Reports\\20261204_180718\\TS_Forum\\20261204_180718\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="Admin - Admin-PC"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.7.0"/>
+         <property name="browser" value="Chrome 158.0.8127.91"/>
+         <property name="userFullName" value="Tú Nguyễn Thanh"/>
+         <property name="hostAddress" value="26.210.82.130"/>
+         <property name="sessionId" value="147480e3809bc060e7332c58065429ad"/>
+         <property name="projectName" value="Automation Testing Project - Group 14"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/Forum/TC_Forum_FR01" time="7.958" classname="Test Cases/Forum/TC_Forum_FR01" status="PASSED">
+         <system-out><![CDATA[04-12-2026T18:07:21 - [TEST_CASE][PASSED] - Test Cases/Forum/TC_Forum_FR01: Test Cases/Forum/TC_Forum_FR01
+
+04-12-2026T18:07:21 - [TEST_STEP][PASSED] - ForumHelper.openHome(): Execute JavaScript 'window.scrollTo(0, 0);' successfully
+
+04-12-2026T18:07:21 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T18:07:21 - [MESSAGE][WARNING] - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+
+04-12-2026T18:07:21 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T18:07:23 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T18:07:23 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T18:07:25 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/sforum' successfully
+
+04-12-2026T18:07:25 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T18:07:25 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:26 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:26 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:27 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:27 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:27 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:28 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:28 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:29 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollTo(0, 0);' successfully
+
+04-12-2026T18:07:29 - [TEST_STEP][PASSED] - ForumHelper.check(cleanUrl(getUrl()).startsWith(BASE), "URL thuộc " + BASE + " (thực tế: " + getUrl() + ")"): PASS - URL thuộc https://cellphones.com.vn/sforum (thực tế: https://cellphones.com.vn/sforum)
+
+04-12-2026T18:07:29 - [MESSAGE][PASSED] - Current window's url is: 'https://cellphones.com.vn/sforum'
+
+04-12-2026T18:07:29 - [MESSAGE][PASSED] - Current window's url is: 'https://cellphones.com.vn/sforum'
+
+04-12-2026T18:07:29 - [MESSAGE][INFO] - PASS - URL thuộc https://cellphones.com.vn/sforum (thực tế: https://cellphones.com.vn/sforum)
+
+04-12-2026T18:07:29 - [TEST_STEP][PASSED] - ForumHelper.check(toLowerCase().contains("sforum"), "Tiêu đề tab có cụm 'Sforum' (thực tế: " + getWindowTitle() + ")"): PASS - Tiêu đề tab có cụm 'Sforum' (thực tế: Tin tức công nghệ cập nhật 24h mới nhất - Sforum)
+
+04-12-2026T18:07:29 - [MESSAGE][PASSED] - Current window's title is: 'Tin tức công nghệ cập nhật 24h mới nhất - Sforum'
+
+04-12-2026T18:07:29 - [MESSAGE][PASSED] - Current window's title is: 'Tin tức công nghệ cập nhật 24h mới nhất - Sforum'
+
+04-12-2026T18:07:29 - [MESSAGE][INFO] - PASS - Tiêu đề tab có cụm 'Sforum' (thực tế: Tin tức công nghệ cập nhật 24h mới nhất - Sforum)
+
+04-12-2026T18:07:29 - [TEST_STEP][PASSED] - ForumHelper.check(ForumHelper.logo() != null, "Hiển thị logo Sforum"): PASS - Hiển thị logo Sforum
+
+04-12-2026T18:07:29 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+return findLogo();' successfully
+
+04-12-2026T18:07:29 - [MESSAGE][INFO] - PASS - Hiển thị logo Sforum
+
+04-12-2026T18:07:29 - [TEST_STEP][PASSED] - title = getWindowTitle().toLowerCase(): Current window's title is: 'Tin tức công nghệ cập nhật 24h mới nhất - Sforum'
+
+04-12-2026T18:07:29 - [MESSAGE][PASSED] - Current window's title is: 'Tin tức công nghệ cập nhật 24h mới nhất - Sforum'
+
+04-12-2026T18:07:29 - [TEST_STEP][PASSED] - ForumHelper.check(title.contains("sforum") && title.contains("tin tức công nghệ"), "Tiêu đề tab chứa 'Tin tức công nghệ' và 'Sforum' (thực tế: " + getWindowTitle() + ")"): PASS - Tiêu đề tab chứa 'Tin tức công nghệ' và 'Sforum' (thực tế: Tin tức công nghệ cập nhật 24h mới nhất - Sforum)
+
+04-12-2026T18:07:29 - [MESSAGE][PASSED] - Current window's title is: 'Tin tức công nghệ cập nhật 24h mới nhất - Sforum'
+
+04-12-2026T18:07:29 - [MESSAGE][INFO] - PASS - Tiêu đề tab chứa 'Tin tức công nghệ' và 'Sforum' (thực tế: Tin tức công nghệ cập nhật 24h mới nhất - Sforum)
+
+04-12-2026T18:07:29 - [TEST_STEP][PASSED] - ForumHelper.check(!(ForumHelper.containsError(ForumHelper.pageText())), "Trang không báo lỗi hệ thống"): PASS - Trang không báo lỗi hệ thống
+
+04-12-2026T18:07:29 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T18:07:29 - [MESSAGE][INFO] - PASS - Trang không báo lỗi hệ thống]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Forum/TC_Forum_FR02" time="7.203" classname="Test Cases/Forum/TC_Forum_FR02" status="PASSED">
+         <system-out><![CDATA[04-12-2026T18:07:29 - [TEST_CASE][PASSED] - Test Cases/Forum/TC_Forum_FR02: Test Cases/Forum/TC_Forum_FR02
+
+04-12-2026T18:07:29 - [TEST_STEP][PASSED] - ForumHelper.openHome(): Execute JavaScript 'window.scrollTo(0, 0);' successfully
+
+04-12-2026T18:07:29 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+04-12-2026T18:07:29 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T18:07:29 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T18:07:30 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T18:07:30 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T18:07:33 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/sforum' successfully
+
+04-12-2026T18:07:33 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T18:07:33 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:33 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:33 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:34 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:34 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:35 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:35 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:36 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:36 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollTo(0, 0);' successfully
+
+04-12-2026T18:07:36 - [TEST_STEP][PASSED] - text = ForumHelper.pageText(): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T18:07:36 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T18:07:36 - [TEST_STEP][PASSED] - missing = []: null
+
+04-12-2026T18:07:36 - [TEST_STEP][PASSED] - HOME_SECTIONS.each({ java.lang.String name -> ... }): null
+
+04-12-2026T18:07:36 - [TEST_STEP][PASSED] - ForumHelper.check(missing.isEmpty(), "Hiển thị đủ " + HOME_SECTIONS.size() + " khối. Khối bị thiếu: " + missing): PASS - Hiển thị đủ 9 khối. Khối bị thiếu: []
+
+04-12-2026T18:07:36 - [MESSAGE][INFO] - PASS - Hiển thị đủ 9 khối. Khối bị thiếu: []]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Forum/TC_Forum_FR03" time="6.611" classname="Test Cases/Forum/TC_Forum_FR03" status="PASSED">
+         <system-out><![CDATA[04-12-2026T18:07:36 - [TEST_CASE][PASSED] - Test Cases/Forum/TC_Forum_FR03: Test Cases/Forum/TC_Forum_FR03
+
+04-12-2026T18:07:36 - [TEST_STEP][PASSED] - ForumHelper.openHome(): Execute JavaScript 'window.scrollTo(0, 0);' successfully
+
+04-12-2026T18:07:36 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+04-12-2026T18:07:36 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T18:07:36 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T18:07:37 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T18:07:37 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T18:07:39 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/sforum' successfully
+
+04-12-2026T18:07:39 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T18:07:39 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:40 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:40 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:40 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:41 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:41 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:42 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:42 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:43 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollTo(0, 0);' successfully
+
+04-12-2026T18:07:43 - [TEST_STEP][PASSED] - ForumHelper.check(headerText().contains("đăng nhập"), "Header hiển thị liên kết/nút 'Đăng nhập'"): PASS - Header hiển thị liên kết/nút 'Đăng nhập'
+
+04-12-2026T18:07:43 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+var hd=document.querySelector("header")||document.body; return hd.innerText.toLowerCase();' successfully
+
+04-12-2026T18:07:43 - [MESSAGE][INFO] - PASS - Header hiển thị liên kết/nút 'Đăng nhập']]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Forum/TC_Forum_FR04" time="8.373" classname="Test Cases/Forum/TC_Forum_FR04" status="PASSED">
+         <system-out><![CDATA[04-12-2026T18:07:43 - [TEST_CASE][PASSED] - Test Cases/Forum/TC_Forum_FR04: Test Cases/Forum/TC_Forum_FR04
+
+04-12-2026T18:07:43 - [TEST_STEP][PASSED] - ForumHelper.openHome(): Execute JavaScript 'window.scrollTo(0, 0);' successfully
+
+04-12-2026T18:07:43 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+04-12-2026T18:07:43 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T18:07:43 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T18:07:43 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T18:07:43 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T18:07:46 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/sforum' successfully
+
+04-12-2026T18:07:46 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T18:07:46 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:47 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:47 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:48 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:48 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:49 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:49 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:49 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:50 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollTo(0, 0);' successfully
+
+04-12-2026T18:07:50 - [TEST_STEP][PASSED] - link = ForumHelper.firstLinkAfterHeading("Chủ đề hot", "tag"): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+
+var h=findHeading(arguments[0]); if(!h) return null;
+var mode=arguments[1];
+var list = (mode==="more") ? after(h,"a,button") : after(h,"a[href]");
+for(var i=0;i<list.length;i++){
+  var a=list[i];
+  if(a.offsetWidth===0 && a.offsetHeight===0) continue;
+  if(mode==="tag" && (a.href||"").indexOf("/sforum/tag/")>=0 && linkText(a)) return a;
+  if(mode==="article" && isArticle(a)) return a;
+  if(mode==="more"){ var t=norm(linkText(a)); if(t.indexOf("xem thêm")===0 && t.length<20) return a; }
+}
+return null;
+' successfully
+
+04-12-2026T18:07:50 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+
+var h=findHeading(arguments[0]); if(!h) return null;
+var mode=arguments[1];
+var list = (mode==="more") ? after(h,"a,button") : after(h,"a[href]");
+for(var i=0;i<list.length;i++){
+  var a=list[i];
+  if(a.offsetWidth===0 && a.offsetHeight===0) continue;
+  if(mode==="tag" && (a.href||"").indexOf("/sforum/tag/")>=0 && linkText(a)) return a;
+  if(mode==="article" && isArticle(a)) return a;
+  if(mode==="more"){ var t=norm(linkText(a)); if(t.indexOf("xem thêm")===0 && t.length<20) return a; }
+}
+return null;
+' successfully
+
+04-12-2026T18:07:50 - [TEST_STEP][PASSED] - ForumHelper.check(link != null, "Tìm thấy chủ đề đầu tiên trong khối 'Chủ đề hot'"): PASS - Tìm thấy chủ đề đầu tiên trong khối 'Chủ đề hot'
+
+04-12-2026T18:07:50 - [MESSAGE][INFO] - PASS - Tìm thấy chủ đề đầu tiên trong khối 'Chủ đề hot'
+
+04-12-2026T18:07:50 - [TEST_STEP][PASSED] - topic = replace("#", "").trim(): null
+
+04-12-2026T18:07:50 - [TEST_STEP][PASSED] - println("Chủ đề đã chọn: " + topic): null
+
+04-12-2026T18:07:50 - [TEST_STEP][PASSED] - ForumHelper.clickEl(link): Wait for page load successfully
+
+04-12-2026T18:07:50 - [MESSAGE][PASSED] - Execute JavaScript 'arguments[0].scrollIntoView({block:'center'});' successfully
+
+04-12-2026T18:07:51 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T18:07:51 - [TEST_STEP][PASSED] - ForumHelper.check(getUrl().contains("/sforum/tag/"), "Chuyển sang trang thẻ, URL chứa /sforum/tag/ (thực tế: " + getUrl() + ")"): PASS - Chuyển sang trang thẻ, URL chứa /sforum/tag/ (thực tế: https://cellphones.com.vn/sforum/tag/dtcl-mua-19)
+
+04-12-2026T18:07:51 - [MESSAGE][PASSED] - Current window's url is: 'https://cellphones.com.vn/sforum/tag/dtcl-mua-19'
+
+04-12-2026T18:07:51 - [MESSAGE][PASSED] - Current window's url is: 'https://cellphones.com.vn/sforum/tag/dtcl-mua-19'
+
+04-12-2026T18:07:51 - [MESSAGE][INFO] - PASS - Chuyển sang trang thẻ, URL chứa /sforum/tag/ (thực tế: https://cellphones.com.vn/sforum/tag/dtcl-mua-19)
+
+04-12-2026T18:07:51 - [TEST_STEP][PASSED] - h1 = ForumHelper.normText(ForumHelper.getH1()): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+var h=document.querySelector("h1"); return h ? (h.innerText||h.textContent||"").trim() : "";' successfully
+
+04-12-2026T18:07:51 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+var h=document.querySelector("h1"); return h ? (h.innerText||h.textContent||"").trim() : "";' successfully
+
+04-12-2026T18:07:51 - [TEST_STEP][PASSED] - tabTitle = ForumHelper.normText(getWindowTitle()): Current window's title is: 'Tin tức ĐTCL mùa 19 mới nhất | Sforum'
+
+04-12-2026T18:07:51 - [MESSAGE][PASSED] - Current window's title is: 'Tin tức ĐTCL mùa 19 mới nhất | Sforum'
+
+04-12-2026T18:07:51 - [TEST_STEP][PASSED] - println("H1 = '" + h1 + "' | Tiêu đề tab = '" + tabTitle + "'"): null
+
+04-12-2026T18:07:51 - [TEST_STEP][PASSED] - ForumHelper.check(h1.length() > 0 && h1.contains(topic) || topic.contains(h1) || tabTitle.contains(topic), "Trang thẻ hiển thị đúng chủ đề '" + topic + "' (H1: '" + h1 + "', tab: '" + tabTitle + "')"): PASS - Trang thẻ hiển thị đúng chủ đề 'đtcl mùa 19' (H1: 'đtcl mùa 19', tab: 'tin tức đtcl mùa 19 mới nhất | sforum')
+
+04-12-2026T18:07:51 - [MESSAGE][INFO] - PASS - Trang thẻ hiển thị đúng chủ đề 'đtcl mùa 19' (H1: 'đtcl mùa 19', tab: 'tin tức đtcl mùa 19 mới nhất | sforum')
+
+04-12-2026T18:07:51 - [TEST_STEP][PASSED] - ForumHelper.check(!(ForumHelper.containsError(ForumHelper.pageText())), "Không báo lỗi hệ thống"): PASS - Không báo lỗi hệ thống
+
+04-12-2026T18:07:51 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T18:07:51 - [MESSAGE][INFO] - PASS - Không báo lỗi hệ thống]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Forum/TC_Forum_FR05" time="8.322" classname="Test Cases/Forum/TC_Forum_FR05" status="PASSED">
+         <system-out><![CDATA[04-12-2026T18:07:51 - [TEST_CASE][PASSED] - Test Cases/Forum/TC_Forum_FR05: Test Cases/Forum/TC_Forum_FR05
+
+04-12-2026T18:07:51 - [TEST_STEP][PASSED] - ForumHelper.openHome(): Execute JavaScript 'window.scrollTo(0, 0);' successfully
+
+04-12-2026T18:07:51 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+04-12-2026T18:07:51 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T18:07:51 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T18:07:52 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T18:07:52 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T18:07:55 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/sforum' successfully
+
+04-12-2026T18:07:55 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T18:07:55 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:55 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:56 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:56 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:56 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:57 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:57 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:58 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:07:58 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollTo(0, 0);' successfully
+
+04-12-2026T18:07:58 - [TEST_STEP][PASSED] - link = ForumHelper.firstLinkAfterHeading("Nổi bật nhất", "article"): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+
+var h=findHeading(arguments[0]); if(!h) return null;
+var mode=arguments[1];
+var list = (mode==="more") ? after(h,"a,button") : after(h,"a[href]");
+for(var i=0;i<list.length;i++){
+  var a=list[i];
+  if(a.offsetWidth===0 && a.offsetHeight===0) continue;
+  if(mode==="tag" && (a.href||"").indexOf("/sforum/tag/")>=0 && linkText(a)) return a;
+  if(mode==="article" && isArticle(a)) return a;
+  if(mode==="more"){ var t=norm(linkText(a)); if(t.indexOf("xem thêm")===0 && t.length<20) return a; }
+}
+return null;
+' successfully
+
+04-12-2026T18:07:58 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+
+var h=findHeading(arguments[0]); if(!h) return null;
+var mode=arguments[1];
+var list = (mode==="more") ? after(h,"a,button") : after(h,"a[href]");
+for(var i=0;i<list.length;i++){
+  var a=list[i];
+  if(a.offsetWidth===0 && a.offsetHeight===0) continue;
+  if(mode==="tag" && (a.href||"").indexOf("/sforum/tag/")>=0 && linkText(a)) return a;
+  if(mode==="article" && isArticle(a)) return a;
+  if(mode==="more"){ var t=norm(linkText(a)); if(t.indexOf("xem thêm")===0 && t.length<20) return a; }
+}
+return null;
+' successfully
+
+04-12-2026T18:07:58 - [TEST_STEP][PASSED] - ForumHelper.check(link != null, "Tìm thấy bài đầu tiên trong khối 'Nổi bật nhất'"): PASS - Tìm thấy bài đầu tiên trong khối 'Nổi bật nhất'
+
+04-12-2026T18:07:58 - [MESSAGE][INFO] - PASS - Tìm thấy bài đầu tiên trong khối 'Nổi bật nhất'
+
+04-12-2026T18:07:58 - [TEST_STEP][PASSED] - title = ForumHelper.normText(ForumHelper.titleOf(link)): null
+
+04-12-2026T18:07:58 - [TEST_STEP][PASSED] - println("Tiêu đề đã chọn: " + title): null
+
+04-12-2026T18:07:58 - [TEST_STEP][PASSED] - ForumHelper.clickEl(link): Wait for page load successfully
+
+04-12-2026T18:07:58 - [MESSAGE][PASSED] - Execute JavaScript 'arguments[0].scrollIntoView({block:'center'});' successfully
+
+04-12-2026T18:07:59 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T18:07:59 - [TEST_STEP][PASSED] - ForumHelper.check(getUrl().startsWith(BASE + "/"), "Mở trang chi tiết bài viết, URL bắt đầu bằng " + BASE + "/ (thực tế: " + getUrl() + ")"): PASS - Mở trang chi tiết bài viết, URL bắt đầu bằng https://cellphones.com.vn/sforum/ (thực tế: https://cellphones.com.vn/sforum/can-canh-motorola-signature-27)
+
+04-12-2026T18:07:59 - [MESSAGE][PASSED] - Current window's url is: 'https://cellphones.com.vn/sforum/can-canh-motorola-signature-27'
+
+04-12-2026T18:07:59 - [MESSAGE][PASSED] - Current window's url is: 'https://cellphones.com.vn/sforum/can-canh-motorola-signature-27'
+
+04-12-2026T18:07:59 - [MESSAGE][INFO] - PASS - Mở trang chi tiết bài viết, URL bắt đầu bằng https://cellphones.com.vn/sforum/ (thực tế: https://cellphones.com.vn/sforum/can-canh-motorola-signature-27)
+
+04-12-2026T18:07:59 - [TEST_STEP][PASSED] - h1 = ForumHelper.normText(ForumHelper.getH1()): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+var h=document.querySelector("h1"); return h ? (h.innerText||h.textContent||"").trim() : "";' successfully
+
+04-12-2026T18:07:59 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+var h=document.querySelector("h1"); return h ? (h.innerText||h.textContent||"").trim() : "";' successfully
+
+04-12-2026T18:07:59 - [TEST_STEP][PASSED] - ForumHelper.check(h1.length() > 0 && h1.contains(title) || title.contains(h1), "H1 '" + h1 + "' trùng tiêu đề đã chọn '" + title + "'"): PASS - H1 'cận cảnh motorola signature 27: camera tốt nhất thế giới 2026, công nghệ lofic, cam tele 200mp' trùng tiêu đề đã chọn 'cận cảnh motorola signature 27: camera tốt nhất thế giới 2026, công nghệ lofic, cam tele 200mp'
+
+04-12-2026T18:07:59 - [MESSAGE][INFO] - PASS - H1 'cận cảnh motorola signature 27: camera tốt nhất thế giới 2026, công nghệ lofic, cam tele 200mp' trùng tiêu đề đã chọn 'cận cảnh motorola signature 27: camera tốt nhất thế giới 2026, công nghệ lofic, cam tele 200mp'
+
+04-12-2026T18:07:59 - [TEST_STEP][PASSED] - ForumHelper.check(!(ForumHelper.containsError(ForumHelper.pageText())), "Không báo lỗi hệ thống"): PASS - Không báo lỗi hệ thống
+
+04-12-2026T18:07:59 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T18:07:59 - [MESSAGE][INFO] - PASS - Không báo lỗi hệ thống]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Forum/TC_Forum_FR06-08" time="25.177" classname="Test Cases/Forum/TC_Forum_FR06-08" status="PASSED">
+         <system-out><![CDATA[04-12-2026T18:07:59 - [TEST_CASE][PASSED] - Test Cases/Forum/TC_Forum_FR06-08: Test Cases/Forum/TC_Forum_FR06-08
+
+04-12-2026T18:07:59 - [TEST_STEP][PASSED] - failures = []: null
+
+04-12-2026T18:07:59 - [TEST_STEP][PASSED] - MORE_BUTTONS.each({ java.util.List row -> ... }): Browser is closed
+
+04-12-2026T18:07:59 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+04-12-2026T18:08:00 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T18:08:00 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T18:08:00 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T18:08:00 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T18:08:03 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/sforum' successfully
+
+04-12-2026T18:08:03 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T18:08:03 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:04 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:04 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:04 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:05 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:05 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:06 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:06 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:06 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollTo(0, 0);' successfully
+
+04-12-2026T18:08:07 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+
+var h=findHeading(arguments[0]); if(!h) return null;
+var mode=arguments[1];
+var list = (mode==="more") ? after(h,"a,button") : after(h,"a[href]");
+for(var i=0;i<list.length;i++){
+  var a=list[i];
+  if(a.offsetWidth===0 && a.offsetHeight===0) continue;
+  if(mode==="tag" && (a.href||"").indexOf("/sforum/tag/")>=0 && linkText(a)) return a;
+  if(mode==="article" && isArticle(a)) return a;
+  if(mode==="more"){ var t=norm(linkText(a)); if(t.indexOf("xem thêm")===0 && t.length<20) return a; }
+}
+return null;
+' successfully
+
+04-12-2026T18:08:07 - [MESSAGE][INFO] - PASS - Khối 'Thủ thuật - Mẹo hay' có nút [Xem thêm]
+
+04-12-2026T18:08:07 - [MESSAGE][PASSED] - Execute JavaScript 'arguments[0].scrollIntoView({block:'center'});' successfully
+
+04-12-2026T18:08:08 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T18:08:08 - [MESSAGE][PASSED] - Current window's url is: 'https://cellphones.com.vn/sforum/thu-thuat'
+
+04-12-2026T18:08:08 - [MESSAGE][PASSED] - Current window's url is: 'https://cellphones.com.vn/sforum/thu-thuat'
+
+04-12-2026T18:08:08 - [MESSAGE][INFO] - PASS - Chuyển đến /sforum/thu-thuat (thực tế: https://cellphones.com.vn/sforum/thu-thuat)
+
+04-12-2026T18:08:08 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+
+var n=0, all=document.querySelectorAll("a[href]");
+for(var i=0;i<all.length;i++){ if(isArticle(all[i])) n++; }
+return n;
+' successfully
+
+04-12-2026T18:08:08 - [MESSAGE][INFO] - PASS - Trang chuyên mục có danh sách bài viết
+
+04-12-2026T18:08:08 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T18:08:08 - [MESSAGE][INFO] - PASS - Không báo lỗi hệ thống
+
+04-12-2026T18:08:08 - [MESSAGE][PASSED] - Browser is closed
+
+04-12-2026T18:08:08 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T18:08:08 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T18:08:08 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T18:08:08 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T18:08:12 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/sforum' successfully
+
+04-12-2026T18:08:12 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T18:08:12 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:12 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:13 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:13 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:13 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:14 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:14 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:15 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:15 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollTo(0, 0);' successfully
+
+04-12-2026T18:08:15 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+
+var h=findHeading(arguments[0]); if(!h) return null;
+var mode=arguments[1];
+var list = (mode==="more") ? after(h,"a,button") : after(h,"a[href]");
+for(var i=0;i<list.length;i++){
+  var a=list[i];
+  if(a.offsetWidth===0 && a.offsetHeight===0) continue;
+  if(mode==="tag" && (a.href||"").indexOf("/sforum/tag/")>=0 && linkText(a)) return a;
+  if(mode==="article" && isArticle(a)) return a;
+  if(mode==="more"){ var t=norm(linkText(a)); if(t.indexOf("xem thêm")===0 && t.length<20) return a; }
+}
+return null;
+' successfully
+
+04-12-2026T18:08:15 - [MESSAGE][INFO] - PASS - Khối 'Góc Chọn & Mua' có nút [Xem thêm]
+
+04-12-2026T18:08:15 - [MESSAGE][PASSED] - Execute JavaScript 'arguments[0].scrollIntoView({block:'center'});' successfully
+
+04-12-2026T18:08:16 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T18:08:16 - [MESSAGE][PASSED] - Current window's url is: 'https://cellphones.com.vn/sforum/tu-van'
+
+04-12-2026T18:08:16 - [MESSAGE][PASSED] - Current window's url is: 'https://cellphones.com.vn/sforum/tu-van'
+
+04-12-2026T18:08:16 - [MESSAGE][INFO] - PASS - Chuyển đến /sforum/tu-van (thực tế: https://cellphones.com.vn/sforum/tu-van)
+
+04-12-2026T18:08:16 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+
+var n=0, all=document.querySelectorAll("a[href]");
+for(var i=0;i<all.length;i++){ if(isArticle(all[i])) n++; }
+return n;
+' successfully
+
+04-12-2026T18:08:16 - [MESSAGE][INFO] - PASS - Trang chuyên mục có danh sách bài viết
+
+04-12-2026T18:08:16 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T18:08:16 - [MESSAGE][INFO] - PASS - Không báo lỗi hệ thống
+
+04-12-2026T18:08:16 - [MESSAGE][PASSED] - Browser is closed
+
+04-12-2026T18:08:16 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T18:08:16 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T18:08:17 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T18:08:17 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T18:08:20 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/sforum' successfully
+
+04-12-2026T18:08:20 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T18:08:20 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:20 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:21 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:21 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:22 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:22 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:22 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:23 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:23 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollTo(0, 0);' successfully
+
+04-12-2026T18:08:23 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+
+var h=findHeading(arguments[0]); if(!h) return null;
+var mode=arguments[1];
+var list = (mode==="more") ? after(h,"a,button") : after(h,"a[href]");
+for(var i=0;i<list.length;i++){
+  var a=list[i];
+  if(a.offsetWidth===0 && a.offsetHeight===0) continue;
+  if(mode==="tag" && (a.href||"").indexOf("/sforum/tag/")>=0 && linkText(a)) return a;
+  if(mode==="article" && isArticle(a)) return a;
+  if(mode==="more"){ var t=norm(linkText(a)); if(t.indexOf("xem thêm")===0 && t.length<20) return a; }
+}
+return null;
+' successfully
+
+04-12-2026T18:08:23 - [MESSAGE][INFO] - PASS - Khối 'S-Games' có nút [Xem thêm]
+
+04-12-2026T18:08:23 - [MESSAGE][PASSED] - Execute JavaScript 'arguments[0].scrollIntoView({block:'center'});' successfully
+
+04-12-2026T18:08:24 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T18:08:24 - [MESSAGE][PASSED] - Current window's url is: 'https://cellphones.com.vn/sforum/s-games'
+
+04-12-2026T18:08:24 - [MESSAGE][PASSED] - Current window's url is: 'https://cellphones.com.vn/sforum/s-games'
+
+04-12-2026T18:08:24 - [MESSAGE][INFO] - PASS - Chuyển đến /sforum/s-games (thực tế: https://cellphones.com.vn/sforum/s-games)
+
+04-12-2026T18:08:24 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+
+var n=0, all=document.querySelectorAll("a[href]");
+for(var i=0;i<all.length;i++){ if(isArticle(all[i])) n++; }
+return n;
+' successfully
+
+04-12-2026T18:08:24 - [MESSAGE][INFO] - PASS - Trang chuyên mục có danh sách bài viết
+
+04-12-2026T18:08:24 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T18:08:24 - [MESSAGE][INFO] - PASS - Không báo lỗi hệ thống
+
+04-12-2026T18:08:25 - [MESSAGE][PASSED] - Browser is closed
+
+04-12-2026T18:08:25 - [TEST_STEP][PASSED] - ForumHelper.check(failures.isEmpty(), "Tất cả nút [Xem thêm] hoạt động. Lỗi: " + failures): PASS - Tất cả nút [Xem thêm] hoạt động. Lỗi: []
+
+04-12-2026T18:08:25 - [MESSAGE][INFO] - PASS - Tất cả nút [Xem thêm] hoạt động. Lỗi: []]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Forum/TC_Forum_FR09" time="5.076" classname="Test Cases/Forum/TC_Forum_FR09" status="PASSED">
+         <system-out><![CDATA[04-12-2026T18:08:25 - [TEST_CASE][PASSED] - Test Cases/Forum/TC_Forum_FR09: Test Cases/Forum/TC_Forum_FR09
+
+04-12-2026T18:08:25 - [TEST_STEP][PASSED] - ForumHelper.openPage(ARTICLE_URL): Wait for page load successfully
+
+04-12-2026T18:08:25 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T18:08:25 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T18:08:25 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T18:08:25 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T18:08:28 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/sforum/tren-tay-iphone-duo' successfully
+
+04-12-2026T18:08:28 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T18:08:28 - [TEST_STEP][PASSED] - logo = ForumHelper.logo(): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+return findLogo();' successfully
+
+04-12-2026T18:08:28 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+return findLogo();' successfully
+
+04-12-2026T18:08:28 - [TEST_STEP][PASSED] - ForumHelper.check(logo != null, "Trang bài viết hiển thị logo Sforum ở đầu trang"): PASS - Trang bài viết hiển thị logo Sforum ở đầu trang
+
+04-12-2026T18:08:28 - [MESSAGE][INFO] - PASS - Trang bài viết hiển thị logo Sforum ở đầu trang
+
+04-12-2026T18:08:28 - [TEST_STEP][PASSED] - ForumHelper.clickEl(logo): Wait for page load successfully
+
+04-12-2026T18:08:28 - [MESSAGE][PASSED] - Execute JavaScript 'arguments[0].scrollIntoView({block:'center'});' successfully
+
+04-12-2026T18:08:30 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T18:08:30 - [TEST_STEP][PASSED] - ForumHelper.check(ForumHelper.cleanUrl(getUrl()) == BASE, "Chuyển về trang chủ " + BASE + " (thực tế: " + getUrl() + ")"): PASS - Chuyển về trang chủ https://cellphones.com.vn/sforum (thực tế: https://cellphones.com.vn/sforum)
+
+04-12-2026T18:08:30 - [MESSAGE][PASSED] - Current window's url is: 'https://cellphones.com.vn/sforum'
+
+04-12-2026T18:08:30 - [MESSAGE][PASSED] - Current window's url is: 'https://cellphones.com.vn/sforum'
+
+04-12-2026T18:08:30 - [MESSAGE][INFO] - PASS - Chuyển về trang chủ https://cellphones.com.vn/sforum (thực tế: https://cellphones.com.vn/sforum)
+
+04-12-2026T18:08:30 - [TEST_STEP][PASSED] - ForumHelper.check(!(ForumHelper.containsError(ForumHelper.pageText())), "Không báo lỗi hệ thống"): PASS - Không báo lỗi hệ thống
+
+04-12-2026T18:08:30 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T18:08:30 - [MESSAGE][INFO] - PASS - Không báo lỗi hệ thống]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Forum/TC_Forum_FR13" time="3.834" classname="Test Cases/Forum/TC_Forum_FR13" status="PASSED">
+         <system-out><![CDATA[04-12-2026T18:08:30 - [TEST_CASE][PASSED] - Test Cases/Forum/TC_Forum_FR13: Test Cases/Forum/TC_Forum_FR13
+
+04-12-2026T18:08:30 - [TEST_STEP][PASSED] - ForumHelper.openPage(ARTICLE_URL): Wait for page load successfully
+
+04-12-2026T18:08:30 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+04-12-2026T18:08:30 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T18:08:30 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T18:08:30 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T18:08:30 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T18:08:33 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/sforum/tren-tay-iphone-duo' successfully
+
+04-12-2026T18:08:33 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T18:08:33 - [TEST_STEP][PASSED] - h1 = ForumHelper.getH1(): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+var h=document.querySelector("h1"); return h ? (h.innerText||h.textContent||"").trim() : "";' successfully
+
+04-12-2026T18:08:33 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+var h=document.querySelector("h1"); return h ? (h.innerText||h.textContent||"").trim() : "";' successfully
+
+04-12-2026T18:08:33 - [TEST_STEP][PASSED] - text = ForumHelper.pageText(): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T18:08:33 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T18:08:33 - [TEST_STEP][PASSED] - ForumHelper.check(h1.length() > 0, "Có tiêu đề bài viết (H1): '" + h1 + "'"): PASS - Có tiêu đề bài viết (H1): 'Trên tay iPhone Duo chính hãng: Tỉ lệ màn hình mới lạ, phần mềm cho máy gập, màn hình phủ nano và còn gì nữa?'
+
+04-12-2026T18:08:33 - [MESSAGE][INFO] - PASS - Có tiêu đề bài viết (H1): 'Trên tay iPhone Duo chính hãng: Tỉ lệ màn hình mới lạ, phần mềm cho máy gập, màn hình phủ nano và còn gì nữa?'
+
+04-12-2026T18:08:33 - [TEST_STEP][PASSED] - ForumHelper.check(text.contains(AUTHOR_NAME.toLowerCase()), "Hiển thị tên tác giả '" + AUTHOR_NAME + "'"): PASS - Hiển thị tên tác giả 'Jay Nguyen'
+
+04-12-2026T18:08:33 - [MESSAGE][INFO] - PASS - Hiển thị tên tác giả 'Jay Nguyen'
+
+04-12-2026T18:08:33 - [TEST_STEP][PASSED] - ForumHelper.check(text.contains("cập nhật"), "Hiển thị ngày cập nhật"): PASS - Hiển thị ngày cập nhật
+
+04-12-2026T18:08:33 - [MESSAGE][INFO] - PASS - Hiển thị ngày cập nhật
+
+04-12-2026T18:08:33 - [TEST_STEP][PASSED] - ForumHelper.check(ForumHelper.imageCount() > 0, "Nội dung bài có hình ảnh"): PASS - Nội dung bài có hình ảnh
+
+04-12-2026T18:08:33 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+
+var scope=document.querySelector("article")||document.querySelector("main")||document.body;
+return scope.querySelectorAll("img").length;
+' successfully
+
+04-12-2026T18:08:33 - [MESSAGE][INFO] - PASS - Nội dung bài có hình ảnh
+
+04-12-2026T18:08:33 - [TEST_STEP][PASSED] - ForumHelper.check(toLowerCase().contains(ARTICLE_TITLE_KEYWORD.toLowerCase()), "Tiêu đề tab có cụm '" + ARTICLE_TITLE_KEYWORD + "' (thực tế: " + getWindowTitle() + ")"): PASS - Tiêu đề tab có cụm 'iPhone Duo' (thực tế: Trên tay iPhone Duo chính hãng: Mới lạ, màn hình phủ nano)
+
+04-12-2026T18:08:33 - [MESSAGE][PASSED] - Current window's title is: 'Trên tay iPhone Duo chính hãng: Mới lạ, màn hình phủ nano'
+
+04-12-2026T18:08:33 - [MESSAGE][PASSED] - Current window's title is: 'Trên tay iPhone Duo chính hãng: Mới lạ, màn hình phủ nano'
+
+04-12-2026T18:08:33 - [MESSAGE][INFO] - PASS - Tiêu đề tab có cụm 'iPhone Duo' (thực tế: Trên tay iPhone Duo chính hãng: Mới lạ, màn hình phủ nano)
+
+04-12-2026T18:08:33 - [TEST_STEP][PASSED] - ForumHelper.check(!(ForumHelper.containsError(text)), "Không báo lỗi hệ thống"): PASS - Không báo lỗi hệ thống
+
+04-12-2026T18:08:33 - [MESSAGE][INFO] - PASS - Không báo lỗi hệ thống]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Forum/TC_Forum_FR14" time="4.122" classname="Test Cases/Forum/TC_Forum_FR14" status="FAILED">
+         <failure type="FAILED" message="Test Cases/Forum/TC_Forum_FR14 FAILED.&#xa;Reason:&#xa;com.kms.katalon.core.exception.StepFailedException: FAIL - Trang bài viết có breadcrumb&#xa;	at com.kms.katalon.core.util.KeywordUtil.markFailed(KeywordUtil.java:19)&#xa;	at com.cellphones.forum.ForumHelper.check(ForumHelper.groovy:186)&#xa;	at TC_Forum_FR14.run(TC_Forum_FR14:29)&#xa;	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)&#xa;	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)&#xa;	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)&#xa;	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)&#xa;	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)&#xa;	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)&#xa;	at S1204_41.run(S1204_41.groovy:41)&#xa;	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)&#xa;"/>
+         <system-out><![CDATA[04-12-2026T18:08:33 - [TEST_CASE][FAILED] - Test Cases/Forum/TC_Forum_FR14: Test Cases/Forum/TC_Forum_FR14 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: FAIL - Trang bài viết có breadcrumb
+	at com.kms.katalon.core.util.KeywordUtil.markFailed(KeywordUtil.java:19)
+	at com.cellphones.forum.ForumHelper.check(ForumHelper.groovy:186)
+	at TC_Forum_FR14.run(TC_Forum_FR14:29)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_41.run(S1204_41.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+
+04-12-2026T18:08:33 - [TEST_STEP][PASSED] - ForumHelper.openPage(ARTICLE_URL): Wait for page load successfully
+
+04-12-2026T18:08:33 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+04-12-2026T18:08:34 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T18:08:34 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T18:08:34 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T18:08:34 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T18:08:37 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/sforum/tren-tay-iphone-duo' successfully
+
+04-12-2026T18:08:37 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T18:08:37 - [TEST_STEP][PASSED] - bc = ForumHelper.breadcrumbText(): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+
+var bc=findBreadcrumb();
+return bc ? norm(bc.innerText) : "";
+' successfully
+
+04-12-2026T18:08:38 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+
+var bc=findBreadcrumb();
+return bc ? norm(bc.innerText) : "";
+' successfully
+
+04-12-2026T18:08:38 - [TEST_STEP][FAILED] - ForumHelper.check(bc.length() > 0, "Trang bài viết có breadcrumb"): FAIL - Trang bài viết có breadcrumb
+
+04-12-2026T18:08:38 - [MESSAGE][FAILED] - FAIL - Trang bài viết có breadcrumb
+
+04-12-2026T18:08:38 - [TEST_STEP][PASSED] - i1 = bc.indexOf("trang chủ"): null
+
+04-12-2026T18:08:38 - [TEST_STEP][PASSED] - i2 = bc.indexOf("trên tay"): null
+
+04-12-2026T18:08:38 - [TEST_STEP][PASSED] - i3 = bc.indexOf("di động"): null
+
+04-12-2026T18:08:38 - [TEST_STEP][FAILED] - ForumHelper.check(i1 >= 0 && i2 > i1 && i3 > i2, "Breadcrumb gồm: Trang chủ > Trên tay > Di động (thực tế: '" + bc + "')"): FAIL - Breadcrumb gồm: Trang chủ > Trên tay > Di động (thực tế: '')
+
+04-12-2026T18:08:38 - [MESSAGE][FAILED] - FAIL - Breadcrumb gồm: Trang chủ > Trên tay > Di động (thực tế: '')
+
+04-12-2026T18:08:38 - [TEST_STEP][PASSED] - item = ForumHelper.breadcrumbLink("Trên tay"): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+
+var bc=findBreadcrumb();
+if(!bc) return null;
+var as=bc.querySelectorAll("a"), want=norm(arguments[0]);
+for(var i=0;i<as.length;i++){ if(norm(as[i].textContent)===want) return as[i]; }
+return null;
+' successfully
+
+04-12-2026T18:08:38 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+
+var bc=findBreadcrumb();
+if(!bc) return null;
+var as=bc.querySelectorAll("a"), want=norm(arguments[0]);
+for(var i=0;i<as.length;i++){ if(norm(as[i].textContent)===want) return as[i]; }
+return null;
+' successfully
+
+04-12-2026T18:08:38 - [TEST_STEP][FAILED] - ForumHelper.check(item != null, "Có liên kết 'Trên tay' trong breadcrumb"): FAIL - Có liên kết 'Trên tay' trong breadcrumb
+
+04-12-2026T18:08:38 - [MESSAGE][FAILED] - FAIL - Có liên kết 'Trên tay' trong breadcrumb
+
+04-12-2026T18:08:38 - [TEST_STEP][FAILED] - ForumHelper.clickEl(item): FAIL - Không tìm thấy phần tử cần click
+
+04-12-2026T18:08:38 - [MESSAGE][FAILED] - FAIL - Không tìm thấy phần tử cần click
+
+04-12-2026T18:08:38 - [TEST_STEP][PASSED] - ForumHelper.check(getUrl().contains("/sforum/tren-tay"), "Chuyển đến /sforum/tren-tay (thực tế: " + getUrl() + ")"): PASS - Chuyển đến /sforum/tren-tay (thực tế: https://cellphones.com.vn/sforum/tren-tay-iphone-duo)
+
+04-12-2026T18:08:38 - [MESSAGE][PASSED] - Current window's url is: 'https://cellphones.com.vn/sforum/tren-tay-iphone-duo'
+
+04-12-2026T18:08:38 - [MESSAGE][PASSED] - Current window's url is: 'https://cellphones.com.vn/sforum/tren-tay-iphone-duo'
+
+04-12-2026T18:08:38 - [MESSAGE][INFO] - PASS - Chuyển đến /sforum/tren-tay (thực tế: https://cellphones.com.vn/sforum/tren-tay-iphone-duo)
+
+04-12-2026T18:08:38 - [TEST_STEP][PASSED] - ForumHelper.check(!(ForumHelper.containsError(ForumHelper.pageText())), "Không báo lỗi hệ thống"): PASS - Không báo lỗi hệ thống
+
+04-12-2026T18:08:38 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T18:08:38 - [MESSAGE][INFO] - PASS - Không báo lỗi hệ thống]]></system-out>
+         <system-err><![CDATA[04-12-2026T18:08:33 - [TEST_CASE][FAILED] - Test Cases/Forum/TC_Forum_FR14: Test Cases/Forum/TC_Forum_FR14 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: FAIL - Trang bài viết có breadcrumb
+	at com.kms.katalon.core.util.KeywordUtil.markFailed(KeywordUtil.java:19)
+	at com.cellphones.forum.ForumHelper.check(ForumHelper.groovy:186)
+	at TC_Forum_FR14.run(TC_Forum_FR14:29)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_41.run(S1204_41.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Forum/TC_Forum_FR24" time="1.278" classname="Test Cases/Forum/TC_Forum_FR24" status="PASSED">
+         <system-out><![CDATA[04-12-2026T18:08:38 - [TEST_CASE][PASSED] - Test Cases/Forum/TC_Forum_FR24: Test Cases/Forum/TC_Forum_FR24
+
+04-12-2026T18:08:38 - [TEST_STEP][PASSED] - ForumHelper.openPage(BAD_ARTICLE_URL): Wait for page load successfully
+
+04-12-2026T18:08:38 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+04-12-2026T18:08:38 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T18:08:38 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T18:08:38 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T18:08:38 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T18:08:39 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/sforum/bai-viet-khong-ton-tai-xyz' successfully
+
+04-12-2026T18:08:39 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T18:08:39 - [TEST_STEP][PASSED] - text = ForumHelper.pageText(): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T18:08:39 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T18:08:39 - [TEST_STEP][PASSED] - ForumHelper.check(!(ForumHelper.containsError(text)), "Không lộ lỗi hệ thống (exception, stack trace, lỗi SQL)"): PASS - Không lộ lỗi hệ thống (exception, stack trace, lỗi SQL)
+
+04-12-2026T18:08:39 - [MESSAGE][INFO] - PASS - Không lộ lỗi hệ thống (exception, stack trace, lỗi SQL)
+
+04-12-2026T18:08:39 - [TEST_STEP][PASSED] - ForumHelper.check(getUrl().contains("cellphones.com.vn"), "Vẫn ở trong website (thực tế: " + getUrl() + ")"): PASS - Vẫn ở trong website (thực tế: https://cellphones.com.vn/sforum/bai-viet-khong-ton-tai-xyz)
+
+04-12-2026T18:08:39 - [MESSAGE][PASSED] - Current window's url is: 'https://cellphones.com.vn/sforum/bai-viet-khong-ton-tai-xyz'
+
+04-12-2026T18:08:39 - [MESSAGE][PASSED] - Current window's url is: 'https://cellphones.com.vn/sforum/bai-viet-khong-ton-tai-xyz'
+
+04-12-2026T18:08:39 - [MESSAGE][INFO] - PASS - Vẫn ở trong website (thực tế: https://cellphones.com.vn/sforum/bai-viet-khong-ton-tai-xyz)
+
+04-12-2026T18:08:39 - [TEST_STEP][PASSED] - ForumHelper.check(trim().length() > 0, "Hiển thị trang không tìm thấy thân thiện hoặc trang hợp lệ (không phải trang trắng)"): PASS - Hiển thị trang không tìm thấy thân thiện hoặc trang hợp lệ (không phải trang trắng)
+
+04-12-2026T18:08:39 - [MESSAGE][INFO] - PASS - Hiển thị trang không tìm thấy thân thiện hoặc trang hợp lệ (không phải trang trắng)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Forum/TC_Forum_FR29" time="8.676" classname="Test Cases/Forum/TC_Forum_FR29" status="PASSED">
+         <system-out><![CDATA[04-12-2026T18:08:39 - [TEST_CASE][PASSED] - Test Cases/Forum/TC_Forum_FR29: Test Cases/Forum/TC_Forum_FR29
+
+04-12-2026T18:08:39 - [TEST_STEP][PASSED] - try: null
+
+04-12-2026T18:08:39 - [TEST_STEP][PASSED] - ForumHelper.openMobileBrowser(): null
+
+04-12-2026T18:08:39 - [TEST_STEP][PASSED] - catch (Throwable t): Viewport size mismatch (500x500).
+
+04-12-2026T18:08:39 - [TEST_STEP][PASSED] - println("Không bật được mobile emulation, dùng setViewPortSize: " + t.getMessage()): null
+
+04-12-2026T18:08:39 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T18:08:39 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+04-12-2026T18:08:39 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T18:08:39 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T18:08:40 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T18:08:40 - [TEST_STEP][WARNING] - setViewPortSize(MOBILE_WIDTH, MOBILE_HEIGHT): Viewport size mismatch (500x500).
+
+04-12-2026T18:08:40 - [MESSAGE][INFO] - Viewport size mismatch (500x812). Trying to set it again.
+
+04-12-2026T18:08:41 - [MESSAGE][WARNING] - Viewport size mismatch (500x500).
+
+04-12-2026T18:08:41 - [TEST_STEP][PASSED] - navigateToUrl(BASE): Navigate to 'https://cellphones.com.vn/sforum' successfully
+
+04-12-2026T18:08:44 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/sforum' successfully
+
+04-12-2026T18:08:44 - [TEST_STEP][PASSED] - waitForPageLoad(30): Wait for page load successfully
+
+04-12-2026T18:08:44 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T18:08:44 - [TEST_STEP][PASSED] - ForumHelper.scrollThrough(): Execute JavaScript 'window.scrollTo(0, 0);' successfully
+
+04-12-2026T18:08:44 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:45 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:45 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:45 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:46 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:46 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:47 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:47 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T18:08:47 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollTo(0, 0);' successfully
+
+04-12-2026T18:08:47 - [TEST_STEP][PASSED] - info = ForumHelper.scrollInfo(): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+return [document.documentElement.scrollWidth, window.innerWidth];' successfully
+
+04-12-2026T18:08:47 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+return [document.documentElement.scrollWidth, window.innerWidth];' successfully
+
+04-12-2026T18:08:47 - [TEST_STEP][PASSED] - scrollWidth = info[0].longValue(): null
+
+04-12-2026T18:08:47 - [TEST_STEP][PASSED] - innerWidth = info[1].longValue(): null
+
+04-12-2026T18:08:47 - [TEST_STEP][PASSED] - println("scrollWidth=" + scrollWidth + ", innerWidth=" + innerWidth): null
+
+04-12-2026T18:08:47 - [TEST_STEP][PASSED] - ForumHelper.check(innerWidth <= 500, "Cửa sổ đã ở kích thước điện thoại (innerWidth=" + innerWidth + ")"): PASS - Cửa sổ đã ở kích thước điện thoại (innerWidth=500)
+
+04-12-2026T18:08:47 - [MESSAGE][INFO] - PASS - Cửa sổ đã ở kích thước điện thoại (innerWidth=500)
+
+04-12-2026T18:08:47 - [TEST_STEP][PASSED] - ForumHelper.check(scrollWidth <= innerWidth + 1, "Trang không bị cuộn ngang (scrollWidth=" + scrollWidth + " <= innerWidth=" + innerWidth + ")"): PASS - Trang không bị cuộn ngang (scrollWidth=485 <= innerWidth=500)
+
+04-12-2026T18:08:47 - [MESSAGE][INFO] - PASS - Trang không bị cuộn ngang (scrollWidth=485 <= innerWidth=500)
+
+04-12-2026T18:08:47 - [TEST_STEP][PASSED] - ForumHelper.check(ForumHelper.logo() != null, "Vẫn hiển thị logo Sforum"): PASS - Vẫn hiển thị logo Sforum
+
+04-12-2026T18:08:47 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+return findLogo();' successfully
+
+04-12-2026T18:08:47 - [MESSAGE][INFO] - PASS - Vẫn hiển thị logo Sforum
+
+04-12-2026T18:08:47 - [TEST_STEP][PASSED] - ForumHelper.check(ForumHelper.articleLinkCount() > 0, "Vẫn hiển thị danh sách bài viết"): PASS - Vẫn hiển thị danh sách bài viết
+
+04-12-2026T18:08:47 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+
+var n=0, all=document.querySelectorAll("a[href]");
+for(var i=0;i<all.length;i++){ if(isArticle(all[i])) n++; }
+return n;
+' successfully
+
+04-12-2026T18:08:47 - [MESSAGE][INFO] - PASS - Vẫn hiển thị danh sách bài viết]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[04-12-2026T18:07:21 - [TEST_SUITE][FAILED] - TS_Forum: null]]></system-out>
+      <system-err><![CDATA[04-12-2026T18:07:21 - [TEST_SUITE][FAILED] - TS_Forum: null]]></system-err>
+   </testsuite>
+</testsuites>

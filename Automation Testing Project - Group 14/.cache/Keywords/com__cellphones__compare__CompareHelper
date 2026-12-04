@@ -1,0 +1,10 @@
+{
+  "keywordFileContentHash": "3CA5676272D92CD26A71FC38D359B96D",
+  "keywordClasses": [
+    {
+      "name": "com.cellphones.compare.CompareHelper",
+      "keywordMethods": []
+    }
+  ],
+  "javadocParsed": true
+}

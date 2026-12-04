@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Forum_FR24</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Tú Nguyễn Thanh</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Tú Nguyễn Thanh</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>6a3e33c0-d678-4ee0-b1ba-085d3b8da22d</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>6a3e33c0-d678-4ee0-b1ba-085d3b8da22d</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2461d1ae-9231-43ef-ac08-f268c250ac09</testCaseGuid>
+</TestCaseEntity>

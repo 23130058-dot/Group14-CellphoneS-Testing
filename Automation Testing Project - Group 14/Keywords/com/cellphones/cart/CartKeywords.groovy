@@ -74,9 +74,16 @@ class CartKeywords {
 
 	// ---- Kiểm tra (hard assert, có log rõ ràng) ----
 	static void check(boolean cond, String msg) {
-		if (cond) KeywordUtil.markPassed('PASS: ' + msg)
-		else KeywordUtil.markFailedAndStop('FAIL: ' + msg)
+	if (cond) {
+		KeywordUtil.markPassed('PASS: ' + msg)
+	} else {
+		try {
+			WebUI.takeScreenshot()
+			KeywordUtil.logInfo("URL=" + getCurrentUrl() + " | số tab=" + driver().getWindowHandles().size())
+		} catch (Exception e) { }
+		KeywordUtil.markFailedAndStop('FAIL: ' + msg)
 	}
+}
 
 	static void checkEq(Object actual, Object expected, String msg) {
 		check(actual == expected, msg + " | actual=[${actual}] expected=[${expected}]")
@@ -193,23 +200,34 @@ class CartKeywords {
 	}
 
 	static void waitLoginPopupClosed() {
-		boolean closed = false
-		for (int i = 0; i < T * 2; i++) {
-			if (!anyDisplayed(CartLocators.LOGIN_PHONE)) { closed = true; break }
-			WebUI.delay(0.5)
-		}
-		check(closed, 'Popup đăng nhập tự động đóng sau khi đăng nhập thành công')
-		pause(1)
+	boolean done = false
+	for (int i = 0; i < 60; i++) {                     // tối đa ~30s
+		String url = ''
+		try { url = getCurrentUrl() } catch (Exception e) { }
+		if (!url.contains('smember.com.vn')) { done = true; break }
+		WebUI.delay(0.5)
 	}
+	check(done, "Đăng nhập xong, đã rời trang Smember | URL=${getCurrentUrl()}")
+	WebUI.waitForPageLoad(T)
+	pause(2)
+}
 
-	static void loginViaHeader() {
-		if (isLoggedIn()) return
-		openLoginPopupFromHeader()
-		pause(1)
-		submitLogin(CartConfig.PHONE, CartConfig.PASSWORD)
-		waitLoginPopupClosed()
-		check(isLoggedIn(), 'Đăng nhập thành công')
+static boolean waitLoggedIn(int sec = 15) {
+	for (int i = 0; i < sec * 2; i++) {
+		if (!anyDisplayed(CartLocators.HEADER_LOGIN)) return true
+		WebUI.delay(0.5)
 	}
+	return false
+}
+
+static void loginViaHeader() {
+	if (isLoggedIn()) return
+	openLoginPopupFromHeader()
+	pause(1)
+	submitLogin(CartConfig.PHONE, CartConfig.PASSWORD)
+	waitLoginPopupClosed()
+	check(waitLoggedIn(), 'Đăng nhập thành công')
+}
 
 	/** Tìm nút Giỏ hàng trên header (thử lần lượt các xpath ứng viên). */
 //	static WebElement headerCartEl() {

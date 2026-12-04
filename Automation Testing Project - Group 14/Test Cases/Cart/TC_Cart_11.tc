@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
    <description></description>
-   <name>Cart-01</name>
+   <name>TC_Cart_11</name>
    <tag></tag>
    <integratedEntity>
       <productName>TESTOPS</productName>
@@ -27,5 +27,5 @@
    </integratedEntity>
    <comment></comment>
    <recordOption>OTHER</recordOption>
-   <testCaseGuid>32b1b4bb-d434-456a-baf5-12f381a3ed24</testCaseGuid>
+   <testCaseGuid>48e58821-5b0f-4d25-9f8f-cc024da5c998</testCaseGuid>
 </TestCaseEntity>

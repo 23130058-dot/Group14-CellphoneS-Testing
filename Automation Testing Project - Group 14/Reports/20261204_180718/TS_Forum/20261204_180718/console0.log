@@ -1,0 +1,316 @@
+[0.010s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "groovy.lang.GroovyClassLoader"). To use archived non-system classes, this property must not be set
+2026-12-04 18:07:20.669 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\Admin\.katalon\packages\KS-11.7.0\configuration\org.eclipse.osgi\166\0\.cp\resources\logback\logback-execution.xml
+2026-12-04 18:07:20.672 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: D:\Dam bao chat luong va kiem thu phan mem\Final_Project\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Include\config\log.properties
+2026-12-04 18:07:21.145 WARN  c.k.execution.application.ExecutionMain  - No AI service configuration provided, skipping AI service initialization
+2026-12-04 18:07:21.170 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/TS_Forum
+2026-12-04 18:07:21.237 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Tú Nguyễn Thanh
+2026-12-04 18:07:21.238 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = Automation Testing Project - Group 14
+2026-12-04 18:07:21.240 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = Admin - Admin-PC
+2026-12-04 18:07:21.241 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-04 18:07:21.241 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 26.210.82.130
+2026-12-04 18:07:21.242 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.7.0
+2026-12-04 18:07:21.342 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 18:07:21.343 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Forum/TC_Forum_FR01
+2026-12-04 18:07:21.624 DEBUG testcase.TC_Forum_FR01                   - 1: ForumHelper.openHome()
+2026-12-04 18:07:21.854 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 18:07:21.868 WARN  c.k.k.core.webui.driver.DriverFactory    - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+2026-12-04 18:07:21.891 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 18:07:22.985 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 811b443a88a651c78fb5a91122d74c2c
+2026-12-04 18:07:22.986 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 18:07:22.986 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 18:07:22.987 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 18:07:22.993 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 18:07:29.178 DEBUG testcase.TC_Forum_FR01                   - 2: ForumHelper.check(cleanUrl(getUrl()).startsWith(BASE), "URL thuộc " + BASE + " (thực tế: " + getUrl() + ")")
+2026-12-04 18:07:29.220 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - URL thuộc https://cellphones.com.vn/sforum (thực tế: https://cellphones.com.vn/sforum)
+2026-12-04 18:07:29.221 DEBUG testcase.TC_Forum_FR01                   - 3: ForumHelper.check(toLowerCase().contains("sforum"), "Tiêu đề tab có cụm 'Sforum' (thực tế: " + getWindowTitle() + ")")
+2026-12-04 18:07:29.242 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Tiêu đề tab có cụm 'Sforum' (thực tế: Tin tức công nghệ cập nhật 24h mới nhất - Sforum)
+2026-12-04 18:07:29.243 DEBUG testcase.TC_Forum_FR01                   - 4: ForumHelper.check(ForumHelper.logo() != null, "Hiển thị logo Sforum")
+2026-12-04 18:07:29.267 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Hiển thị logo Sforum
+2026-12-04 18:07:29.268 DEBUG testcase.TC_Forum_FR01                   - 5: title = getWindowTitle().toLowerCase()
+2026-12-04 18:07:29.275 DEBUG testcase.TC_Forum_FR01                   - 6: ForumHelper.check(title.contains("sforum") && title.contains("tin tức công nghệ"), "Tiêu đề tab chứa 'Tin tức công nghệ' và 'Sforum' (thực tế: " + getWindowTitle() + ")")
+2026-12-04 18:07:29.283 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Tiêu đề tab chứa 'Tin tức công nghệ' và 'Sforum' (thực tế: Tin tức công nghệ cập nhật 24h mới nhất - Sforum)
+2026-12-04 18:07:29.284 DEBUG testcase.TC_Forum_FR01                   - 7: ForumHelper.check(!(ForumHelper.containsError(ForumHelper.pageText())), "Trang không báo lỗi hệ thống")
+2026-12-04 18:07:29.299 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Trang không báo lỗi hệ thống
+2026-12-04 18:07:29.301 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Forum/TC_Forum_FR01
+2026-12-04 18:07:29.304 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 18:07:29.304 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Forum/TC_Forum_FR02
+2026-12-04 18:07:29.382 DEBUG testcase.TC_Forum_FR02                   - 1: ForumHelper.openHome()
+2026-12-04 18:07:29.383 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-04 18:07:29.533 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 18:07:29.534 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 18:07:30.070 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 702404b922f55e41a7e6443eb094d1f9
+2026-12-04 18:07:30.071 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 18:07:30.071 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 18:07:30.071 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 18:07:30.072 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 18:07:36.486 DEBUG testcase.TC_Forum_FR02                   - 2: text = ForumHelper.pageText()
+2026-12-04 18:07:36.498 DEBUG testcase.TC_Forum_FR02                   - 3: missing = []
+2026-12-04 18:07:36.501 DEBUG testcase.TC_Forum_FR02                   - 4: HOME_SECTIONS.each({ java.lang.String name -> ... })
+2026-12-04 18:07:36.504 DEBUG testcase.TC_Forum_FR02                   - 5: ForumHelper.check(missing.isEmpty(), "Hiển thị đủ " + HOME_SECTIONS.size() + " khối. Khối bị thiếu: " + missing)
+2026-12-04 18:07:36.506 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Hiển thị đủ 9 khối. Khối bị thiếu: []
+2026-12-04 18:07:36.507 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Forum/TC_Forum_FR02
+2026-12-04 18:07:36.511 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 18:07:36.511 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Forum/TC_Forum_FR03
+2026-12-04 18:07:36.563 DEBUG testcase.TC_Forum_FR03                   - 1: ForumHelper.openHome()
+2026-12-04 18:07:36.565 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-04 18:07:36.713 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 18:07:36.715 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 18:07:37.246 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 27c5c6dea73e6f61f6861e6a35f8a359
+2026-12-04 18:07:37.246 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 18:07:37.246 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 18:07:37.247 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 18:07:37.247 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 18:07:43.096 DEBUG testcase.TC_Forum_FR03                   - 2: ForumHelper.check(headerText().contains("đăng nhập"), "Header hiển thị liên kết/nút 'Đăng nhập'")
+2026-12-04 18:07:43.119 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Header hiển thị liên kết/nút 'Đăng nhập'
+2026-12-04 18:07:43.122 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Forum/TC_Forum_FR03
+2026-12-04 18:07:43.124 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 18:07:43.124 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Forum/TC_Forum_FR04
+2026-12-04 18:07:43.200 DEBUG testcase.TC_Forum_FR04                   - 1: ForumHelper.openHome()
+2026-12-04 18:07:43.201 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-04 18:07:43.352 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 18:07:43.354 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 18:07:43.828 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = ada059ef1811311daad87af07e692728
+2026-12-04 18:07:43.831 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 18:07:43.831 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 18:07:43.831 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 18:07:43.832 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 18:07:50.271 DEBUG testcase.TC_Forum_FR04                   - 2: link = ForumHelper.firstLinkAfterHeading("Chủ đề hot", "tag")
+2026-12-04 18:07:50.294 DEBUG testcase.TC_Forum_FR04                   - 3: ForumHelper.check(link != null, "Tìm thấy chủ đề đầu tiên trong khối 'Chủ đề hot'")
+2026-12-04 18:07:50.295 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Tìm thấy chủ đề đầu tiên trong khối 'Chủ đề hot'
+2026-12-04 18:07:50.296 DEBUG testcase.TC_Forum_FR04                   - 4: topic = replace("#", "").trim()
+2026-12-04 18:07:50.316 DEBUG testcase.TC_Forum_FR04                   - 5: println("Chủ đề đã chọn: " + topic)
+Chủ đề đã chọn: đtcl mùa 19
+2026-12-04 18:07:50.321 DEBUG testcase.TC_Forum_FR04                   - 6: ForumHelper.clickEl(link)
+2026-12-04 18:07:51.447 DEBUG testcase.TC_Forum_FR04                   - 7: ForumHelper.check(getUrl().contains("/sforum/tag/"), "Chuyển sang trang thẻ, URL chứa /sforum/tag/ (thực tế: " + getUrl() + ")")
+2026-12-04 18:07:51.460 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Chuyển sang trang thẻ, URL chứa /sforum/tag/ (thực tế: https://cellphones.com.vn/sforum/tag/dtcl-mua-19)
+2026-12-04 18:07:51.461 DEBUG testcase.TC_Forum_FR04                   - 8: h1 = ForumHelper.normText(ForumHelper.getH1())
+2026-12-04 18:07:51.478 DEBUG testcase.TC_Forum_FR04                   - 9: tabTitle = ForumHelper.normText(getWindowTitle())
+2026-12-04 18:07:51.484 DEBUG testcase.TC_Forum_FR04                   - 10: println("H1 = '" + h1 + "' | Tiêu đề tab = '" + tabTitle + "'")
+H1 = 'đtcl mùa 19' | Tiêu đề tab = 'tin tức đtcl mùa 19 mới nhất | sforum'
+2026-12-04 18:07:51.486 DEBUG testcase.TC_Forum_FR04                   - 11: ForumHelper.check(h1.length() > 0 && h1.contains(topic) || topic.contains(h1) || tabTitle.contains(topic), "Trang thẻ hiển thị đúng chủ đề '" + topic + "' (H1: '" + h1 + "', tab: '" + tabTitle + "')")
+2026-12-04 18:07:51.487 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Trang thẻ hiển thị đúng chủ đề 'đtcl mùa 19' (H1: 'đtcl mùa 19', tab: 'tin tức đtcl mùa 19 mới nhất | sforum')
+2026-12-04 18:07:51.489 DEBUG testcase.TC_Forum_FR04                   - 12: ForumHelper.check(!(ForumHelper.containsError(ForumHelper.pageText())), "Không báo lỗi hệ thống")
+2026-12-04 18:07:51.496 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Không báo lỗi hệ thống
+2026-12-04 18:07:51.497 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Forum/TC_Forum_FR04
+2026-12-04 18:07:51.502 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 18:07:51.502 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Forum/TC_Forum_FR05
+2026-12-04 18:07:51.562 DEBUG testcase.TC_Forum_FR05                   - 1: ForumHelper.openHome()
+2026-12-04 18:07:51.563 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-04 18:07:51.705 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 18:07:51.706 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 18:07:52.208 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 40224aa92831100e4945c4f99562363b
+2026-12-04 18:07:52.209 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 18:07:52.209 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 18:07:52.209 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 18:07:52.211 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 18:07:58.634 DEBUG testcase.TC_Forum_FR05                   - 2: link = ForumHelper.firstLinkAfterHeading("Nổi bật nhất", "article")
+2026-12-04 18:07:58.656 DEBUG testcase.TC_Forum_FR05                   - 3: ForumHelper.check(link != null, "Tìm thấy bài đầu tiên trong khối 'Nổi bật nhất'")
+2026-12-04 18:07:58.657 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Tìm thấy bài đầu tiên trong khối 'Nổi bật nhất'
+2026-12-04 18:07:58.658 DEBUG testcase.TC_Forum_FR05                   - 4: title = ForumHelper.normText(ForumHelper.titleOf(link))
+2026-12-04 18:07:58.673 DEBUG testcase.TC_Forum_FR05                   - 5: println("Tiêu đề đã chọn: " + title)
+Tiêu đề đã chọn: cận cảnh motorola signature 27: camera tốt nhất thế giới 2026, công nghệ lofic, cam tele 200mp
+2026-12-04 18:07:58.675 DEBUG testcase.TC_Forum_FR05                   - 6: ForumHelper.clickEl(link)
+2026-12-04 18:07:59.777 DEBUG testcase.TC_Forum_FR05                   - 7: ForumHelper.check(getUrl().startsWith(BASE + "/"), "Mở trang chi tiết bài viết, URL bắt đầu bằng " + BASE + "/ (thực tế: " + getUrl() + ")")
+2026-12-04 18:07:59.803 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Mở trang chi tiết bài viết, URL bắt đầu bằng https://cellphones.com.vn/sforum/ (thực tế: https://cellphones.com.vn/sforum/can-canh-motorola-signature-27)
+2026-12-04 18:07:59.804 DEBUG testcase.TC_Forum_FR05                   - 8: h1 = ForumHelper.normText(ForumHelper.getH1())
+2026-12-04 18:07:59.813 DEBUG testcase.TC_Forum_FR05                   - 9: ForumHelper.check(h1.length() > 0 && h1.contains(title) || title.contains(h1), "H1 '" + h1 + "' trùng tiêu đề đã chọn '" + title + "'")
+2026-12-04 18:07:59.814 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - H1 'cận cảnh motorola signature 27: camera tốt nhất thế giới 2026, công nghệ lofic, cam tele 200mp' trùng tiêu đề đã chọn 'cận cảnh motorola signature 27: camera tốt nhất thế giới 2026, công nghệ lofic, cam tele 200mp'
+2026-12-04 18:07:59.814 DEBUG testcase.TC_Forum_FR05                   - 10: ForumHelper.check(!(ForumHelper.containsError(ForumHelper.pageText())), "Không báo lỗi hệ thống")
+2026-12-04 18:07:59.823 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Không báo lỗi hệ thống
+2026-12-04 18:07:59.824 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Forum/TC_Forum_FR05
+2026-12-04 18:07:59.826 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 18:07:59.826 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Forum/TC_Forum_FR06-08
+2026-12-04 18:07:59.901 DEBUG testcase.TC_Forum_FR06-08                - 1: failures = []
+2026-12-04 18:07:59.902 DEBUG testcase.TC_Forum_FR06-08                - 2: MORE_BUTTONS.each({ java.util.List row -> ... })
+=== Kiểm tra khối: Thủ thuật - Mẹo hay -> /sforum/thu-thuat
+2026-12-04 18:07:59.909 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-04 18:08:00.059 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 18:08:00.062 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 18:08:00.572 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = d3330d06769cd3c3f90d8e3f873d4193
+2026-12-04 18:08:00.572 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 18:08:00.572 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 18:08:00.573 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 18:08:00.573 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 18:08:07.015 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Khối 'Thủ thuật - Mẹo hay' có nút [Xem thêm]
+2026-12-04 18:08:08.130 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Chuyển đến /sforum/thu-thuat (thực tế: https://cellphones.com.vn/sforum/thu-thuat)
+2026-12-04 18:08:08.139 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Trang chuyên mục có danh sách bài viết
+2026-12-04 18:08:08.147 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Không báo lỗi hệ thống
+=== Kiểm tra khối: Góc Chọn & Mua -> /sforum/tu-van
+2026-12-04 18:08:08.321 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 18:08:08.321 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 18:08:08.842 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = c8d776113a1b3238cbfb69b7125bce8a
+2026-12-04 18:08:08.843 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 18:08:08.843 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 18:08:08.843 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 18:08:08.844 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 18:08:15.586 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Khối 'Góc Chọn & Mua' có nút [Xem thêm]
+2026-12-04 18:08:16.693 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Chuyển đến /sforum/tu-van (thực tế: https://cellphones.com.vn/sforum/tu-van)
+2026-12-04 18:08:16.701 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Trang chuyên mục có danh sách bài viết
+2026-12-04 18:08:16.708 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Không báo lỗi hệ thống
+=== Kiểm tra khối: S-Games -> /sforum/s-games
+2026-12-04 18:08:16.885 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 18:08:16.886 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 18:08:17.380 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = d1b0f9a59c363ff6ed1ab476e6916be2
+2026-12-04 18:08:17.380 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 18:08:17.380 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 18:08:17.380 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 18:08:17.381 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 18:08:23.714 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Khối 'S-Games' có nút [Xem thêm]
+2026-12-04 18:08:24.831 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Chuyển đến /sforum/s-games (thực tế: https://cellphones.com.vn/sforum/s-games)
+2026-12-04 18:08:24.837 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Trang chuyên mục có danh sách bài viết
+2026-12-04 18:08:24.845 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Không báo lỗi hệ thống
+2026-12-04 18:08:25.001 DEBUG testcase.TC_Forum_FR06-08                - 3: ForumHelper.check(failures.isEmpty(), "Tất cả nút [Xem thêm] hoạt động. Lỗi: " + failures)
+2026-12-04 18:08:25.002 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Tất cả nút [Xem thêm] hoạt động. Lỗi: []
+2026-12-04 18:08:25.003 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Forum/TC_Forum_FR06-08
+2026-12-04 18:08:25.005 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 18:08:25.005 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Forum/TC_Forum_FR09
+2026-12-04 18:08:25.049 DEBUG testcase.TC_Forum_FR09                   - 1: ForumHelper.openPage(ARTICLE_URL)
+2026-12-04 18:08:25.050 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 18:08:25.051 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 18:08:25.527 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 0e22e714bb0c20baffc4316697901e27
+2026-12-04 18:08:25.528 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 18:08:25.528 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 18:08:25.529 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 18:08:25.529 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 18:08:28.925 DEBUG testcase.TC_Forum_FR09                   - 2: logo = ForumHelper.logo()
+2026-12-04 18:08:28.937 DEBUG testcase.TC_Forum_FR09                   - 3: ForumHelper.check(logo != null, "Trang bài viết hiển thị logo Sforum ở đầu trang")
+2026-12-04 18:08:28.938 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Trang bài viết hiển thị logo Sforum ở đầu trang
+2026-12-04 18:08:28.939 DEBUG testcase.TC_Forum_FR09                   - 4: ForumHelper.clickEl(logo)
+2026-12-04 18:08:30.050 DEBUG testcase.TC_Forum_FR09                   - 5: ForumHelper.check(ForumHelper.cleanUrl(getUrl()) == BASE, "Chuyển về trang chủ " + BASE + " (thực tế: " + getUrl() + ")")
+2026-12-04 18:08:30.068 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Chuyển về trang chủ https://cellphones.com.vn/sforum (thực tế: https://cellphones.com.vn/sforum)
+2026-12-04 18:08:30.069 DEBUG testcase.TC_Forum_FR09                   - 6: ForumHelper.check(!(ForumHelper.containsError(ForumHelper.pageText())), "Không báo lỗi hệ thống")
+2026-12-04 18:08:30.080 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Không báo lỗi hệ thống
+2026-12-04 18:08:30.081 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Forum/TC_Forum_FR09
+2026-12-04 18:08:30.082 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 18:08:30.082 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Forum/TC_Forum_FR13
+2026-12-04 18:08:30.124 DEBUG testcase.TC_Forum_FR13                   - 1: ForumHelper.openPage(ARTICLE_URL)
+2026-12-04 18:08:30.125 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-04 18:08:30.266 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 18:08:30.268 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 18:08:30.759 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 23fba2f2da9412a7b1a7ab7dfe1628bc
+2026-12-04 18:08:30.759 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 18:08:30.759 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 18:08:30.759 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 18:08:30.759 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 18:08:33.874 DEBUG testcase.TC_Forum_FR13                   - 2: h1 = ForumHelper.getH1()
+2026-12-04 18:08:33.880 DEBUG testcase.TC_Forum_FR13                   - 3: text = ForumHelper.pageText()
+2026-12-04 18:08:33.888 DEBUG testcase.TC_Forum_FR13                   - 4: ForumHelper.check(h1.length() > 0, "Có tiêu đề bài viết (H1): '" + h1 + "'")
+2026-12-04 18:08:33.889 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Có tiêu đề bài viết (H1): 'Trên tay iPhone Duo chính hãng: Tỉ lệ màn hình mới lạ, phần mềm cho máy gập, màn hình phủ nano và còn gì nữa?'
+2026-12-04 18:08:33.889 DEBUG testcase.TC_Forum_FR13                   - 5: ForumHelper.check(text.contains(AUTHOR_NAME.toLowerCase()), "Hiển thị tên tác giả '" + AUTHOR_NAME + "'")
+2026-12-04 18:08:33.891 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Hiển thị tên tác giả 'Jay Nguyen'
+2026-12-04 18:08:33.891 DEBUG testcase.TC_Forum_FR13                   - 6: ForumHelper.check(text.contains("cập nhật"), "Hiển thị ngày cập nhật")
+2026-12-04 18:08:33.892 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Hiển thị ngày cập nhật
+2026-12-04 18:08:33.892 DEBUG testcase.TC_Forum_FR13                   - 7: ForumHelper.check(ForumHelper.imageCount() > 0, "Nội dung bài có hình ảnh")
+2026-12-04 18:08:33.899 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Nội dung bài có hình ảnh
+2026-12-04 18:08:33.900 DEBUG testcase.TC_Forum_FR13                   - 8: ForumHelper.check(toLowerCase().contains(ARTICLE_TITLE_KEYWORD.toLowerCase()), "Tiêu đề tab có cụm '" + ARTICLE_TITLE_KEYWORD + "' (thực tế: " + getWindowTitle() + ")")
+2026-12-04 18:08:33.914 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Tiêu đề tab có cụm 'iPhone Duo' (thực tế: Trên tay iPhone Duo chính hãng: Mới lạ, màn hình phủ nano)
+2026-12-04 18:08:33.915 DEBUG testcase.TC_Forum_FR13                   - 9: ForumHelper.check(!(ForumHelper.containsError(text)), "Không báo lỗi hệ thống")
+2026-12-04 18:08:33.915 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Không báo lỗi hệ thống
+2026-12-04 18:08:33.916 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Forum/TC_Forum_FR13
+2026-12-04 18:08:33.919 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 18:08:33.919 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Forum/TC_Forum_FR14
+2026-12-04 18:08:33.980 DEBUG testcase.TC_Forum_FR14                   - 1: ForumHelper.openPage(ARTICLE_URL)
+2026-12-04 18:08:33.981 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-04 18:08:34.109 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 18:08:34.111 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 18:08:34.632 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 1a25a8157d4bc8582c439c4d7522959e
+2026-12-04 18:08:34.632 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 18:08:34.632 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 18:08:34.633 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 18:08:34.633 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 18:08:37.994 DEBUG testcase.TC_Forum_FR14                   - 2: bc = ForumHelper.breadcrumbText()
+2026-12-04 18:08:38.004 DEBUG testcase.TC_Forum_FR14                   - 3: ForumHelper.check(bc.length() > 0, "Trang bài viết có breadcrumb")
+2026-12-04 18:08:38.005 ERROR com.kms.katalon.core.util.KeywordUtil    - ❌ FAIL - Trang bài viết có breadcrumb
+2026-12-04 18:08:38.006 DEBUG testcase.TC_Forum_FR14                   - 4: i1 = bc.indexOf("trang chủ")
+2026-12-04 18:08:38.006 DEBUG testcase.TC_Forum_FR14                   - 5: i2 = bc.indexOf("trên tay")
+2026-12-04 18:08:38.007 DEBUG testcase.TC_Forum_FR14                   - 6: i3 = bc.indexOf("di động")
+2026-12-04 18:08:38.008 DEBUG testcase.TC_Forum_FR14                   - 7: ForumHelper.check(i1 >= 0 && i2 > i1 && i3 > i2, "Breadcrumb gồm: Trang chủ > Trên tay > Di động (thực tế: '" + bc + "')")
+2026-12-04 18:08:38.009 ERROR com.kms.katalon.core.util.KeywordUtil    - ❌ FAIL - Breadcrumb gồm: Trang chủ > Trên tay > Di động (thực tế: '')
+2026-12-04 18:08:38.009 DEBUG testcase.TC_Forum_FR14                   - 8: item = ForumHelper.breadcrumbLink("Trên tay")
+2026-12-04 18:08:38.019 DEBUG testcase.TC_Forum_FR14                   - 9: ForumHelper.check(item != null, "Có liên kết 'Trên tay' trong breadcrumb")
+2026-12-04 18:08:38.019 ERROR com.kms.katalon.core.util.KeywordUtil    - ❌ FAIL - Có liên kết 'Trên tay' trong breadcrumb
+2026-12-04 18:08:38.020 DEBUG testcase.TC_Forum_FR14                   - 10: ForumHelper.clickEl(item)
+2026-12-04 18:08:38.021 ERROR com.kms.katalon.core.util.KeywordUtil    - ❌ FAIL - Không tìm thấy phần tử cần click
+2026-12-04 18:08:38.021 DEBUG testcase.TC_Forum_FR14                   - 11: ForumHelper.check(getUrl().contains("/sforum/tren-tay"), "Chuyển đến /sforum/tren-tay (thực tế: " + getUrl() + ")")
+2026-12-04 18:08:38.029 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Chuyển đến /sforum/tren-tay (thực tế: https://cellphones.com.vn/sforum/tren-tay-iphone-duo)
+2026-12-04 18:08:38.031 DEBUG testcase.TC_Forum_FR14                   - 12: ForumHelper.check(!(ForumHelper.containsError(ForumHelper.pageText())), "Không báo lỗi hệ thống")
+2026-12-04 18:08:38.037 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Không báo lỗi hệ thống
+2026-12-04 18:08:38.039 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Forum/TC_Forum_FR14 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: FAIL - Trang bài viết có breadcrumb
+	at com.kms.katalon.core.util.KeywordUtil.markFailed(KeywordUtil.java:19)
+	at com.cellphones.forum.ForumHelper.check(ForumHelper.groovy:186)
+	at TC_Forum_FR14.run(TC_Forum_FR14:29)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1204_41.run(S1204_41.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-04 18:08:38.041 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Forum/TC_Forum_FR14
+2026-12-04 18:08:38.043 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 18:08:38.043 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Forum/TC_Forum_FR24
+2026-12-04 18:08:38.084 DEBUG testcase.TC_Forum_FR24                   - 1: ForumHelper.openPage(BAD_ARTICLE_URL)
+2026-12-04 18:08:38.085 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-04 18:08:38.221 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 18:08:38.222 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 18:08:38.672 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 0a3e34e3056c9f10a20dd3cbc1b7c2df
+2026-12-04 18:08:38.673 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 18:08:38.673 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 18:08:38.673 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 18:08:38.673 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 18:08:39.296 DEBUG testcase.TC_Forum_FR24                   - 2: text = ForumHelper.pageText()
+2026-12-04 18:08:39.304 DEBUG testcase.TC_Forum_FR24                   - 3: ForumHelper.check(!(ForumHelper.containsError(text)), "Không lộ lỗi hệ thống (exception, stack trace, lỗi SQL)")
+2026-12-04 18:08:39.305 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Không lộ lỗi hệ thống (exception, stack trace, lỗi SQL)
+2026-12-04 18:08:39.306 DEBUG testcase.TC_Forum_FR24                   - 4: ForumHelper.check(getUrl().contains("cellphones.com.vn"), "Vẫn ở trong website (thực tế: " + getUrl() + ")")
+2026-12-04 18:08:39.318 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Vẫn ở trong website (thực tế: https://cellphones.com.vn/sforum/bai-viet-khong-ton-tai-xyz)
+2026-12-04 18:08:39.319 DEBUG testcase.TC_Forum_FR24                   - 5: ForumHelper.check(trim().length() > 0, "Hiển thị trang không tìm thấy thân thiện hoặc trang hợp lệ (không phải trang trắng)")
+2026-12-04 18:08:39.319 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Hiển thị trang không tìm thấy thân thiện hoặc trang hợp lệ (không phải trang trắng)
+2026-12-04 18:08:39.321 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Forum/TC_Forum_FR24
+2026-12-04 18:08:39.322 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 18:08:39.322 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Forum/TC_Forum_FR29
+2026-12-04 18:08:39.383 DEBUG testcase.TC_Forum_FR29                   - 1: try
+2026-12-04 18:08:39.384 DEBUG testcase.TC_Forum_FR29                   - 1: ForumHelper.openMobileBrowser()
+2026-12-04 18:08:39.386 DEBUG testcase.TC_Forum_FR29                   - 2: catch (Throwable t)
+2026-12-04 18:08:39.386 DEBUG testcase.TC_Forum_FR29                   - 1: println("Không bật được mobile emulation, dùng setViewPortSize: " + t.getMessage())
+Không bật được mobile emulation, dùng setViewPortSize: No signature of method: static com.kms.katalon.core.webui.driver.DriverFactory.getChromeDriverPath() is applicable for argument types: () values: []
+2026-12-04 18:08:39.402 DEBUG testcase.TC_Forum_FR29                   - 2: openBrowser("")
+2026-12-04 18:08:39.403 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-04 18:08:39.498 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 18:08:39.499 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 18:08:39.993 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 147480e3809bc060e7332c58065429ad
+2026-12-04 18:08:39.993 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 18:08:39.993 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 18:08:39.994 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 18:08:39.994 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 18:08:40.001 DEBUG testcase.TC_Forum_FR29                   - 3: setViewPortSize(MOBILE_WIDTH, MOBILE_HEIGHT)
+2026-12-04 18:08:40.399 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Viewport size mismatch (500x812). Trying to set it again.
+2026-12-04 18:08:41.512 WARN  c.k.k.c.w.k.b.SetViewPortSizeKeyword     - Viewport size mismatch (500x500).
+2026-12-04 18:08:41.513 DEBUG testcase.TC_Forum_FR29                   - 4: navigateToUrl(BASE)
+2026-12-04 18:08:44.576 DEBUG testcase.TC_Forum_FR29                   - 5: waitForPageLoad(30)
+2026-12-04 18:08:44.586 DEBUG testcase.TC_Forum_FR29                   - 6: ForumHelper.scrollThrough()
+2026-12-04 18:08:47.943 DEBUG testcase.TC_Forum_FR29                   - 7: info = ForumHelper.scrollInfo()
+2026-12-04 18:08:47.969 DEBUG testcase.TC_Forum_FR29                   - 8: scrollWidth = info[0].longValue()
+2026-12-04 18:08:47.970 DEBUG testcase.TC_Forum_FR29                   - 9: innerWidth = info[1].longValue()
+2026-12-04 18:08:47.970 DEBUG testcase.TC_Forum_FR29                   - 10: println("scrollWidth=" + scrollWidth + ", innerWidth=" + innerWidth)
+scrollWidth=485, innerWidth=500
+2026-12-04 18:08:47.973 DEBUG testcase.TC_Forum_FR29                   - 11: ForumHelper.check(innerWidth <= 500, "Cửa sổ đã ở kích thước điện thoại (innerWidth=" + innerWidth + ")")
+2026-12-04 18:08:47.973 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Cửa sổ đã ở kích thước điện thoại (innerWidth=500)
+2026-12-04 18:08:47.974 DEBUG testcase.TC_Forum_FR29                   - 12: ForumHelper.check(scrollWidth <= innerWidth + 1, "Trang không bị cuộn ngang (scrollWidth=" + scrollWidth + " <= innerWidth=" + innerWidth + ")")
+2026-12-04 18:08:47.977 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Trang không bị cuộn ngang (scrollWidth=485 <= innerWidth=500)
+2026-12-04 18:08:47.978 DEBUG testcase.TC_Forum_FR29                   - 13: ForumHelper.check(ForumHelper.logo() != null, "Vẫn hiển thị logo Sforum")
+2026-12-04 18:08:47.988 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Vẫn hiển thị logo Sforum
+2026-12-04 18:08:47.989 DEBUG testcase.TC_Forum_FR29                   - 14: ForumHelper.check(ForumHelper.articleLinkCount() > 0, "Vẫn hiển thị danh sách bài viết")
+2026-12-04 18:08:47.996 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Vẫn hiển thị danh sách bài viết
+2026-12-04 18:08:47.998 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Forum/TC_Forum_FR29
+2026-12-04 18:08:48.145 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-04 18:08:48.145 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/TS_Forum
+2026-12-04 18:08:48.145 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

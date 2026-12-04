@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
    <description></description>
-   <name>Cart-02</name>
+   <name>TC_Cart_01</name>
    <tag></tag>
    <integratedEntity>
       <productName>TESTOPS</productName>
@@ -11,12 +11,12 @@
             <value>Tú Nguyễn Thanh</value>
          </entry>
          <entry>
-            <key>lastModifiedByName</key>
-            <value>Tú Nguyễn Thanh</value>
-         </entry>
-         <entry>
             <key>createdByUuid</key>
             <value>6a3e33c0-d678-4ee0-b1ba-085d3b8da22d</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Tú Nguyễn Thanh</value>
          </entry>
          <entry>
             <key>lastModifiedByUuid</key>
@@ -27,5 +27,5 @@
    </integratedEntity>
    <comment></comment>
    <recordOption>OTHER</recordOption>
-   <testCaseGuid>aa116398-6afb-4b18-9d74-580c282a59ae</testCaseGuid>
+   <testCaseGuid>32b1b4bb-d434-456a-baf5-12f381a3ed24</testCaseGuid>
 </TestCaseEntity>

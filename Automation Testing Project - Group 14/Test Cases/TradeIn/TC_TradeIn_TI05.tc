@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>TI05: Chọn nhóm Laptop chuyển đến trang thu cũ laptop</description>
+   <name>TC_TradeIn_TI05</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7c10ae40-762d-56da-8045-845680e7d42c</testCaseGuid>
+</TestCaseEntity>

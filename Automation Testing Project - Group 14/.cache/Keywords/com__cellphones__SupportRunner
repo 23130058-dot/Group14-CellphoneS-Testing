@@ -1,0 +1,43 @@
+{
+  "keywordFileContentHash": "8C666B4F217AD9A65ECE5220B8D845E4",
+  "keywordClasses": [
+    {
+      "name": "com.cellphones.SupportRunner",
+      "keywordMethods": [
+        {
+          "name": "run",
+          "parameters": [
+            {
+              "name": "tcId",
+              "initialExpression": "",
+              "type": {
+                "fullClassName": "java.lang.String",
+                "unresolvedClassName": "String",
+                "isArray": false,
+                "isGnericsPlaceHolder": false,
+                "hasImmutableClassName": false,
+                "genericsTypes": [],
+                "errorOnParsing": false
+              }
+            },
+            {
+              "name": "mode",
+              "initialExpression": "",
+              "type": {
+                "fullClassName": "java.lang.String",
+                "unresolvedClassName": "String",
+                "isArray": false,
+                "isGnericsPlaceHolder": false,
+                "hasImmutableClassName": false,
+                "genericsTypes": [],
+                "errorOnParsing": false
+              }
+            }
+          ],
+          "javadoc": ""
+        }
+      ]
+    }
+  ],
+  "javadocParsed": true
+}

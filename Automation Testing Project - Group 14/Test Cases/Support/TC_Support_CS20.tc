@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>CS20: Trang Liên hệ trên màn hình điện thoại (375x812) không bị tràn ngang</description>
+   <name>TC_Support_CS20</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c8d7c29d-e0a7-5d7b-a154-9c7ad59eee6a</testCaseGuid>
+</TestCaseEntity>

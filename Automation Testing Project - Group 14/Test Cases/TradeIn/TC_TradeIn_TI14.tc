@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>TI14: Tiêu đề tab trình duyệt nêu đúng nội dung trang</description>
+   <name>TC_TradeIn_TI14</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0b18a06d-f2c0-55ad-8a0f-811d79b4597b</testCaseGuid>
+</TestCaseEntity>

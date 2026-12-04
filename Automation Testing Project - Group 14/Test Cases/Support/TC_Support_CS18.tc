@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>CS18: Tiêu đề tab trang Liên hệ nêu đúng nội dung</description>
+   <name>TC_Support_CS18</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b3e0f2e2-c0aa-5f3d-92b3-67a520cebfb1</testCaseGuid>
+</TestCaseEntity>

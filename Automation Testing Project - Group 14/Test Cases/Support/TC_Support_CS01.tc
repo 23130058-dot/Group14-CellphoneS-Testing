@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>CS01: Hiển thị trang Liên hệ</description>
+   <name>TC_Support_CS01</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>501b93ad-0720-52bb-831f-43673016717a</testCaseGuid>
+</TestCaseEntity>

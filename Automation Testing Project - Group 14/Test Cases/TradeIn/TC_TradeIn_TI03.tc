@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>TI03: Chọn nhóm iPhone chuyển đến trang thu cũ iPhone</description>
+   <name>TC_TradeIn_TI03</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4fb025a7-c7af-5484-90b2-1ec2a9a7527e</testCaseGuid>
+</TestCaseEntity>

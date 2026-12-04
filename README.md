@@ -13,9 +13,9 @@ Repo lưu trữ tài liệu thiết kế kiểm thử (Test Design, Test Cases, 
 | :---: | :--- | :---: | :--- |
 | 1 | Lê Thanh Trường | 23130356 | Trang chủ & Điều hướng, Chi tiết sản phẩm, Đăng nhập Smember |
 | 2 | Văn Võ Chí Đạt | 23130058 | Tìm kiếm sản phẩm, Hỗ trợ khách hàng, Thu cũ đổi mới |
-| 3 | Nguyễn Trần Xuân Đào | 23130044 | |
+| 3 | Nguyễn Trần Xuân Đào | 23130044 | | 
 | 4 | Nguyễn Hữu Huy | 23130136 | |
-| 5 | Nguyễn Thanh Tu | 23130362 | |
+| 5 | Nguyễn Thanh Tu | 23130362 | | Giỏ hàng, Diễn đàn tin tức SForum, So sánh sản phẩm |
 
 ## 4. Công nghệ và công cụ sử dụng
 - **Công cụ Automation chính:** Katalon Studio (v11.7.0)
@@ -36,14 +36,16 @@ Group14-CellphoneS-Testing/
 │   ├── Reports/                             # Kết quả chạy test, log và ảnh chụp màn hình do Katalon xuất ra
 │   ├── Scripts/                             # Mã nguồn Groovy của các Test Case
 │   ├── Test Cases/                          # Test Case chia theo phân hệ
-│   │   ├── Cart/                            # Cart-01 .. Cart-04
+│   │   ├── Cart/                            # 26 TC_Cart_xx
+│   │   ├── Compare/                         # 10 Test Cases (id: 02, 03, 04, 06, 10, 14, 15, 16, 20, 24)
+│   │   ├── Forum/                           # 13 Test Cases (id: 01, 02, 03, 04, 05, 06, 07, 08, 09, 13, 14, 24, 294)
 │   │   ├── HomePage/                        # TC_HomePgage
 │   │   ├── Login/                           # TC_Login, TC_Logic
 │   │   ├── Product/                         # TC_Product
 │   │   ├── ProductList/                     # Dao_23130044/ & Huy_23130136/ (mỗi thư mục 19 TC_DSSP_xx)
 │   │   ├── Search/                          # TC_Search & 23 TC_Search_SPxx
 │   │   ├── Support/                         # 22 TC_Support_CSxx
-│   │   └── TradeIn/                         # 18 TC_TradeIn_TIxx
+│   │   └── TradeIn/                         # 18 TC_TradeIn_TIxx  
 │   ├── Test Suites/                         # Bộ chạy theo nhóm (TS_Group14_Full, TS_Cart, TS_Login, TS_Search, TS_Support, TS_TradeIn, TS_ProductList_*)
 │   └── _NeedsFix/                           # Các bản nháp cũ hoặc phần đang lưu để chỉnh sửa lại
 ├── automation-plan/                         # Kế hoạch kiểm thử tự động

@@ -15,7 +15,7 @@ Repo lưu trữ tài liệu thiết kế kiểm thử (Test Design, Test Cases, 
 | 2 | Văn Võ Chí Đạt | 23130058 | Tìm kiếm sản phẩm, Hỗ trợ khách hàng, Thu cũ đổi mới |
 | 3 | Nguyễn Trần Xuân Đào | 23130044 | | 
 | 4 | Nguyễn Hữu Huy | 23130136 | |
-| 5 | Nguyễn Thanh Tu | 23130362 | | Giỏ hàng, Diễn đàn tin tức SForum, So sánh sản phẩm |
+| 5 | Nguyễn Thanh Tú | 23130362 | Giỏ hàng, Diễn đàn tin tức SForum, So sánh sản phẩm |
 
 ## 4. Công nghệ và công cụ sử dụng
 - **Công cụ Automation chính:** Katalon Studio (v11.7.0)

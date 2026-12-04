@@ -80,8 +80,8 @@ Trong cửa sổ **Tests Explorer** của Katalon Studio, mở đúng Test Suite
   - Chạy qua Test Suite: `Test Suites/TS_ProductList_Dao` hoặc từng case trong `Test Cases/ProductList/Dao_23130044/`.
 - **Nguyễn Hữu Huy (Danh sách sản phẩm):**
   - Chạy qua Test Suite: `Test Suites/TS_ProductList_Huy` hoặc từng case trong `Test Cases/ProductList/Huy_23130136/`.
-- **Nguyễn Thanh Tu (Giỏ hàng):**
-  - Chạy qua Test Suite: `Test Suites/TS_Cart` hoặc chạy lẻ `Cart-01` đến `Cart-04` trong `Test Cases/Cart/`.
+- **Nguyễn Thanh Tú (Giỏ hàng):**
+  - Chạy qua Test Suite: `Test Suites/TS_Cart`, `Test Suites/TS_Compare`, `Test Suites/TS_Forum`.
 
 ## 8. Hướng dẫn chạy toàn bộ Test Suite
 1. Trong Katalon Studio, mở `Test Suites/TS_Group14_Full` (hiện đang tổng hợp 62 test case gồm `Search`, `Login` và `ProductList`).

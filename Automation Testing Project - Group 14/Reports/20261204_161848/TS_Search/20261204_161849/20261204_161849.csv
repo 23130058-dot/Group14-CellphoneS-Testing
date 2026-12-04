@@ -1,0 +1,71 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS_Search,Chrome 158.0.8127.108,Tim kiem san pham - Van Vo Chi Dat,,04-12-2026 16:18:57,04-12-2026 16:28:12,9m - 15.056s,FAILED
+,,,,,,,
+Test Cases/Search/TC_Search_SP01,Chrome 158.0.8127.108,"SP01: Tìm kiếm với tên sản phẩm đầy đủ, hợp lệ",,04-12-2026 16:18:58,04-12-2026 16:19:22,24.319s,PASSED
+"SearchRunner.run(""SP01"", ""iPhone 15"", ""iphone 15"", ""valid"")",Chrome 158.0.8127.108,,,04-12-2026 16:18:58,04-12-2026 16:19:22,23.803s,PASSED
+,,,,,,,
+Test Cases/Search/TC_Search_SP02,Chrome 158.0.8127.108,SP02: Tìm kiếm bằng cách click biểu tượng kính lúp,,04-12-2026 16:19:22,04-12-2026 16:19:41,19.071s,FAILED
+"SearchRunner.run(""SP02"", ""iPhone 15"", ""iphone 15"", ""valid_button"")",Chrome 158.0.8127.108,,,04-12-2026 16:19:22,04-12-2026 16:19:41,19.011s,PASSED
+,,,,,,,
+Test Cases/Search/TC_Search_SP03,Chrome 158.0.8127.108,SP03: Tìm kiếm theo tên hãng,,04-12-2026 16:19:41,04-12-2026 16:20:02,20.894s,PASSED
+"SearchRunner.run(""SP03"", ""Samsung"", ""samsung"", ""valid"")",Chrome 158.0.8127.108,,,04-12-2026 16:19:41,04-12-2026 16:20:02,20.839s,PASSED
+,,,,,,,
+Test Cases/Search/TC_Search_SP04,Chrome 158.0.8127.108,SP04: Tìm kiếm theo loại sản phẩm,,04-12-2026 16:20:02,04-12-2026 16:20:23,20.766s,PASSED
+"SearchRunner.run(""SP04"", ""laptop"", ""laptop"", ""valid"")",Chrome 158.0.8127.108,,,04-12-2026 16:20:02,04-12-2026 16:20:23,20.717s,PASSED
+,,,,,,,
+Test Cases/Search/TC_Search_SP05,Chrome 158.0.8127.108,"SP05: Tìm kiếm không phân biệt chữ hoa, chữ thường",,04-12-2026 16:20:23,04-12-2026 16:20:58,34.950s,PASSED
+"SearchRunner.run(""SP05"", ""iPhone 15"", ""iphone 15"", ""case_insensitive"")",Chrome 158.0.8127.108,,,04-12-2026 16:20:23,04-12-2026 16:20:58,34.902s,PASSED
+,,,,,,,
+Test Cases/Search/TC_Search_SP07,Chrome 158.0.8127.108,SP07: Tìm kiếm với khoảng trắng thừa ở đầu và cuối từ khóa,,04-12-2026 16:20:58,04-12-2026 16:21:18,20.063s,PASSED
+"SearchRunner.run(""SP07"", ""iPhone 15"", ""iphone 15"", ""valid_pad"")",Chrome 158.0.8127.108,,,04-12-2026 16:20:58,04-12-2026 16:21:18,20.016s,PASSED
+,,,,,,,
+Test Cases/Search/TC_Search_SP08,Chrome 158.0.8127.108,SP08: Tìm kiếm với nhiều khoảng trắng giữa các từ,,04-12-2026 16:21:18,04-12-2026 16:21:48,30.119s,PASSED
+"SearchRunner.run(""SP08"", ""iPhone 15"", ""iphone"", ""valid_gap"")",Chrome 158.0.8127.108,,,04-12-2026 16:21:18,04-12-2026 16:21:48,30.075s,PASSED
+,,,,,,,
+Test Cases/Search/TC_Search_SP09,Chrome 158.0.8127.108,SP09: Tìm kiếm theo tên model gồm chữ và số,,04-12-2026 16:21:48,04-12-2026 16:22:08,20.370s,PASSED
+"SearchRunner.run(""SP09"", ""MacBook Air M2"", ""macbook"", ""valid"")",Chrome 158.0.8127.108,,,04-12-2026 16:21:48,04-12-2026 16:22:08,20.321s,PASSED
+,,,,,,,
+Test Cases/Search/TC_Search_SP10,Chrome 158.0.8127.108,SP10: Tìm kiếm với từ khóa chưa đầy đủ (một phần của tên),,04-12-2026 16:22:08,04-12-2026 16:22:28,19.586s,PASSED
+"SearchRunner.run(""SP10"", ""ipho"", ""iphone"", ""valid"")",Chrome 158.0.8127.108,,,04-12-2026 16:22:08,04-12-2026 16:22:28,19.543s,PASSED
+,,,,,,,
+Test Cases/Search/TC_Search_SP13,Chrome 158.0.8127.108,SP13: Tìm kiếm với từ khóa không tồn tại,,04-12-2026 16:22:28,04-12-2026 16:22:48,20.255s,PASSED
+"SearchRunner.run(""SP13"", ""asdkjh123xyz"", """", ""notfound"")",Chrome 158.0.8127.108,,,04-12-2026 16:22:28,04-12-2026 16:22:48,20.202s,PASSED
+,,,,,,,
+Test Cases/Search/TC_Search_SP14,Chrome 158.0.8127.108,SP14: Tìm kiếm khi để trống ô tìm kiếm,,04-12-2026 16:22:48,04-12-2026 16:23:08,19.581s,PASSED
+"SearchRunner.run(""SP14"", """", """", ""robust_empty"")",Chrome 158.0.8127.108,,,04-12-2026 16:22:48,04-12-2026 16:23:08,19.537s,PASSED
+,,,,,,,
+Test Cases/Search/TC_Search_SP15,Chrome 158.0.8127.108,SP15: Tìm kiếm khi chỉ nhập khoảng trắng,,04-12-2026 16:23:08,04-12-2026 16:23:29,21.303s,PASSED
+"SearchRunner.run(""SP15"", """", """", ""robust_spaces"")",Chrome 158.0.8127.108,,,04-12-2026 16:23:08,04-12-2026 16:23:29,21.253s,PASSED
+,,,,,,,
+Test Cases/Search/TC_Search_SP16,Chrome 158.0.8127.108,SP16: Tìm kiếm với ký tự đặc biệt,,04-12-2026 16:23:29,04-12-2026 16:23:50,20.999s,PASSED
+"SearchRunner.run(""SP16"", ""@#$%^&*()"", """", ""robust"")",Chrome 158.0.8127.108,,,04-12-2026 16:23:29,04-12-2026 16:23:50,20.952s,PASSED
+,,,,,,,
+Test Cases/Search/TC_Search_SP17,Chrome 158.0.8127.108,SP17: Tìm kiếm với đoạn mã script (kiểm tra XSS),,04-12-2026 16:23:50,04-12-2026 16:24:21,31.126s,PASSED
+"SearchRunner.run(""SP17"", ""<script>alert('XSS')</script>"", """", ""robust"")",Chrome 158.0.8127.108,,,04-12-2026 16:23:50,04-12-2026 16:24:21,31.076s,PASSED
+,,,,,,,
+Test Cases/Search/TC_Search_SP18,Chrome 158.0.8127.108,SP18: Tìm kiếm với chuỗi SQL Injection,,04-12-2026 16:24:21,04-12-2026 16:24:42,20.669s,PASSED
+"SearchRunner.run(""SP18"", ""' OR '1'='1"", """", ""robust"")",Chrome 158.0.8127.108,,,04-12-2026 16:24:21,04-12-2026 16:24:42,20.625s,PASSED
+,,,,,,,
+Test Cases/Search/TC_Search_SP19,Chrome 158.0.8127.108,SP19: Tìm kiếm với từ khóa 1 ký tự (biên dưới),,04-12-2026 16:24:42,04-12-2026 16:25:03,21.274s,PASSED
+"SearchRunner.run(""SP19"", ""a"", """", ""robust"")",Chrome 158.0.8127.108,,,04-12-2026 16:24:42,04-12-2026 16:25:03,21.231s,PASSED
+,,,,,,,
+Test Cases/Search/TC_Search_SP20,Chrome 158.0.8127.108,SP20: Tìm kiếm với từ khóa rất dài (255 ký tự),,04-12-2026 16:25:03,04-12-2026 16:25:35,32.387s,PASSED
+"SearchRunner.run(""SP20"", """", """", ""robust_long"")",Chrome 158.0.8127.108,,,04-12-2026 16:25:03,04-12-2026 16:25:35,32.345s,PASSED
+,,,,,,,
+Test Cases/Search/TC_Search_SP22,Chrome 158.0.8127.108,SP22: Click vào sản phẩm trong kết quả tìm kiếm,,04-12-2026 16:25:35,04-12-2026 16:26:00,24.307s,PASSED
+"SearchRunner.run(""SP22"", ""iPhone 15"", ""iphone"", ""open_detail"")",Chrome 158.0.8127.108,,,04-12-2026 16:25:36,04-12-2026 16:26:00,24.262s,PASSED
+,,,,,,,
+Test Cases/Search/TC_Search_SP23,Chrome 158.0.8127.108,SP23: Xem thêm kết quả (nút [Xem thêm] hoặc phân trang),,04-12-2026 16:26:00,04-12-2026 16:26:21,21.634s,PASSED
+"SearchRunner.run(""SP23"", ""Samsung"", ""samsung"", ""load_more"")",Chrome 158.0.8127.108,,,04-12-2026 16:26:00,04-12-2026 16:26:21,21.587s,PASSED
+,,,,,,,
+Test Cases/Search/TC_Search_SP24,Chrome 158.0.8127.108,SP24: Từ khóa hiển thị lại sau khi tìm kiếm,,04-12-2026 16:26:21,04-12-2026 16:26:42,20.303s,PASSED
+"SearchRunner.run(""SP24"", ""iPhone 15"", ""iphone 15"", ""keyword_shown"")",Chrome 158.0.8127.108,,,04-12-2026 16:26:21,04-12-2026 16:26:42,20.259s,PASSED
+,,,,,,,
+Test Cases/Search/TC_Search_SP25,Chrome 158.0.8127.108,SP25: Tìm kiếm từ trang khác (trang chi tiết sản phẩm),,04-12-2026 16:26:42,04-12-2026 16:27:15,33.145s,PASSED
+"SearchRunner.run(""SP25"", ""iPhone 15"", ""samsung"", ""search_from_detail"")",Chrome 158.0.8127.108,,,04-12-2026 16:26:42,04-12-2026 16:27:15,33.069s,PASSED
+,,,,,,,
+Test Cases/Search/TC_Search_SP27,Chrome 158.0.8127.108,SP27: Quay lại trang trước bằng nút Back của trình duyệt,,04-12-2026 16:27:15,04-12-2026 16:27:37,22.523s,FAILED
+"SearchRunner.run(""SP27"", ""iPhone 15"", """", ""back"")",Chrome 158.0.8127.108,,,04-12-2026 16:27:15,04-12-2026 16:27:37,22.483s,PASSED
+,,,,,,,
+Test Cases/Search/TC_Search_SP28,Chrome 158.0.8127.108,SP28: Tìm kiếm liên tiếp nhiều từ khóa khác nhau,,04-12-2026 16:27:37,04-12-2026 16:28:12,34.943s,PASSED
+"SearchRunner.run(""SP28"", ""iPhone 15|Samsung|laptop"", ""iphone 15|samsung|laptop"", ""consecutive"")",Chrome 158.0.8127.108,,,04-12-2026 16:27:37,04-12-2026 16:28:12,34.898s,PASSED

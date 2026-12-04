@@ -1,5 +1,5 @@
 {
-  "keywordFileContentHash": "FBA3EF3EF098E6699F764FD9F51129B0",
+  "keywordFileContentHash": "C9EA91A83A851E20407D202516E7D24C",
   "keywordClasses": [
     {
       "name": "com.cellphones.PageKeywords",
@@ -7,7 +7,7 @@
         {
           "name": "openBrowser",
           "parameters": [],
-          "javadoc": "/**\n\t * Mở Chrome đã chặn sẵn hộp xin quyền vị trí / thông báo (đây là hộp thoại của Chrome, JavaScript trong trang không bấm được,\n\t * nếu để hiện ra thì test bị kẹt), tắt thanh \"Chrome is being controlled by automated test software\" và các hộp thoại lưu mật khẩu.\n\t */"
+          "javadoc": "/**\r\n\t * Mở Chrome đã chặn sẵn hộp xin quyền vị trí / thông báo (đây là hộp thoại của Chrome, JavaScript trong trang không bấm được,\r\n\t * nếu để hiện ra thì test bị kẹt), tắt thanh \"Chrome is being controlled by automated test software\" và các hộp thoại lưu mật khẩu.\r\n\t */"
         },
         {
           "name": "denyPermissions",

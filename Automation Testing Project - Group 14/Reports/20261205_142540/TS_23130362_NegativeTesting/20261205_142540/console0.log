@@ -1,0 +1,196 @@
+[0.009s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "groovy.lang.GroovyClassLoader"). To use archived non-system classes, this property must not be set
+2026-12-05 14:25:46.730 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\Admin\.katalon\packages\KS-11.7.0\configuration\org.eclipse.osgi\166\0\.cp\resources\logback\logback-execution.xml
+2026-12-05 14:25:46.732 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: D:\Dam bao chat luong va kiem thu phan mem\Final_Project\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Include\config\log.properties
+2026-12-05 14:25:47.212 WARN  c.k.execution.application.ExecutionMain  - No AI service configuration provided, skipping AI service initialization
+2026-12-05 14:25:47.238 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/TS_23130362_NegativeTesting
+2026-12-05 14:25:47.307 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Tú Nguyễn Thanh
+2026-12-05 14:25:47.309 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = Automation Testing Project - Group 14
+2026-12-05 14:25:47.309 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = Admin - Admin-PC
+2026-12-05 14:25:47.310 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-05 14:25:47.310 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 26.210.82.130
+2026-12-05 14:25:47.311 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.7.0
+2026-12-05 14:25:47.399 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-05 14:25:47.400 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Cart/TC_Cart_22
+2026-12-05 14:25:47.596 DEBUG testcase.TC_Cart_22                      - 1: CartRunner.run("Cart-22")
+2026-12-05 14:25:47.633 INFO  com.kms.katalon.core.util.KeywordUtil    - === Cart-22 ===
+2026-12-05 14:25:47.858 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-05 14:25:47.861 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-05 14:25:47.862 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-05 14:25:47.863 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-05 14:25:47.876 WARN  c.k.k.core.webui.driver.DriverFactory    - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+2026-12-05 14:25:47.898 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-05 14:25:48.981 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = c24636c5ab7c7e98dd78a042a95b56d5
+2026-12-05 14:25:48.983 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-05 14:25:48.983 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-05 14:25:48.983 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-05 14:25:48.987 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-05 14:25:49.051 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture\n  (Session info: chrome=158.0.8127.108)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [c24636c5ab7c7e98dd78a042a95b56d5, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54407}, goog:processID: 29820, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54407/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:44551/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: c24636c5ab7c7e98dd78a042a95b56d5
+2026-12-05 14:25:49.056 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture\n  (Session info: chrome=158.0.8127.108)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [c24636c5ab7c7e98dd78a042a95b56d5, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54407}, goog:processID: 29820, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54407/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:44551/sessio..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: c24636c5ab7c7e98dd78a042a95b56d5
+2026-12-05 14:25:54.937 INFO  com.kms.katalon.core.util.KeywordUtil    - Đã đóng popup cookie
+2026-12-05 14:26:00.926 INFO  com.kms.katalon.core.util.KeywordUtil    - Sau khi bấm Đăng nhập -> URL: https://smember.com.vn/login?action=login&client_id=cps&redirect_uri=https%3A%2F%2Fcellphones.com.vn%2F&response_type=authorization_code&state=Fv5p92Y5GPn82QgBwrYt4C3bjPEjOFk5FvrxVKPO&consent=%7B%22consent_ads%22%3Atrue%2C%22consent_analytics%22%3Atrue%2C%22consent_functionality%22%3Atrue%7D | số tab: 1
+2026-12-05 14:26:01.392 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Form nhập SĐT/Mật khẩu xuất hiện
+2026-12-05 14:26:04.825 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: SĐT được điền vào ô input
+2026-12-05 14:26:07.936 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Đăng nhập xong, đã rời trang Smember | URL=https://cellphones.com.vn/
+2026-12-05 14:26:14.143 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Đăng nhập thành công
+2026-12-05 14:26:28.930 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Precondition: giỏ hàng đã được dọn trống
+2026-12-05 14:26:34.902 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Trang chi tiết sản phẩm hiển thị nút [Thêm vào giỏ]
+2026-12-05 14:26:45.364 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Precondition: giỏ có sản phẩm iPhone 13 128GB | Chính hãng VN/A
+2026-12-05 14:26:55.726 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Unable to set text 'SAIMAR321' of object 'dyn' (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to set text 'SAIMAR321' of object 'dyn'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.SetTextKeyword.setText(SetTextKeyword.groovy:106)
+	at com.kms.katalon.core.webui.keyword.builtin.SetTextKeyword.execute(SetTextKeyword.groovy:49)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.setText(WebUiBuiltInKeywords.groovy:1082)
+	at com.cellphones.cart.CartRunner.typeVoucher(CartRunner.groovy:70)
+	at com.cellphones.cart.CartRunner.voucherError(CartRunner.groovy:77)
+	at com.cellphones.cart.CartRunner.c22(CartRunner.groovy:288)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.cellphones.cart.CartRunner.run(CartRunner.groovy:32)
+	at TC_Cart_22.run(TC_Cart_22:7)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1205_17.run(S1205_17.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'dyn' located by 'By.xpath: //input[contains(@placeholder,'mã giảm giá') or contains(@placeholder,'Mã giảm giá') or contains(@placeholder,'ưu đãi')]' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:199)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:92)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:80)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:75)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:49)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:112)
+	at com.kms.katalon.core.webui.keyword.builtin.SetTextKeyword$_setText_closure1.doCall(SetTextKeyword.groovy:67)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.SetTextKeyword.setText(SetTextKeyword.groovy:106)
+	at com.kms.katalon.core.webui.keyword.builtin.SetTextKeyword.execute(SetTextKeyword.groovy:49)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.setText(WebUiBuiltInKeywords.groovy:1082)
+	at com.cellphones.cart.CartRunner.typeVoucher(CartRunner.groovy:70)
+	at com.cellphones.cart.CartRunner.voucherError(CartRunner.groovy:77)
+	at com.cellphones.cart.CartRunner.c22(CartRunner.groovy:288)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.cellphones.cart.CartRunner.run(CartRunner.groovy:32)
+	at Script1796434048165.run(Script1796434048165.groovy:7)
+	... 13 more
+)
+2026-12-05 14:26:55.925 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Cart/TC_Cart_22 FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to set text 'SAIMAR321' of object 'dyn'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.SetTextKeyword.setText(SetTextKeyword.groovy:106)
+	at com.kms.katalon.core.webui.keyword.builtin.SetTextKeyword.execute(SetTextKeyword.groovy:49)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.setText(WebUiBuiltInKeywords.groovy:1082)
+	at com.cellphones.cart.CartRunner.typeVoucher(CartRunner.groovy:70)
+	at com.cellphones.cart.CartRunner.voucherError(CartRunner.groovy:77)
+	at com.cellphones.cart.CartRunner.c22(CartRunner.groovy:288)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at com.cellphones.cart.CartRunner.run(CartRunner.groovy:32)
+	at TC_Cart_22.run(TC_Cart_22:7)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1205_17.run(S1205_17.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'dyn' located by 'By.xpath: //input[contains(@placeholder,'mã giảm giá') or contains(@placeholder,'Mã giảm giá') or contains(@placeholder,'ưu đãi')]' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:199)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:92)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:80)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:75)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:49)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:112)
+	at com.kms.katalon.core.webui.keyword.builtin.SetTextKeyword$_setText_closure1.doCall(SetTextKeyword.groovy:67)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 24 more
+
+2026-12-05 14:26:55.928 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Cart/TC_Cart_22
+2026-12-05 14:26:55.938 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-05 14:26:55.938 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Forum/TC_Forum_FR24
+2026-12-05 14:26:56.024 DEBUG testcase.TC_Forum_FR24                   - 1: ForumHelper.openPage(BAD_ARTICLE_URL)
+2026-12-05 14:26:56.035 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-05 14:26:56.036 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-05 14:26:56.036 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-05 14:26:56.036 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-05 14:26:56.038 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-05 14:26:56.561 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 555a8d308244e17b6a68968d32a5bd20
+2026-12-05 14:26:56.561 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-05 14:26:56.563 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-05 14:26:56.563 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-05 14:26:56.564 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-05 14:26:59.307 DEBUG testcase.TC_Forum_FR24                   - 2: text = ForumHelper.pageText()
+2026-12-05 14:26:59.321 DEBUG testcase.TC_Forum_FR24                   - 3: ForumHelper.check(!(ForumHelper.containsError(text)), "Không lộ lỗi hệ thống (exception, stack trace, lỗi SQL)")
+2026-12-05 14:26:59.326 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Không lộ lỗi hệ thống (exception, stack trace, lỗi SQL)
+2026-12-05 14:26:59.327 DEBUG testcase.TC_Forum_FR24                   - 4: ForumHelper.check(getUrl().contains("cellphones.com.vn"), "Vẫn ở trong website (thực tế: " + getUrl() + ")")
+2026-12-05 14:26:59.342 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Vẫn ở trong website (thực tế: https://cellphones.com.vn/sforum/bai-viet-khong-ton-tai-xyz)
+2026-12-05 14:26:59.343 DEBUG testcase.TC_Forum_FR24                   - 5: ForumHelper.check(trim().length() > 0, "Hiển thị trang không tìm thấy thân thiện hoặc trang hợp lệ (không phải trang trắng)")
+2026-12-05 14:26:59.344 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Hiển thị trang không tìm thấy thân thiện hoặc trang hợp lệ (không phải trang trắng)
+2026-12-05 14:26:59.345 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Forum/TC_Forum_FR24
+2026-12-05 14:26:59.347 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-05 14:26:59.348 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Compare/TC_Compare_04
+2026-12-05 14:26:59.386 DEBUG testcase.TC_Compare_04                   - 1: CompareHelper.openPage(BAD_COMPARE_URL)
+2026-12-05 14:26:59.397 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-05 14:26:59.502 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-05 14:26:59.503 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-05 14:26:59.504 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-05 14:26:59.504 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-05 14:26:59.505 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-05 14:27:00.059 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 3368e7138d4c828be12099cfae574da0
+2026-12-05 14:27:00.060 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-05 14:27:00.060 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-05 14:27:00.060 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-05 14:27:00.060 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-05 14:27:05.419 DEBUG testcase.TC_Compare_04                   - 2: Thread.sleep(2000)
+2026-12-05 14:27:07.428 DEBUG testcase.TC_Compare_04                   - 3: text = CompareHelper.pageText()
+2026-12-05 14:27:07.442 DEBUG testcase.TC_Compare_04                   - 4: CompareHelper.check(!(CompareHelper.containsError(text)), "Không lộ lỗi hệ thống (exception, stack trace, lỗi SQL)")
+2026-12-05 14:27:07.448 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Không lộ lỗi hệ thống (exception, stack trace, lỗi SQL)
+2026-12-05 14:27:07.449 DEBUG testcase.TC_Compare_04                   - 5: CompareHelper.check(getUrl().contains("cellphones.com.vn"), "Vẫn ở trong website (thực tế: " + getUrl() + ")")
+2026-12-05 14:27:07.460 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Vẫn ở trong website (thực tế: https://cellphones.com.vn/so-sanh/san-pham-khong-ton-tai-xyz)
+2026-12-05 14:27:07.461 DEBUG testcase.TC_Compare_04                   - 6: CompareHelper.check(trim().length() > 0, "Hiển thị trang hợp lệ (không phải trang trắng)")
+2026-12-05 14:27:07.462 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Hiển thị trang hợp lệ (không phải trang trắng)
+2026-12-05 14:27:07.463 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Compare/TC_Compare_04
+2026-12-05 14:27:07.606 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-05 14:27:07.607 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/TS_23130362_NegativeTesting
+2026-12-05 14:27:07.607 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

@@ -1,0 +1,18 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS_23130362_PositiveTesting,Chrome 158.0.8127.108,,,05-12-2026 14:24:56,05-12-2026 14:25:30,"33,870s",PASSED
+,,,,,,,
+Test Cases/Cart/TC_Cart_02,Chrome 158.0.8127.108,,,05-12-2026 14:24:56,05-12-2026 14:25:25,"29,449s",PASSED
+CartKeywords.startBrowser(),Chrome 158.0.8127.108,,,05-12-2026 14:24:56,05-12-2026 14:25:04,"8,087s",PASSED
+try,Chrome 158.0.8127.108,,,05-12-2026 14:25:04,05-12-2026 14:25:25,"20,904s",PASSED
+Finally,Chrome 158.0.8127.108,,,05-12-2026 14:25:25,05-12-2026 14:25:25,"0,205s",PASSED
+,,,,,,,
+Test Cases/Forum/TC_Forum_FR13,Chrome 158.0.8127.108,,,05-12-2026 14:25:25,05-12-2026 14:25:29,"4,150s",PASSED
+ForumHelper.openPage(ARTICLE_URL),Chrome 158.0.8127.108,,,05-12-2026 14:25:25,05-12-2026 14:25:29,"3,986s",PASSED
+h1 = ForumHelper.getH1(),Chrome 158.0.8127.108,,,05-12-2026 14:25:29,05-12-2026 14:25:29,"0,019s",PASSED
+text = ForumHelper.pageText(),Chrome 158.0.8127.108,,,05-12-2026 14:25:29,05-12-2026 14:25:29,"0,011s",PASSED
+"ForumHelper.check(h1.length() > 0, ""Có tiêu đề bài viết (H1): '"" + h1 + ""'"")",Chrome 158.0.8127.108,,,05-12-2026 14:25:29,05-12-2026 14:25:29,"0,004s",PASSED
+"ForumHelper.check(text.contains(AUTHOR_NAME.toLowerCase()), ""Hiển thị tên tác giả '"" + AUTHOR_NAME + ""'"")",Chrome 158.0.8127.108,,,05-12-2026 14:25:29,05-12-2026 14:25:29,"0,002s",PASSED
+"ForumHelper.check(text.contains(""cập nhật""), ""Hiển thị ngày cập nhật"")",Chrome 158.0.8127.108,,,05-12-2026 14:25:29,05-12-2026 14:25:29,"0,001s",PASSED
+"ForumHelper.check(ForumHelper.imageCount() > 0, ""Nội dung bài có hình ảnh"")",Chrome 158.0.8127.108,,,05-12-2026 14:25:29,05-12-2026 14:25:29,"0,011s",PASSED
+"ForumHelper.check(toLowerCase().contains(ARTICLE_TITLE_KEYWORD.toLowerCase()), ""Tiêu đề tab có cụm '"" + ARTICLE_TITLE_KEYWORD + ""' (thực tế: "" + getWindowTitle() + "")"")",Chrome 158.0.8127.108,,,05-12-2026 14:25:29,05-12-2026 14:25:29,"0,018s",PASSED
+"ForumHelper.check(!(ForumHelper.containsError(text)), ""Không báo lỗi hệ thống"")",Chrome 158.0.8127.108,,,05-12-2026 14:25:29,05-12-2026 14:25:29,"0,006s",PASSED

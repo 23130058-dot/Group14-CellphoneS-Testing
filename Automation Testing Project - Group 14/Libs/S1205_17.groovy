@@ -18,9 +18,9 @@ Map<String, String> suiteProperties = new HashMap<String, String>();
 
 suiteProperties.put('rerunTestFailImmediately', 'false')
 suiteProperties.put('retryCount', '0')
-suiteProperties.put('name', 'TS_Cart')
+suiteProperties.put('name', 'TS_23130362_NegativeTesting')
 suiteProperties.put('description', '')
-suiteProperties.put('id', 'Test Suites/TS_Cart')
+suiteProperties.put('id', 'Test Suites/TS_23130362_NegativeTesting')
  
 
 DriverCleanerCollector.getInstance().addDriverCleaner(new com.kms.katalon.core.webui.contribution.WebUiDriverCleaner())
@@ -32,10 +32,10 @@ DriverCleanerCollector.getInstance().addDriverCleaner(new com.kms.katalon.core.t
 
 
 
-RunConfiguration.setExecutionSettingFile("D:\\Dam bao chat luong va kiem thu phan mem\\Final_Project\\Group14-CellphoneS-Testing\\Automation Testing Project - Group 14\\Reports\\20261204_210801\\TS_Cart\\20261204_210801\\execution.properties")
+RunConfiguration.setExecutionSettingFile("D:\\Dam bao chat luong va kiem thu phan mem\\Final_Project\\Group14-CellphoneS-Testing\\Automation Testing Project - Group 14\\Reports\\20261205_142540\\TS_23130362_NegativeTesting\\20261205_142540\\execution.properties")
 
 TestCaseMain.beforeStart()
 
 new ExecutionMain().init();
 
-TestCaseMain.startTestSuite('Test Suites/TS_Cart', suiteProperties, new File("D:\\Dam bao chat luong va kiem thu phan mem\\Final_Project\\Group14-CellphoneS-Testing\\Automation Testing Project - Group 14\\Reports\\20261204_210801\\TS_Cart\\20261204_210801\\testCaseBinding"))
+TestCaseMain.startTestSuite('Test Suites/TS_23130362_NegativeTesting', suiteProperties, new File("D:\\Dam bao chat luong va kiem thu phan mem\\Final_Project\\Group14-CellphoneS-Testing\\Automation Testing Project - Group 14\\Reports\\20261205_142540\\TS_23130362_NegativeTesting\\20261205_142540\\testCaseBinding"))

@@ -1,0 +1,2129 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2026-12-05T07:24:56.157905400Z</date>
+  <millis>1796455496157</millis>
+  <nanos>905400</nanos>
+  <sequence>0</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startSuite</method>
+  <thread>1</thread>
+  <message>Start Test Suite : Test Suites/TS_23130362_PositiveTesting</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="rerunTestFailImmediately">false</property>
+  <property name="retryCount">0</property>
+  <property name="name">TS_23130362_PositiveTesting</property>
+  <property name="description"></property>
+  <property name="id">Test Suites/TS_23130362_PositiveTesting</property>
+</record>
+<record>
+  <date>2026-12-05T07:24:56.174524300Z</date>
+  <millis>1796455496174</millis>
+  <nanos>524300</nanos>
+  <sequence>1</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>userFullName = Tú Nguyễn Thanh</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="userFullName">Tú Nguyễn Thanh</property>
+</record>
+<record>
+  <date>2026-12-05T07:24:56.175526500Z</date>
+  <millis>1796455496175</millis>
+  <nanos>526500</nanos>
+  <sequence>2</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>projectName = Automation Testing Project - Group 14</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="projectName">Automation Testing Project - Group 14</property>
+</record>
+<record>
+  <date>2026-12-05T07:24:56.176527400Z</date>
+  <millis>1796455496176</millis>
+  <nanos>527400</nanos>
+  <sequence>3</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>hostName = Admin - Admin-PC</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="hostName">Admin - Admin-PC</property>
+</record>
+<record>
+  <date>2026-12-05T07:24:56.176527400Z</date>
+  <millis>1796455496176</millis>
+  <nanos>527400</nanos>
+  <sequence>4</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>os = Windows 11 64bit</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="os">Windows 11 64bit</property>
+</record>
+<record>
+  <date>2026-12-05T07:24:56.177526500Z</date>
+  <millis>1796455496177</millis>
+  <nanos>526500</nanos>
+  <sequence>5</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>hostAddress = 26.210.82.130</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="hostAddress">26.210.82.130</property>
+</record>
+<record>
+  <date>2026-12-05T07:24:56.178527500Z</date>
+  <millis>1796455496178</millis>
+  <nanos>527500</nanos>
+  <sequence>6</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>katalonVersion = 11.7.0</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="katalonVersion">11.7.0</property>
+</record>
+<record>
+  <date>2026-12-05T07:24:56.276925200Z</date>
+  <millis>1796455496276</millis>
+  <nanos>925200</nanos>
+  <sequence>7</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Cart/TC_Cart_02</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Cart/TC_Cart_02</property>
+  <property name="description"></property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Cart/TC_Cart_02</property>
+  <property name="source">D:\Dam bao chat luong va kiem thu phan mem\Final_Project\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Cart\TC_Cart_02.tc</property>
+  <property name="tag"></property>
+  <property name="isOptional">false</property>
+  <property name="uuid">77a515e0-cb8b-433d-97cb-e1ddd6df51d4</property>
+</record>
+<record>
+  <date>2026-12-05T07:24:56.317313800Z</date>
+  <millis>1796455496317</millis>
+  <nanos>313800</nanos>
+  <sequence>9</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>executionBindingVariables = []</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="executionBindingVariables">[]</property>
+</record>
+<record>
+  <date>2026-12-05T07:24:56.527270900Z</date>
+  <millis>1796455496527</millis>
+  <nanos>270900</nanos>
+  <sequence>10</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startKeyword</method>
+  <thread>1</thread>
+  <message>Start action : CartKeywords.startBrowser()</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="startLine">14</property>
+  <property name="stepIndex">1</property>
+</record>
+<record>
+  <date>2026-12-05T07:24:56.742576400Z</date>
+  <millis>1796455496742</millis>
+  <nanos>576400</nanos>
+  <sequence>13</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Starting &amp;apos;Chrome&amp;apos; driver</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:24:56.746578700Z</date>
+  <millis>1796455496746</millis>
+  <nanos>578700</nanos>
+  <sequence>14</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>User set preference: [&amp;apos;prefs&amp;apos;, &amp;apos;{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}&amp;apos;]</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:24:56.747577300Z</date>
+  <millis>1796455496747</millis>
+  <nanos>577300</nanos>
+  <sequence>15</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>User set preference: [&amp;apos;args&amp;apos;, &amp;apos;[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]&amp;apos;]</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:24:56.747577300Z</date>
+  <millis>1796455496747</millis>
+  <nanos>577300</nanos>
+  <sequence>16</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>User set preference: [&amp;apos;excludeSwitches&amp;apos;, &amp;apos;[enable-automation]&amp;apos;]</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:24:56.756849300Z</date>
+  <millis>1796455496756</millis>
+  <nanos>849300</nanos>
+  <sequence>17</sequence>
+  <level>WARNING</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>The &amp;quot;Wait for network requests to finish&amp;quot; option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:24:56.778949100Z</date>
+  <millis>1796455496778</millis>
+  <nanos>949100</nanos>
+  <sequence>18</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Action delay is set to 0 milliseconds</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:24:57.906402200Z</date>
+  <millis>1796455497906</millis>
+  <nanos>402200</nanos>
+  <sequence>20</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>sessionId = 433201da03bb4b4b680dadd62ea0328b</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="sessionId">433201da03bb4b4b680dadd62ea0328b</property>
+</record>
+<record>
+  <date>2026-12-05T07:24:57.907400200Z</date>
+  <millis>1796455497907</millis>
+  <nanos>400200</nanos>
+  <sequence>21</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>browser = Chrome 158.0.8127.108</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="browser">Chrome 158.0.8127.108</property>
+</record>
+<record>
+  <date>2026-12-05T07:24:57.908399900Z</date>
+  <millis>1796455497908</millis>
+  <nanos>399900</nanos>
+  <sequence>22</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>platform = Windows 11</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="platform">Windows 11</property>
+</record>
+<record>
+  <date>2026-12-05T07:24:57.908399900Z</date>
+  <millis>1796455497908</millis>
+  <nanos>399900</nanos>
+  <sequence>23</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>seleniumVersion = 4.46.0</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="seleniumVersion">4.46.0</property>
+</record>
+<record>
+  <date>2026-12-05T07:24:57.912913100Z</date>
+  <millis>1796455497912</millis>
+  <nanos>913100</nanos>
+  <sequence>24</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&amp;quot;&amp;quot;, isApplyToDesiredCapabilities=true }</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="proxyInformation">ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }</property>
+</record>
+<record>
+  <date>2026-12-05T07:24:57.940945500Z</date>
+  <millis>1796455497940</millis>
+  <nanos>945500</nanos>
+  <sequence>25</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Browser is opened with url: &amp;apos;&amp;apos;</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.OpenBrowserKeyword.openBrowser</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-12-05T07:24:57.991745900Z</date>
+  <millis>1796455497991</millis>
+  <nanos>745900</nanos>
+  <sequence>26</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture
+  (Session info: chrome=158.0.8127.108)
+Build info: version: &amp;apos;4.46.0&amp;apos;, revision: &amp;apos;df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc&amp;apos;
+System info: os.name: &amp;apos;Windows 11&amp;apos;, os.arch: &amp;apos;amd64&amp;apos;, os.version: &amp;apos;10.0&amp;apos;, java.version: &amp;apos;21.0.12&amp;apos;
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [433201da03bb4b4b680dadd62ea0328b, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62090}, goog:processID: 21920, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62090/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:1879/session..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 433201da03bb4b4b680dadd62ea0328b</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:24:57.996752400Z</date>
+  <millis>1796455497996</millis>
+  <nanos>752400</nanos>
+  <sequence>27</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture
+  (Session info: chrome=158.0.8127.108)
+Build info: version: &amp;apos;4.46.0&amp;apos;, revision: &amp;apos;df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc&amp;apos;
+System info: os.name: &amp;apos;Windows 11&amp;apos;, os.arch: &amp;apos;amd64&amp;apos;, os.version: &amp;apos;10.0&amp;apos;, java.version: &amp;apos;21.0.12&amp;apos;
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [433201da03bb4b4b680dadd62ea0328b, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62090}, goog:processID: 21920, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62090/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:1879/session..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 433201da03bb4b4b680dadd62ea0328b</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:24:58.036509600Z</date>
+  <millis>1796455498036</millis>
+  <nanos>509600</nanos>
+  <sequence>30</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Current window maximized</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.MaximizeWindowKeyword.maximizeWindow</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-12-05T07:24:58.972376400Z</date>
+  <millis>1796455498972</millis>
+  <nanos>376400</nanos>
+  <sequence>34</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Navigate to &amp;apos;https://cellphones.com.vn&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword.navigateToUrl</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-12-05T07:24:59.169277100Z</date>
+  <millis>1796455499169</millis>
+  <nanos>277100</nanos>
+  <sequence>38</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Wait for page load successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$runKeyword.call</property>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.logging.KeywordLogger$logPassed$0.call(Unknown Source)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword$_waitForPageLoad_closure1.doCall(WaitForPageLoadKeyword.groovy:94)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword$_waitForPageLoad_closure1.doCall(WaitForPageLoadKeyword.groovy)
+java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$runKeyword.call(Unknown Source)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword.waitForPageLoad(WaitForPageLoadKeyword.groovy:95)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword.execute(WaitForPageLoadKeyword.groovy:68)
+com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.waitForPageLoad(WebUiBuiltInKeywords.groovy:2559)
+com.cellphones.cart.CartKeywords.startBrowser(CartKeywords.groovy:656)
+TC_Cart_02.run(TC_Cart_02:14)
+</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:01.187230400Z</date>
+  <millis>1796455501187</millis>
+  <nanos>230400</nanos>
+  <sequence>41</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Delayed 2 second(s)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.keyword.builtin.DelayKeyword.delay</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-12-05T07:25:03.605150600Z</date>
+  <millis>1796455503605</millis>
+  <nanos>150600</nanos>
+  <sequence>42</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Đã đóng popup cookie</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:04.613906400Z</date>
+  <millis>1796455504613</millis>
+  <nanos>906400</nanos>
+  <sequence>45</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Delayed 1 second(s)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.keyword.builtin.DelayKeyword.delay</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-12-05T07:25:04.614907700Z</date>
+  <millis>1796455504614</millis>
+  <nanos>907700</nanos>
+  <sequence>46</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endKeyword</method>
+  <thread>1</thread>
+  <message>End action : CartKeywords.startBrowser()</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:04.614907700Z</date>
+  <millis>1796455504614</millis>
+  <nanos>907700</nanos>
+  <sequence>47</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startKeyword</method>
+  <thread>1</thread>
+  <message>Start action : try</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="startLine">15</property>
+  <property name="stepIndex">2</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:04.617908800Z</date>
+  <millis>1796455504617</millis>
+  <nanos>908800</nanos>
+  <sequence>48</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startKeyword</method>
+  <thread>1</thread>
+  <message>Start action : CartKeywords.openProduct(PRODUCT_A_URL)</message>
+  <nestedLevel>2</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="startLine">16</property>
+  <property name="stepIndex">1</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:06.433055800Z</date>
+  <millis>1796455506433</millis>
+  <nanos>55800</nanos>
+  <sequence>52</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Navigate to &amp;apos;https://cellphones.com.vn/iphone-13.html&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword.navigateToUrl</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-12-05T07:25:06.454710Z</date>
+  <millis>1796455506454</millis>
+  <nanos>710000</nanos>
+  <sequence>56</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Wait for page load successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$runKeyword.call</property>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.logging.KeywordLogger$logPassed$0.call(Unknown Source)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword$_waitForPageLoad_closure1.doCall(WaitForPageLoadKeyword.groovy:94)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword$_waitForPageLoad_closure1.doCall(WaitForPageLoadKeyword.groovy)
+java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$runKeyword.call(Unknown Source)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword.waitForPageLoad(WaitForPageLoadKeyword.groovy:95)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword.execute(WaitForPageLoadKeyword.groovy:68)
+com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.waitForPageLoad(WebUiBuiltInKeywords.groovy:2559)
+com.cellphones.cart.CartKeywords.openProduct(CartKeywords.groovy:825)
+TC_Cart_02.run(TC_Cart_02:16)
+</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:07.490877400Z</date>
+  <millis>1796455507490</millis>
+  <nanos>877400</nanos>
+  <sequence>59</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Delayed 0,5 second(s)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.keyword.builtin.DelayKeyword.delay</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-12-05T07:25:08.343616400Z</date>
+  <millis>1796455508343</millis>
+  <nanos>616400</nanos>
+  <sequence>62</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Delayed 0,5 second(s)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.keyword.builtin.DelayKeyword.delay</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-12-05T07:25:09.709626500Z</date>
+  <millis>1796455509709</millis>
+  <nanos>626500</nanos>
+  <sequence>65</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Delayed 0,5 second(s)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.keyword.builtin.DelayKeyword.delay</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-12-05T07:25:10.454530300Z</date>
+  <millis>1796455510454</millis>
+  <nanos>530300</nanos>
+  <sequence>68</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Delayed 0,5 second(s)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.keyword.builtin.DelayKeyword.delay</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-12-05T07:25:10.710619800Z</date>
+  <millis>1796455510710</millis>
+  <nanos>619800</nanos>
+  <sequence>70</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>PASS: Trang chi tiết sản phẩm hiển thị nút [Thêm vào giỏ]</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.util.KeywordUtil.markPassed(KeywordUtil.java:58)
+com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:631)
+com.cellphones.cart.CartKeywords.openProduct(CartKeywords.groovy:827)
+TC_Cart_02.run(TC_Cart_02:16)
+</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:10.712636600Z</date>
+  <millis>1796455510712</millis>
+  <nanos>636600</nanos>
+  <sequence>71</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endKeyword</method>
+  <thread>1</thread>
+  <message>End action : CartKeywords.openProduct(PRODUCT_A_URL)</message>
+  <nestedLevel>2</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:10.712636600Z</date>
+  <millis>1796455510712</millis>
+  <nanos>636600</nanos>
+  <sequence>72</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startKeyword</method>
+  <thread>1</thread>
+  <message>Start action : CartKeywords.clickAddToCart()</message>
+  <nestedLevel>2</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="startLine">17</property>
+  <property name="stepIndex">2</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:13.771798100Z</date>
+  <millis>1796455513771</millis>
+  <nanos>798100</nanos>
+  <sequence>75</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Delayed 2 second(s)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.keyword.builtin.DelayKeyword.delay</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-12-05T07:25:13.772907900Z</date>
+  <millis>1796455513772</millis>
+  <nanos>907900</nanos>
+  <sequence>76</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endKeyword</method>
+  <thread>1</thread>
+  <message>End action : CartKeywords.clickAddToCart()</message>
+  <nestedLevel>2</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:13.773909200Z</date>
+  <millis>1796455513773</millis>
+  <nanos>909200</nanos>
+  <sequence>77</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startKeyword</method>
+  <thread>1</thread>
+  <message>Start action : CartKeywords.verifyLoginPopupDisplayed()</message>
+  <nestedLevel>2</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="startLine">18</property>
+  <property name="stepIndex">3</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:14.041523100Z</date>
+  <millis>1796455514041</millis>
+  <nanos>523100</nanos>
+  <sequence>79</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>PASS: Popup yêu cầu đăng nhập hiển thị thông báo &amp;quot;Vui lòng đăng nhập tài khoản Smember...&amp;quot;</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.util.KeywordUtil.markPassed(KeywordUtil.java:58)
+com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:631)
+com.cellphones.cart.CartKeywords.verifyLoginPopupDisplayed(CartKeywords.groovy:726)
+TC_Cart_02.run(TC_Cart_02:18)
+</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:14.312461Z</date>
+  <millis>1796455514312</millis>
+  <nanos>461000</nanos>
+  <sequence>81</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>PASS: Popup hiển thị tiêu đề Smember</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.util.KeywordUtil.markPassed(KeywordUtil.java:58)
+com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:631)
+com.cellphones.cart.CartKeywords.verifyLoginPopupDisplayed(CartKeywords.groovy:727)
+TC_Cart_02.run(TC_Cart_02:18)
+</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:14.579270500Z</date>
+  <millis>1796455514579</millis>
+  <nanos>270500</nanos>
+  <sequence>83</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>PASS: Popup hiển thị nút [Đăng ký]</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.util.KeywordUtil.markPassed(KeywordUtil.java:58)
+com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:631)
+com.cellphones.cart.CartKeywords.verifyLoginPopupDisplayed(CartKeywords.groovy:728)
+TC_Cart_02.run(TC_Cart_02:18)
+</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:14.828566300Z</date>
+  <millis>1796455514828</millis>
+  <nanos>566300</nanos>
+  <sequence>85</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>PASS: Popup hiển thị nút [Đăng nhập]</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.util.KeywordUtil.markPassed(KeywordUtil.java:58)
+com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:631)
+com.cellphones.cart.CartKeywords.verifyLoginPopupDisplayed(CartKeywords.groovy:729)
+TC_Cart_02.run(TC_Cart_02:18)
+</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:14.829565600Z</date>
+  <millis>1796455514829</millis>
+  <nanos>565600</nanos>
+  <sequence>86</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endKeyword</method>
+  <thread>1</thread>
+  <message>End action : CartKeywords.verifyLoginPopupDisplayed()</message>
+  <nestedLevel>2</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:14.829565600Z</date>
+  <millis>1796455514829</millis>
+  <nanos>565600</nanos>
+  <sequence>87</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startKeyword</method>
+  <thread>1</thread>
+  <message>Start action : CartKeywords.clickLoginOnRequiredPopup()</message>
+  <nestedLevel>2</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="startLine">19</property>
+  <property name="stepIndex">4</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:16.669305100Z</date>
+  <millis>1796455516669</millis>
+  <nanos>305100</nanos>
+  <sequence>90</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Delayed 1 second(s)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.keyword.builtin.DelayKeyword.delay</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-12-05T07:25:17.892614900Z</date>
+  <millis>1796455517892</millis>
+  <nanos>614900</nanos>
+  <sequence>92</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>PASS: Form nhập SĐT/Mật khẩu xuất hiện sau khi bấm [Đăng nhập]</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.util.KeywordUtil.markPassed(KeywordUtil.java:58)
+com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:631)
+com.cellphones.cart.CartKeywords.clickLoginOnRequiredPopup(CartKeywords.groovy:736)
+TC_Cart_02.run(TC_Cart_02:19)
+</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:17.893617700Z</date>
+  <millis>1796455517893</millis>
+  <nanos>617700</nanos>
+  <sequence>93</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endKeyword</method>
+  <thread>1</thread>
+  <message>End action : CartKeywords.clickLoginOnRequiredPopup()</message>
+  <nestedLevel>2</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:17.894628500Z</date>
+  <millis>1796455517894</millis>
+  <nanos>628500</nanos>
+  <sequence>94</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startKeyword</method>
+  <thread>1</thread>
+  <message>Start action : CartKeywords.submitLogin(PHONE, PASSWORD)</message>
+  <nestedLevel>2</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="startLine">20</property>
+  <property name="stepIndex">5</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:19.561703700Z</date>
+  <millis>1796455519561</millis>
+  <nanos>703700</nanos>
+  <sequence>107</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Text &amp;apos;0337426240&amp;apos; is set on object &amp;apos;dyn&amp;apos;</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout</property>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.webui.keyword.builtin.SetTextKeyword$_setText_closure1.doCall(SetTextKeyword.groovy:99)
+java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+com.kms.katalon.core.webui.keyword.builtin.SetTextKeyword.setText(SetTextKeyword.groovy:106)
+com.kms.katalon.core.webui.keyword.builtin.SetTextKeyword.execute(SetTextKeyword.groovy:49)
+com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.setText(WebUiBuiltInKeywords.groovy:1082)
+com.cellphones.cart.CartKeywords.submitLogin(CartKeywords.groovy:740)
+TC_Cart_02.run(TC_Cart_02:20)
+</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:20.402932600Z</date>
+  <millis>1796455520402</millis>
+  <nanos>932600</nanos>
+  <sequence>120</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Text &amp;apos;Taikhoancellphonesmember123@&amp;apos; is set on object &amp;apos;dyn&amp;apos;</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout</property>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.webui.keyword.builtin.SetTextKeyword$_setText_closure1.doCall(SetTextKeyword.groovy:99)
+java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+com.kms.katalon.core.webui.keyword.builtin.SetTextKeyword.setText(SetTextKeyword.groovy:106)
+com.kms.katalon.core.webui.keyword.builtin.SetTextKeyword.execute(SetTextKeyword.groovy:49)
+com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.setText(WebUiBuiltInKeywords.groovy:1082)
+com.cellphones.cart.CartKeywords.submitLogin(CartKeywords.groovy:741)
+TC_Cart_02.run(TC_Cart_02:20)
+</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:20.873744200Z</date>
+  <millis>1796455520873</millis>
+  <nanos>744200</nanos>
+  <sequence>130</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Attribute &amp;apos;value&amp;apos; of object &amp;apos;dyn&amp;apos; is: &amp;apos;0337426240&amp;apos;</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout</property>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.webui.keyword.builtin.GetAttributeKeyword$_getAttribute_closure1.doCall(GetAttributeKeyword.groovy:59)
+java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+jdk.proxy2/jdk.proxy2.$Proxy53.execute(Unknown Source)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+com.kms.katalon.core.webui.keyword.builtin.GetAttributeKeyword.getAttribute(GetAttributeKeyword.groovy:66)
+com.kms.katalon.core.webui.keyword.builtin.GetAttributeKeyword.execute(GetAttributeKeyword.groovy:37)
+com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.getAttribute(WebUiBuiltInKeywords.groovy:1053)
+com.cellphones.cart.CartKeywords.submitLogin(CartKeywords.groovy:742)
+TC_Cart_02.run(TC_Cart_02:20)
+</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:20.877740300Z</date>
+  <millis>1796455520877</millis>
+  <nanos>740300</nanos>
+  <sequence>132</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>PASS: SĐT được điền vào ô input</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.util.KeywordUtil.markPassed(KeywordUtil.java:58)
+com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:631)
+com.cellphones.cart.CartKeywords.submitLogin(CartKeywords.groovy:742)
+TC_Cart_02.run(TC_Cart_02:20)
+</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:21.756828900Z</date>
+  <millis>1796455521756</millis>
+  <nanos>828900</nanos>
+  <sequence>133</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endKeyword</method>
+  <thread>1</thread>
+  <message>End action : CartKeywords.submitLogin(PHONE, PASSWORD)</message>
+  <nestedLevel>2</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:21.756828900Z</date>
+  <millis>1796455521756</millis>
+  <nanos>828900</nanos>
+  <sequence>134</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startKeyword</method>
+  <thread>1</thread>
+  <message>Start action : CartKeywords.check(CartKeywords.isLoggedIn(), &amp;quot;Đăng nhập thành công&amp;quot;)</message>
+  <nestedLevel>2</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="startLine">21</property>
+  <property name="stepIndex">6</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:25.490661800Z</date>
+  <millis>1796455525490</millis>
+  <nanos>661800</nanos>
+  <sequence>136</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>PASS: Đăng nhập thành công</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.util.KeywordUtil.markPassed(KeywordUtil.java:58)
+com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:631)
+TC_Cart_02.run(TC_Cart_02:21)
+</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:25.491661200Z</date>
+  <millis>1796455525491</millis>
+  <nanos>661200</nanos>
+  <sequence>137</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endKeyword</method>
+  <thread>1</thread>
+  <message>End action : CartKeywords.check(CartKeywords.isLoggedIn(), &amp;quot;Đăng nhập thành công&amp;quot;)</message>
+  <nestedLevel>2</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:25.491661200Z</date>
+  <millis>1796455525491</millis>
+  <nanos>661200</nanos>
+  <sequence>138</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startKeyword</method>
+  <thread>1</thread>
+  <message>Start action : CartKeywords.verifyCurrentUrlIs(PRODUCT_A_URL)</message>
+  <nestedLevel>2</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="startLine">22</property>
+  <property name="stepIndex">7</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:25.517978900Z</date>
+  <millis>1796455525517</millis>
+  <nanos>978900</nanos>
+  <sequence>140</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>PASS: Đang ở đúng trang | actual=https://cellphones.com.vn/iphone-13.html expected=https://cellphones.com.vn/iphone-13.html</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.util.KeywordUtil.markPassed(KeywordUtil.java:58)
+com.cellphones.cart.CartKeywords.check(CartKeywords.groovy:631)
+com.cellphones.cart.CartKeywords.verifyCurrentUrlIs(CartKeywords.groovy:699)
+TC_Cart_02.run(TC_Cart_02:22)
+</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:25.518978700Z</date>
+  <millis>1796455525518</millis>
+  <nanos>978700</nanos>
+  <sequence>141</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endKeyword</method>
+  <thread>1</thread>
+  <message>End action : CartKeywords.verifyCurrentUrlIs(PRODUCT_A_URL)</message>
+  <nestedLevel>2</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:25.518978700Z</date>
+  <millis>1796455525518</millis>
+  <nanos>978700</nanos>
+  <sequence>142</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endKeyword</method>
+  <thread>1</thread>
+  <message>End action : try</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:25.518978700Z</date>
+  <millis>1796455525518</millis>
+  <nanos>978700</nanos>
+  <sequence>143</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startKeyword</method>
+  <thread>1</thread>
+  <message>Start action : Finally</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="startLine">23</property>
+  <property name="stepIndex">3</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:25.518978700Z</date>
+  <millis>1796455525518</millis>
+  <nanos>978700</nanos>
+  <sequence>144</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startKeyword</method>
+  <thread>1</thread>
+  <message>Start action : CartKeywords.stopBrowser()</message>
+  <nestedLevel>3</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="startLine">24</property>
+  <property name="stepIndex">1</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:25.723957400Z</date>
+  <millis>1796455525723</millis>
+  <nanos>957400</nanos>
+  <sequence>147</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Browser is closed</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.CloseBrowserKeyword.closeBrowser</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-12-05T07:25:25.723957400Z</date>
+  <millis>1796455525723</millis>
+  <nanos>957400</nanos>
+  <sequence>148</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endKeyword</method>
+  <thread>1</thread>
+  <message>End action : CartKeywords.stopBrowser()</message>
+  <nestedLevel>3</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:25.723957400Z</date>
+  <millis>1796455525723</millis>
+  <nanos>957400</nanos>
+  <sequence>149</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endKeyword</method>
+  <thread>1</thread>
+  <message>End action : Finally</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:25.724954700Z</date>
+  <millis>1796455525724</millis>
+  <nanos>954700</nanos>
+  <sequence>150</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test Cases/Cart/TC_Cart_02</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:25.725958200Z</date>
+  <millis>1796455525725</millis>
+  <nanos>958200</nanos>
+  <sequence>151</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Cart/TC_Cart_02</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="executionBindingVariables">[]</property>
+  <property name="applitools">false</property>
+  <property name="executedKeywords">{
+  &quot;WebUI.closeBrowser&quot;: 1,
+  &quot;WebUI.maximizeWindow&quot;: 1,
+  &quot;WebUI.getAttribute&quot;: 1,
+  &quot;WebUI.waitForPageLoad&quot;: 2,
+  &quot;WebUI.navigateToUrl&quot;: 2,
+  &quot;WebUI.openBrowser&quot;: 1,
+  &quot;BuiltIn.delay&quot;: 8,
+  &quot;WebUI.setText&quot;: 2
+}</property>
+  <property name="keywordsUsage">{
+  &quot;web_ui&quot;: true,
+  &quot;web_service&quot;: false,
+  &quot;cucumber&quot;: false,
+  &quot;builtin&quot;: true,
+  &quot;mobile&quot;: false,
+  &quot;windows&quot;: false,
+  &quot;testng&quot;: false
+}</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:25.729955900Z</date>
+  <millis>1796455525729</millis>
+  <nanos>955900</nanos>
+  <sequence>152</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startTest</method>
+  <thread>1</thread>
+  <message>Start Test Case : Test Cases/Forum/TC_Forum_FR13</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="origin"></property>
+  <property name="name">Test Cases/Forum/TC_Forum_FR13</property>
+  <property name="description"></property>
+  <property name="iteration"></property>
+  <property name="id">Test Cases/Forum/TC_Forum_FR13</property>
+  <property name="source">D:\Dam bao chat luong va kiem thu phan mem\Final_Project\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Test Cases\Forum\TC_Forum_FR13.tc</property>
+  <property name="tag"></property>
+  <property name="isOptional">false</property>
+  <property name="uuid">e3d8f41d-d4b8-4ad2-8a4a-a4f1a908cbd8</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:25.759007700Z</date>
+  <millis>1796455525759</millis>
+  <nanos>7700</nanos>
+  <sequence>154</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>executionBindingVariables = []</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="executionBindingVariables">[]</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:25.818403800Z</date>
+  <millis>1796455525818</millis>
+  <nanos>403800</nanos>
+  <sequence>155</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startKeyword</method>
+  <thread>1</thread>
+  <message>Start action : ForumHelper.openPage(ARTICLE_URL)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="startLine">26</property>
+  <property name="stepIndex">1</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:25.828982900Z</date>
+  <millis>1796455525828</millis>
+  <nanos>982900</nanos>
+  <sequence>158</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Starting &amp;apos;Chrome&amp;apos; driver</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:25.828982900Z</date>
+  <millis>1796455525828</millis>
+  <nanos>982900</nanos>
+  <sequence>159</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>User set preference: [&amp;apos;prefs&amp;apos;, &amp;apos;{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}&amp;apos;]</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:25.829983700Z</date>
+  <millis>1796455525829</millis>
+  <nanos>983700</nanos>
+  <sequence>160</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>User set preference: [&amp;apos;args&amp;apos;, &amp;apos;[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]&amp;apos;]</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:25.829983700Z</date>
+  <millis>1796455525829</millis>
+  <nanos>983700</nanos>
+  <sequence>161</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>User set preference: [&amp;apos;excludeSwitches&amp;apos;, &amp;apos;[enable-automation]&amp;apos;]</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:25.831987100Z</date>
+  <millis>1796455525831</millis>
+  <nanos>987100</nanos>
+  <sequence>162</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Action delay is set to 0 milliseconds</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:26.331969900Z</date>
+  <millis>1796455526331</millis>
+  <nanos>969900</nanos>
+  <sequence>164</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>sessionId = c07525f9b1ef325fde415d5cdac1c891</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="sessionId">c07525f9b1ef325fde415d5cdac1c891</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:26.331969900Z</date>
+  <millis>1796455526331</millis>
+  <nanos>969900</nanos>
+  <sequence>165</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>browser = Chrome 158.0.8127.108</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="browser">Chrome 158.0.8127.108</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:26.331969900Z</date>
+  <millis>1796455526331</millis>
+  <nanos>969900</nanos>
+  <sequence>166</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>platform = Windows 11</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="platform">Windows 11</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:26.333047400Z</date>
+  <millis>1796455526333</millis>
+  <nanos>47400</nanos>
+  <sequence>167</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>seleniumVersion = 4.46.0</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="seleniumVersion">4.46.0</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:26.333047400Z</date>
+  <millis>1796455526333</millis>
+  <nanos>47400</nanos>
+  <sequence>168</sequence>
+  <level>RUN_DATA</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&amp;quot;&amp;quot;, isApplyToDesiredCapabilities=true }</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="proxyInformation">ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:26.346568900Z</date>
+  <millis>1796455526346</millis>
+  <nanos>568900</nanos>
+  <sequence>169</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Browser is opened with url: &amp;apos;&amp;apos;</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.OpenBrowserKeyword.openBrowser</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-12-05T07:25:26.371953300Z</date>
+  <millis>1796455526371</millis>
+  <nanos>953300</nanos>
+  <sequence>172</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Current window maximized</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.MaximizeWindowKeyword.maximizeWindow</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.785859Z</date>
+  <millis>1796455529785</millis>
+  <nanos>859000</nanos>
+  <sequence>176</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Navigate to &amp;apos;https://cellphones.com.vn/sforum/tren-tay-iphone-duo&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword.navigateToUrl</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.803658800Z</date>
+  <millis>1796455529803</millis>
+  <nanos>658800</nanos>
+  <sequence>180</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Wait for page load successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$runKeyword.call</property>
+  <property name="testops-execution-stacktrace">com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:386)
+com.kms.katalon.core.logging.KeywordLogger.logPassed(KeywordLogger.java:381)
+com.kms.katalon.core.logging.KeywordLogger$logPassed$0.call(Unknown Source)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword$_waitForPageLoad_closure1.doCall(WaitForPageLoadKeyword.groovy:94)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword$_waitForPageLoad_closure1.doCall(WaitForPageLoadKeyword.groovy)
+java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$runKeyword.call(Unknown Source)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword.waitForPageLoad(WaitForPageLoadKeyword.groovy:95)
+com.kms.katalon.core.webui.keyword.builtin.WaitForPageLoadKeyword.execute(WaitForPageLoadKeyword.groovy:68)
+com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.waitForPageLoad(WebUiBuiltInKeywords.groovy:2559)
+com.cellphones.forum.ForumHelper.openPage(ForumHelper.groovy:151)
+TC_Forum_FR13.run(TC_Forum_FR13:26)
+</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.804658Z</date>
+  <millis>1796455529804</millis>
+  <nanos>658000</nanos>
+  <sequence>181</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endKeyword</method>
+  <thread>1</thread>
+  <message>End action : ForumHelper.openPage(ARTICLE_URL)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.804658Z</date>
+  <millis>1796455529804</millis>
+  <nanos>658000</nanos>
+  <sequence>182</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startKeyword</method>
+  <thread>1</thread>
+  <message>Start action : h1 = ForumHelper.getH1()</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="startLine">28</property>
+  <property name="stepIndex">2</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.820171800Z</date>
+  <millis>1796455529820</millis>
+  <nanos>171800</nanos>
+  <sequence>184</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;
+function norm(s){ return (s||&amp;quot;&amp;quot;).replace(/\s+/g,&amp;quot; &amp;quot;).trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest(&amp;quot;header,nav,footer&amp;quot;); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||&amp;quot;&amp;quot;).trim();
+  if(!t) t=(a.getAttribute(&amp;quot;title&amp;quot;)||&amp;quot;&amp;quot;).trim();
+  if(!t){ var im=a.querySelector(&amp;quot;img&amp;quot;); if(im) t=(im.getAttribute(&amp;quot;alt&amp;quot;)||&amp;quot;&amp;quot;).trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll(&amp;quot;h1,h2,h3,h4,h5,h6,p,span,div,a&amp;quot;);
+  var fallback=null;
+  for(var i=0;i&amp;lt;list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 &amp;amp;&amp;amp; t.length&amp;lt;=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback &amp;amp;&amp;amp; e.children.length&amp;lt;=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i&amp;lt;all.length;i++){ if(h.compareDocumentPosition(all[i]) &amp;amp; 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf(&amp;quot;cellphones.com.vn&amp;quot;)&amp;lt;0) return false;
+  var parts=u.pathname.replace(/\/+$/,&amp;quot;&amp;quot;).split(&amp;quot;/&amp;quot;).filter(Boolean);
+  if(parts.length!==2 || parts[0]!==&amp;quot;sforum&amp;quot;) return false;
+  if(parts[1]===&amp;quot;tag&amp;quot; || parts[1]===&amp;quot;author&amp;quot;) return false;
+  return parts[1].split(&amp;quot;-&amp;quot;).length&amp;gt;=3 &amp;amp;&amp;amp; linkText(a).length&amp;gt;=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll(&amp;quot;a[href]&amp;quot;);
+  for(var i=0;i&amp;lt;all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,&amp;quot;&amp;quot;);
+    if(u.hostname.indexOf(&amp;quot;cellphones.com.vn&amp;quot;)&amp;gt;=0 &amp;amp;&amp;amp; p===&amp;quot;/sforum&amp;quot; &amp;amp;&amp;amp; a.offsetWidth&amp;gt;0 &amp;amp;&amp;amp;
+       (a.querySelector(&amp;quot;img,svg&amp;quot;) || norm(a.getAttribute(&amp;quot;aria-label&amp;quot;)).indexOf(&amp;quot;sforum&amp;quot;)&amp;gt;=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector(&amp;quot;[class*=&amp;apos;readcrumb&amp;apos;],[aria-label*=&amp;apos;readcrumb&amp;apos;],[id*=&amp;apos;readcrumb&amp;apos;]&amp;quot;);
+  if(bc) return bc;
+  var as=document.querySelectorAll(&amp;quot;a&amp;quot;);
+  for(var i=0;i&amp;lt;as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!==&amp;quot;trang chủ&amp;quot;) continue;
+    var p=as[i].parentElement;
+    for(var k=0;k&amp;lt;4 &amp;amp;&amp;amp; p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf(&amp;quot;trên tay&amp;quot;)&amp;gt;=0 &amp;amp;&amp;amp; t.length&amp;lt;120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+var h=document.querySelector(&amp;quot;h1&amp;quot;); return h ? (h.innerText||h.textContent||&amp;quot;&amp;quot;).trim() : &amp;quot;&amp;quot;;&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.823680700Z</date>
+  <millis>1796455529823</millis>
+  <nanos>680700</nanos>
+  <sequence>185</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endKeyword</method>
+  <thread>1</thread>
+  <message>End action : h1 = ForumHelper.getH1()</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.823680700Z</date>
+  <millis>1796455529823</millis>
+  <nanos>680700</nanos>
+  <sequence>186</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startKeyword</method>
+  <thread>1</thread>
+  <message>Start action : text = ForumHelper.pageText()</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="startLine">29</property>
+  <property name="stepIndex">3</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.832288800Z</date>
+  <millis>1796455529832</millis>
+  <nanos>288800</nanos>
+  <sequence>188</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;
+function norm(s){ return (s||&amp;quot;&amp;quot;).replace(/\s+/g,&amp;quot; &amp;quot;).trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest(&amp;quot;header,nav,footer&amp;quot;); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||&amp;quot;&amp;quot;).trim();
+  if(!t) t=(a.getAttribute(&amp;quot;title&amp;quot;)||&amp;quot;&amp;quot;).trim();
+  if(!t){ var im=a.querySelector(&amp;quot;img&amp;quot;); if(im) t=(im.getAttribute(&amp;quot;alt&amp;quot;)||&amp;quot;&amp;quot;).trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll(&amp;quot;h1,h2,h3,h4,h5,h6,p,span,div,a&amp;quot;);
+  var fallback=null;
+  for(var i=0;i&amp;lt;list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 &amp;amp;&amp;amp; t.length&amp;lt;=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback &amp;amp;&amp;amp; e.children.length&amp;lt;=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i&amp;lt;all.length;i++){ if(h.compareDocumentPosition(all[i]) &amp;amp; 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf(&amp;quot;cellphones.com.vn&amp;quot;)&amp;lt;0) return false;
+  var parts=u.pathname.replace(/\/+$/,&amp;quot;&amp;quot;).split(&amp;quot;/&amp;quot;).filter(Boolean);
+  if(parts.length!==2 || parts[0]!==&amp;quot;sforum&amp;quot;) return false;
+  if(parts[1]===&amp;quot;tag&amp;quot; || parts[1]===&amp;quot;author&amp;quot;) return false;
+  return parts[1].split(&amp;quot;-&amp;quot;).length&amp;gt;=3 &amp;amp;&amp;amp; linkText(a).length&amp;gt;=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll(&amp;quot;a[href]&amp;quot;);
+  for(var i=0;i&amp;lt;all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,&amp;quot;&amp;quot;);
+    if(u.hostname.indexOf(&amp;quot;cellphones.com.vn&amp;quot;)&amp;gt;=0 &amp;amp;&amp;amp; p===&amp;quot;/sforum&amp;quot; &amp;amp;&amp;amp; a.offsetWidth&amp;gt;0 &amp;amp;&amp;amp;
+       (a.querySelector(&amp;quot;img,svg&amp;quot;) || norm(a.getAttribute(&amp;quot;aria-label&amp;quot;)).indexOf(&amp;quot;sforum&amp;quot;)&amp;gt;=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector(&amp;quot;[class*=&amp;apos;readcrumb&amp;apos;],[aria-label*=&amp;apos;readcrumb&amp;apos;],[id*=&amp;apos;readcrumb&amp;apos;]&amp;quot;);
+  if(bc) return bc;
+  var as=document.querySelectorAll(&amp;quot;a&amp;quot;);
+  for(var i=0;i&amp;lt;as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!==&amp;quot;trang chủ&amp;quot;) continue;
+    var p=as[i].parentElement;
+    for(var k=0;k&amp;lt;4 &amp;amp;&amp;amp; p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf(&amp;quot;trên tay&amp;quot;)&amp;gt;=0 &amp;amp;&amp;amp; t.length&amp;lt;120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+return document.body.innerText.toLowerCase();&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.834293300Z</date>
+  <millis>1796455529834</millis>
+  <nanos>293300</nanos>
+  <sequence>189</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endKeyword</method>
+  <thread>1</thread>
+  <message>End action : text = ForumHelper.pageText()</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.834293300Z</date>
+  <millis>1796455529834</millis>
+  <nanos>293300</nanos>
+  <sequence>190</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startKeyword</method>
+  <thread>1</thread>
+  <message>Start action : ForumHelper.check(h1.length() &amp;gt; 0, &amp;quot;Có tiêu đề bài viết (H1): &amp;apos;&amp;quot; + h1 + &amp;quot;&amp;apos;&amp;quot;)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="startLine">31</property>
+  <property name="stepIndex">4</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.836294300Z</date>
+  <millis>1796455529836</millis>
+  <nanos>294300</nanos>
+  <sequence>191</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>PASS - Có tiêu đề bài viết (H1): &amp;apos;Trên tay iPhone Duo chính hãng: Tỉ lệ màn hình mới lạ, phần mềm cho máy gập, màn hình phủ nano và còn gì nữa?&amp;apos;</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.838298400Z</date>
+  <millis>1796455529838</millis>
+  <nanos>298400</nanos>
+  <sequence>192</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endKeyword</method>
+  <thread>1</thread>
+  <message>End action : ForumHelper.check(h1.length() &amp;gt; 0, &amp;quot;Có tiêu đề bài viết (H1): &amp;apos;&amp;quot; + h1 + &amp;quot;&amp;apos;&amp;quot;)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.838298400Z</date>
+  <millis>1796455529838</millis>
+  <nanos>298400</nanos>
+  <sequence>193</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startKeyword</method>
+  <thread>1</thread>
+  <message>Start action : ForumHelper.check(text.contains(AUTHOR_NAME.toLowerCase()), &amp;quot;Hiển thị tên tác giả &amp;apos;&amp;quot; + AUTHOR_NAME + &amp;quot;&amp;apos;&amp;quot;)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="startLine">32</property>
+  <property name="stepIndex">5</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.839295100Z</date>
+  <millis>1796455529839</millis>
+  <nanos>295100</nanos>
+  <sequence>194</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>PASS - Hiển thị tên tác giả &amp;apos;Jay Nguyen&amp;apos;</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.840293700Z</date>
+  <millis>1796455529840</millis>
+  <nanos>293700</nanos>
+  <sequence>195</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endKeyword</method>
+  <thread>1</thread>
+  <message>End action : ForumHelper.check(text.contains(AUTHOR_NAME.toLowerCase()), &amp;quot;Hiển thị tên tác giả &amp;apos;&amp;quot; + AUTHOR_NAME + &amp;quot;&amp;apos;&amp;quot;)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.840293700Z</date>
+  <millis>1796455529840</millis>
+  <nanos>293700</nanos>
+  <sequence>196</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startKeyword</method>
+  <thread>1</thread>
+  <message>Start action : ForumHelper.check(text.contains(&amp;quot;cập nhật&amp;quot;), &amp;quot;Hiển thị ngày cập nhật&amp;quot;)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="startLine">33</property>
+  <property name="stepIndex">6</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.840293700Z</date>
+  <millis>1796455529840</millis>
+  <nanos>293700</nanos>
+  <sequence>197</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>PASS - Hiển thị ngày cập nhật</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.841798Z</date>
+  <millis>1796455529841</millis>
+  <nanos>798000</nanos>
+  <sequence>198</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endKeyword</method>
+  <thread>1</thread>
+  <message>End action : ForumHelper.check(text.contains(&amp;quot;cập nhật&amp;quot;), &amp;quot;Hiển thị ngày cập nhật&amp;quot;)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.841798Z</date>
+  <millis>1796455529841</millis>
+  <nanos>798000</nanos>
+  <sequence>199</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startKeyword</method>
+  <thread>1</thread>
+  <message>Start action : ForumHelper.check(ForumHelper.imageCount() &amp;gt; 0, &amp;quot;Nội dung bài có hình ảnh&amp;quot;)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="startLine">34</property>
+  <property name="stepIndex">7</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.848802900Z</date>
+  <millis>1796455529848</millis>
+  <nanos>802900</nanos>
+  <sequence>201</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Execute JavaScript &amp;apos;
+function norm(s){ return (s||&amp;quot;&amp;quot;).replace(/\s+/g,&amp;quot; &amp;quot;).trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest(&amp;quot;header,nav,footer&amp;quot;); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||&amp;quot;&amp;quot;).trim();
+  if(!t) t=(a.getAttribute(&amp;quot;title&amp;quot;)||&amp;quot;&amp;quot;).trim();
+  if(!t){ var im=a.querySelector(&amp;quot;img&amp;quot;); if(im) t=(im.getAttribute(&amp;quot;alt&amp;quot;)||&amp;quot;&amp;quot;).trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll(&amp;quot;h1,h2,h3,h4,h5,h6,p,span,div,a&amp;quot;);
+  var fallback=null;
+  for(var i=0;i&amp;lt;list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 &amp;amp;&amp;amp; t.length&amp;lt;=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback &amp;amp;&amp;amp; e.children.length&amp;lt;=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i&amp;lt;all.length;i++){ if(h.compareDocumentPosition(all[i]) &amp;amp; 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf(&amp;quot;cellphones.com.vn&amp;quot;)&amp;lt;0) return false;
+  var parts=u.pathname.replace(/\/+$/,&amp;quot;&amp;quot;).split(&amp;quot;/&amp;quot;).filter(Boolean);
+  if(parts.length!==2 || parts[0]!==&amp;quot;sforum&amp;quot;) return false;
+  if(parts[1]===&amp;quot;tag&amp;quot; || parts[1]===&amp;quot;author&amp;quot;) return false;
+  return parts[1].split(&amp;quot;-&amp;quot;).length&amp;gt;=3 &amp;amp;&amp;amp; linkText(a).length&amp;gt;=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll(&amp;quot;a[href]&amp;quot;);
+  for(var i=0;i&amp;lt;all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,&amp;quot;&amp;quot;);
+    if(u.hostname.indexOf(&amp;quot;cellphones.com.vn&amp;quot;)&amp;gt;=0 &amp;amp;&amp;amp; p===&amp;quot;/sforum&amp;quot; &amp;amp;&amp;amp; a.offsetWidth&amp;gt;0 &amp;amp;&amp;amp;
+       (a.querySelector(&amp;quot;img,svg&amp;quot;) || norm(a.getAttribute(&amp;quot;aria-label&amp;quot;)).indexOf(&amp;quot;sforum&amp;quot;)&amp;gt;=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector(&amp;quot;[class*=&amp;apos;readcrumb&amp;apos;],[aria-label*=&amp;apos;readcrumb&amp;apos;],[id*=&amp;apos;readcrumb&amp;apos;]&amp;quot;);
+  if(bc) return bc;
+  var as=document.querySelectorAll(&amp;quot;a&amp;quot;);
+  for(var i=0;i&amp;lt;as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!==&amp;quot;trang chủ&amp;quot;) continue;
+    var p=as[i].parentElement;
+    for(var k=0;k&amp;lt;4 &amp;amp;&amp;amp; p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf(&amp;quot;trên tay&amp;quot;)&amp;gt;=0 &amp;amp;&amp;amp; t.length&amp;lt;120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+
+var scope=document.querySelector(&amp;quot;article&amp;quot;)||document.querySelector(&amp;quot;main&amp;quot;)||document.body;
+return scope.querySelectorAll(&amp;quot;img&amp;quot;).length;
+&amp;apos; successfully</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.ExecuteJavaScriptKeyword.executeJavascript</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.852306800Z</date>
+  <millis>1796455529852</millis>
+  <nanos>306800</nanos>
+  <sequence>202</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>PASS - Nội dung bài có hình ảnh</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.852306800Z</date>
+  <millis>1796455529852</millis>
+  <nanos>306800</nanos>
+  <sequence>203</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endKeyword</method>
+  <thread>1</thread>
+  <message>End action : ForumHelper.check(ForumHelper.imageCount() &amp;gt; 0, &amp;quot;Nội dung bài có hình ảnh&amp;quot;)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.853310800Z</date>
+  <millis>1796455529853</millis>
+  <nanos>310800</nanos>
+  <sequence>204</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startKeyword</method>
+  <thread>1</thread>
+  <message>Start action : ForumHelper.check(toLowerCase().contains(ARTICLE_TITLE_KEYWORD.toLowerCase()), &amp;quot;Tiêu đề tab có cụm &amp;apos;&amp;quot; + ARTICLE_TITLE_KEYWORD + &amp;quot;&amp;apos; (thực tế: &amp;quot; + getWindowTitle() + &amp;quot;)&amp;quot;)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="startLine">35</property>
+  <property name="stepIndex">8</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.863823700Z</date>
+  <millis>1796455529863</millis>
+  <nanos>823700</nanos>
+  <sequence>207</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Current window&amp;apos;s title is: &amp;apos;Trên tay iPhone Duo chính hãng: Mới lạ, màn hình phủ nano&amp;apos;</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.GetWindowTitleKeyword.getWindowTitle</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.870823800Z</date>
+  <millis>1796455529870</millis>
+  <nanos>823800</nanos>
+  <sequence>210</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Current window&amp;apos;s title is: &amp;apos;Trên tay iPhone Duo chính hãng: Mới lạ, màn hình phủ nano&amp;apos;</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="testops-method-name">com.kms.katalon.core.webui.keyword.builtin.GetWindowTitleKeyword.getWindowTitle</property>
+  <property name="testops-execution-stacktrace"></property>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.871823900Z</date>
+  <millis>1796455529871</millis>
+  <nanos>823900</nanos>
+  <sequence>211</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>PASS - Tiêu đề tab có cụm &amp;apos;iPhone Duo&amp;apos; (thực tế: Trên tay iPhone Duo chính hãng: Mới lạ, màn hình phủ nano)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.871823900Z</date>
+  <millis>1796455529871</millis>
+  <nanos>823900</nanos>
+  <sequence>212</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endKeyword</method>
+  <thread>1</thread>
+  <message>End action : ForumHelper.check(toLowerCase().contains(ARTICLE_TITLE_KEYWORD.toLowerCase()), &amp;quot;Tiêu đề tab có cụm &amp;apos;&amp;quot; + ARTICLE_TITLE_KEYWORD + &amp;quot;&amp;apos; (thực tế: &amp;quot; + getWindowTitle() + &amp;quot;)&amp;quot;)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.872886800Z</date>
+  <millis>1796455529872</millis>
+  <nanos>886800</nanos>
+  <sequence>213</sequence>
+  <level>START</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>startKeyword</method>
+  <thread>1</thread>
+  <message>Start action : ForumHelper.check(!(ForumHelper.containsError(text)), &amp;quot;Không báo lỗi hệ thống&amp;quot;)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="startLine">37</property>
+  <property name="stepIndex">9</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.878889100Z</date>
+  <millis>1796455529878</millis>
+  <nanos>889100</nanos>
+  <sequence>214</sequence>
+  <level>INFO</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>PASS - Không báo lỗi hệ thống</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.878889100Z</date>
+  <millis>1796455529878</millis>
+  <nanos>889100</nanos>
+  <sequence>215</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endKeyword</method>
+  <thread>1</thread>
+  <message>End action : ForumHelper.check(!(ForumHelper.containsError(text)), &amp;quot;Không báo lỗi hệ thống&amp;quot;)</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.879886500Z</date>
+  <millis>1796455529879</millis>
+  <nanos>886500</nanos>
+  <sequence>216</sequence>
+  <level>PASSED</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>logMessage</method>
+  <thread>1</thread>
+  <message>Test Cases/Forum/TC_Forum_FR13</message>
+  <nestedLevel>1</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+<record>
+  <date>2026-12-05T07:25:29.879886500Z</date>
+  <millis>1796455529879</millis>
+  <nanos>886500</nanos>
+  <sequence>217</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endTest</method>
+  <thread>1</thread>
+  <message>End Test Case : Test Cases/Forum/TC_Forum_FR13</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+  <property name="executionBindingVariables">[]</property>
+  <property name="applitools">false</property>
+  <property name="executedKeywords">{
+  &quot;WebUI.executeJavaScript&quot;: 3,
+  &quot;WebUI.maximizeWindow&quot;: 1,
+  &quot;WebUI.navigateToUrl&quot;: 1,
+  &quot;WebUI.getWindowTitle&quot;: 2,
+  &quot;WebUI.openBrowser&quot;: 1,
+  &quot;WebUI.waitForPageLoad&quot;: 1
+}</property>
+  <property name="keywordsUsage">{
+  &quot;web_ui&quot;: true,
+  &quot;web_service&quot;: false,
+  &quot;cucumber&quot;: false,
+  &quot;builtin&quot;: false,
+  &quot;mobile&quot;: false,
+  &quot;windows&quot;: false,
+  &quot;testng&quot;: false
+}</property>
+</record>
+<record>
+  <date>2026-12-05T07:25:30.027803800Z</date>
+  <millis>1796455530027</millis>
+  <nanos>803800</nanos>
+  <sequence>218</sequence>
+  <level>END</level>
+  <class>com.kms.katalon.core.logging.XmlKeywordLogger</class>
+  <method>endSuite</method>
+  <thread>1</thread>
+  <message>End Test Suite : Test Suites/TS_23130362_PositiveTesting</message>
+  <nestedLevel>0</nestedLevel>
+  <escapedJava>false</escapedJava>
+</record>
+</log>

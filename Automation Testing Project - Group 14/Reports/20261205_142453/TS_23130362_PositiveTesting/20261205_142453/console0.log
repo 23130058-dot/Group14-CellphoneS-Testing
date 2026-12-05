@@ -1,0 +1,79 @@
+[0.010s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "groovy.lang.GroovyClassLoader"). To use archived non-system classes, this property must not be set
+2026-12-05 14:24:55.613 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\Admin\.katalon\packages\KS-11.7.0\configuration\org.eclipse.osgi\166\0\.cp\resources\logback\logback-execution.xml
+2026-12-05 14:24:55.615 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: D:\Dam bao chat luong va kiem thu phan mem\Final_Project\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Include\config\log.properties
+2026-12-05 14:24:56.084 WARN  c.k.execution.application.ExecutionMain  - No AI service configuration provided, skipping AI service initialization
+2026-12-05 14:24:56.108 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/TS_23130362_PositiveTesting
+2026-12-05 14:24:56.174 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Tú Nguyễn Thanh
+2026-12-05 14:24:56.175 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = Automation Testing Project - Group 14
+2026-12-05 14:24:56.176 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = Admin - Admin-PC
+2026-12-05 14:24:56.176 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-05 14:24:56.177 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 26.210.82.130
+2026-12-05 14:24:56.177 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.7.0
+2026-12-05 14:24:56.276 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-05 14:24:56.276 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Cart/TC_Cart_02
+2026-12-05 14:24:56.527 DEBUG testcase.TC_Cart_02                      - 1: CartKeywords.startBrowser()
+2026-12-05 14:24:56.742 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-05 14:24:56.746 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-05 14:24:56.747 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-05 14:24:56.747 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-05 14:24:56.756 WARN  c.k.k.core.webui.driver.DriverFactory    - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+2026-12-05 14:24:56.778 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-05 14:24:57.906 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 433201da03bb4b4b680dadd62ea0328b
+2026-12-05 14:24:57.907 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-05 14:24:57.908 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-05 14:24:57.908 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-05 14:24:57.912 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-05 14:24:57.990 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture\n  (Session info: chrome=158.0.8127.108)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [433201da03bb4b4b680dadd62ea0328b, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62090}, goog:processID: 21920, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62090/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:1879/session..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 433201da03bb4b4b680dadd62ea0328b
+2026-12-05 14:24:57.996 INFO  com.kms.katalon.core.util.KeywordUtil    - CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture\n  (Session info: chrome=158.0.8127.108)\nBuild info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'\nSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'\nDriver info: com.kms.katalon.selenium.driver.CChromeDriver\nCommand: [433201da03bb4b4b680dadd62ea0328b, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62090}, goog:processID: 21920, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62090/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:1879/session..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 433201da03bb4b4b680dadd62ea0328b
+2026-12-05 14:25:03.605 INFO  com.kms.katalon.core.util.KeywordUtil    - Đã đóng popup cookie
+2026-12-05 14:25:04.614 DEBUG testcase.TC_Cart_02                      - 2: try
+2026-12-05 14:25:04.617 DEBUG testcase.TC_Cart_02                      - 1: CartKeywords.openProduct(PRODUCT_A_URL)
+2026-12-05 14:25:10.710 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Trang chi tiết sản phẩm hiển thị nút [Thêm vào giỏ]
+2026-12-05 14:25:10.712 DEBUG testcase.TC_Cart_02                      - 2: CartKeywords.clickAddToCart()
+2026-12-05 14:25:13.772 DEBUG testcase.TC_Cart_02                      - 3: CartKeywords.verifyLoginPopupDisplayed()
+2026-12-05 14:25:14.041 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Popup yêu cầu đăng nhập hiển thị thông báo "Vui lòng đăng nhập tài khoản Smember..."
+2026-12-05 14:25:14.311 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Popup hiển thị tiêu đề Smember
+2026-12-05 14:25:14.579 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Popup hiển thị nút [Đăng ký]
+2026-12-05 14:25:14.828 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Popup hiển thị nút [Đăng nhập]
+2026-12-05 14:25:14.829 DEBUG testcase.TC_Cart_02                      - 4: CartKeywords.clickLoginOnRequiredPopup()
+2026-12-05 14:25:17.891 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Form nhập SĐT/Mật khẩu xuất hiện sau khi bấm [Đăng nhập]
+2026-12-05 14:25:17.893 DEBUG testcase.TC_Cart_02                      - 5: CartKeywords.submitLogin(PHONE, PASSWORD)
+2026-12-05 14:25:20.877 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: SĐT được điền vào ô input
+2026-12-05 14:25:21.755 DEBUG testcase.TC_Cart_02                      - 6: CartKeywords.check(CartKeywords.isLoggedIn(), "Đăng nhập thành công")
+2026-12-05 14:25:25.489 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Đăng nhập thành công
+2026-12-05 14:25:25.490 DEBUG testcase.TC_Cart_02                      - 7: CartKeywords.verifyCurrentUrlIs(PRODUCT_A_URL)
+2026-12-05 14:25:25.516 DEBUG com.kms.katalon.core.util.KeywordUtil    - ✓ PASS: Đang ở đúng trang | actual=https://cellphones.com.vn/iphone-13.html expected=https://cellphones.com.vn/iphone-13.html
+2026-12-05 14:25:25.518 DEBUG testcase.TC_Cart_02                      - 3: Finally
+2026-12-05 14:25:25.518 DEBUG testcase.TC_Cart_02                      - 1: CartKeywords.stopBrowser()
+2026-12-05 14:25:25.724 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Cart/TC_Cart_02
+2026-12-05 14:25:25.729 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-05 14:25:25.729 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Forum/TC_Forum_FR13
+2026-12-05 14:25:25.818 DEBUG testcase.TC_Forum_FR13                   - 1: ForumHelper.openPage(ARTICLE_URL)
+2026-12-05 14:25:25.828 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-05 14:25:25.828 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+2026-12-05 14:25:25.829 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+2026-12-05 14:25:25.829 INFO  c.k.k.c.w.util.WebDriverPropertyUtil     - User set preference: ['excludeSwitches', '[enable-automation]']
+2026-12-05 14:25:25.831 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-05 14:25:26.330 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = c07525f9b1ef325fde415d5cdac1c891
+2026-12-05 14:25:26.331 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.108
+2026-12-05 14:25:26.331 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-05 14:25:26.333 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-05 14:25:26.333 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-05 14:25:29.804 DEBUG testcase.TC_Forum_FR13                   - 2: h1 = ForumHelper.getH1()
+2026-12-05 14:25:29.822 DEBUG testcase.TC_Forum_FR13                   - 3: text = ForumHelper.pageText()
+2026-12-05 14:25:29.834 DEBUG testcase.TC_Forum_FR13                   - 4: ForumHelper.check(h1.length() > 0, "Có tiêu đề bài viết (H1): '" + h1 + "'")
+2026-12-05 14:25:29.836 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Có tiêu đề bài viết (H1): 'Trên tay iPhone Duo chính hãng: Tỉ lệ màn hình mới lạ, phần mềm cho máy gập, màn hình phủ nano và còn gì nữa?'
+2026-12-05 14:25:29.838 DEBUG testcase.TC_Forum_FR13                   - 5: ForumHelper.check(text.contains(AUTHOR_NAME.toLowerCase()), "Hiển thị tên tác giả '" + AUTHOR_NAME + "'")
+2026-12-05 14:25:29.839 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Hiển thị tên tác giả 'Jay Nguyen'
+2026-12-05 14:25:29.840 DEBUG testcase.TC_Forum_FR13                   - 6: ForumHelper.check(text.contains("cập nhật"), "Hiển thị ngày cập nhật")
+2026-12-05 14:25:29.840 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Hiển thị ngày cập nhật
+2026-12-05 14:25:29.841 DEBUG testcase.TC_Forum_FR13                   - 7: ForumHelper.check(ForumHelper.imageCount() > 0, "Nội dung bài có hình ảnh")
+2026-12-05 14:25:29.851 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Nội dung bài có hình ảnh
+2026-12-05 14:25:29.852 DEBUG testcase.TC_Forum_FR13                   - 8: ForumHelper.check(toLowerCase().contains(ARTICLE_TITLE_KEYWORD.toLowerCase()), "Tiêu đề tab có cụm '" + ARTICLE_TITLE_KEYWORD + "' (thực tế: " + getWindowTitle() + ")")
+2026-12-05 14:25:29.870 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Tiêu đề tab có cụm 'iPhone Duo' (thực tế: Trên tay iPhone Duo chính hãng: Mới lạ, màn hình phủ nano)
+2026-12-05 14:25:29.871 DEBUG testcase.TC_Forum_FR13                   - 9: ForumHelper.check(!(ForumHelper.containsError(text)), "Không báo lỗi hệ thống")
+2026-12-05 14:25:29.878 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Không báo lỗi hệ thống
+2026-12-05 14:25:29.879 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Forum/TC_Forum_FR13
+2026-12-05 14:25:30.027 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-05 14:25:30.027 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/TS_23130362_PositiveTesting
+2026-12-05 14:25:30.027 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

@@ -1,0 +1,108 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS_Forum,Chrome 158.0.8127.91,,,04-12-2026 23:17:17,04-12-2026 23:18:45,"1m - 28,674s",FAILED
+,,,,,,,
+Test Cases/Forum/TC_Forum_FR01,Chrome 158.0.8127.91,,,04-12-2026 23:17:17,04-12-2026 23:17:25,"8,502s",PASSED
+ForumHelper.openHome(),Chrome 158.0.8127.91,,,04-12-2026 23:17:17,04-12-2026 23:17:25,"8,110s",PASSED
+"ForumHelper.check(cleanUrl(getUrl()).startsWith(BASE), ""URL thuộc "" + BASE + "" (thực tế: "" + getUrl() + "")"")",Chrome 158.0.8127.91,,,04-12-2026 23:17:25,04-12-2026 23:17:25,"0,047s",PASSED
+"ForumHelper.check(toLowerCase().contains(""sforum""), ""Tiêu đề tab có cụm 'Sforum' (thực tế: "" + getWindowTitle() + "")"")",Chrome 158.0.8127.91,,,04-12-2026 23:17:25,04-12-2026 23:17:25,"0,023s",PASSED
+"ForumHelper.check(ForumHelper.logo() != null, ""Hiển thị logo Sforum"")",Chrome 158.0.8127.91,,,04-12-2026 23:17:25,04-12-2026 23:17:25,"0,024s",PASSED
+title = getWindowTitle().toLowerCase(),Chrome 158.0.8127.91,,,04-12-2026 23:17:25,04-12-2026 23:17:25,"0,007s",PASSED
+"ForumHelper.check(title.contains(""sforum"") && title.contains(""tin tức công nghệ""), ""Tiêu đề tab chứa 'Tin tức công nghệ' và 'Sforum' (thực tế: "" + getWindowTitle() + "")"")",Chrome 158.0.8127.91,,,04-12-2026 23:17:25,04-12-2026 23:17:25,"0,007s",PASSED
+"ForumHelper.check(!(ForumHelper.containsError(ForumHelper.pageText())), ""Trang không báo lỗi hệ thống"")",Chrome 158.0.8127.91,,,04-12-2026 23:17:25,04-12-2026 23:17:25,"0,015s",PASSED
+,,,,,,,
+Test Cases/Forum/TC_Forum_FR02,Chrome 158.0.8127.91,,,04-12-2026 23:17:25,04-12-2026 23:17:32,"7,052s",PASSED
+ForumHelper.openHome(),Chrome 158.0.8127.91,,,04-12-2026 23:17:25,04-12-2026 23:17:32,"6,960s",PASSED
+text = ForumHelper.pageText(),Chrome 158.0.8127.91,,,04-12-2026 23:17:32,04-12-2026 23:17:32,"0,013s",PASSED
+missing = [],Chrome 158.0.8127.91,,,04-12-2026 23:17:32,04-12-2026 23:17:32,"0,001s",PASSED
+HOME_SECTIONS.each({ java.lang.String name -> ... }),Chrome 158.0.8127.91,,,04-12-2026 23:17:32,04-12-2026 23:17:32,"0,004s",PASSED
+"ForumHelper.check(missing.isEmpty(), ""Hiển thị đủ "" + HOME_SECTIONS.size() + "" khối. Khối bị thiếu: "" + missing)",Chrome 158.0.8127.91,,,04-12-2026 23:17:32,04-12-2026 23:17:32,"0,002s",PASSED
+,,,,,,,
+Test Cases/Forum/TC_Forum_FR03,Chrome 158.0.8127.91,,,04-12-2026 23:17:32,04-12-2026 23:17:39,"7,034s",PASSED
+ForumHelper.openHome(),Chrome 158.0.8127.91,,,04-12-2026 23:17:32,04-12-2026 23:17:39,"6,972s",PASSED
+"ForumHelper.check(headerText().contains(""đăng nhập""), ""Header hiển thị liên kết/nút 'Đăng nhập'"")",Chrome 158.0.8127.91,,,04-12-2026 23:17:39,04-12-2026 23:17:39,"0,016s",PASSED
+,,,,,,,
+Test Cases/Forum/TC_Forum_FR04,Chrome 158.0.8127.91,,,04-12-2026 23:17:39,04-12-2026 23:17:47,"8,078s",PASSED
+ForumHelper.openHome(),Chrome 158.0.8127.91,,,04-12-2026 23:17:39,04-12-2026 23:17:46,"6,813s",PASSED
+"link = ForumHelper.firstLinkAfterHeading(""Chủ đề hot"", ""tag"")",Chrome 158.0.8127.91,,,04-12-2026 23:17:46,04-12-2026 23:17:46,"0,020s",PASSED
+"ForumHelper.check(link != null, ""Tìm thấy chủ đề đầu tiên trong khối 'Chủ đề hot'"")",Chrome 158.0.8127.91,,,04-12-2026 23:17:46,04-12-2026 23:17:46,"0,001s",PASSED
+"topic = replace(""#"", """").trim()",Chrome 158.0.8127.91,,,04-12-2026 23:17:46,04-12-2026 23:17:46,"0,021s",PASSED
+"println(""Chủ đề đã chọn: "" + topic)",Chrome 158.0.8127.91,,,04-12-2026 23:17:46,04-12-2026 23:17:46,"0,004s",PASSED
+ForumHelper.clickEl(link),Chrome 158.0.8127.91,,,04-12-2026 23:17:46,04-12-2026 23:17:47,"1,105s",PASSED
+"ForumHelper.check(getUrl().contains(""/sforum/tag/""), ""Chuyển sang trang thẻ, URL chứa /sforum/tag/ (thực tế: "" + getUrl() + "")"")",Chrome 158.0.8127.91,,,04-12-2026 23:17:47,04-12-2026 23:17:47,"0,012s",PASSED
+h1 = ForumHelper.normText(ForumHelper.getH1()),Chrome 158.0.8127.91,,,04-12-2026 23:17:47,04-12-2026 23:17:47,"0,008s",PASSED
+tabTitle = ForumHelper.normText(getWindowTitle()),Chrome 158.0.8127.91,,,04-12-2026 23:17:47,04-12-2026 23:17:47,"0,005s",PASSED
+"println(""H1 = '"" + h1 + ""' | Tiêu đề tab = '"" + tabTitle + ""'"")",Chrome 158.0.8127.91,,,04-12-2026 23:17:47,04-12-2026 23:17:47,"0,001s",PASSED
+"ForumHelper.check(h1.length() > 0 && h1.contains(topic) || topic.contains(h1) || tabTitle.contains(topic), ""Trang thẻ hiển thị đúng chủ đề '"" + topic + ""' (H1: '"" + h1 + ""', tab: '"" + tabTitle + ""')"")",Chrome 158.0.8127.91,,,04-12-2026 23:17:47,04-12-2026 23:17:47,"0,003s",PASSED
+"ForumHelper.check(!(ForumHelper.containsError(ForumHelper.pageText())), ""Không báo lỗi hệ thống"")",Chrome 158.0.8127.91,,,04-12-2026 23:17:47,04-12-2026 23:17:47,"0,008s",PASSED
+,,,,,,,
+Test Cases/Forum/TC_Forum_FR05,Chrome 158.0.8127.91,,,04-12-2026 23:17:47,04-12-2026 23:17:56,"8,072s",PASSED
+ForumHelper.openHome(),Chrome 158.0.8127.91,,,04-12-2026 23:17:48,04-12-2026 23:17:54,"6,855s",PASSED
+"link = ForumHelper.firstLinkAfterHeading(""Nổi bật nhất"", ""article"")",Chrome 158.0.8127.91,,,04-12-2026 23:17:54,04-12-2026 23:17:54,"0,026s",PASSED
+"ForumHelper.check(link != null, ""Tìm thấy bài đầu tiên trong khối 'Nổi bật nhất'"")",Chrome 158.0.8127.91,,,04-12-2026 23:17:54,04-12-2026 23:17:54,"0,002s",PASSED
+title = ForumHelper.normText(ForumHelper.titleOf(link)),Chrome 158.0.8127.91,,,04-12-2026 23:17:54,04-12-2026 23:17:54,"0,013s",PASSED
+"println(""Tiêu đề đã chọn: "" + title)",Chrome 158.0.8127.91,,,04-12-2026 23:17:54,04-12-2026 23:17:54,"0,001s",PASSED
+ForumHelper.clickEl(link),Chrome 158.0.8127.91,,,04-12-2026 23:17:54,04-12-2026 23:17:56,"1,092s",PASSED
+"ForumHelper.check(getUrl().startsWith(BASE + ""/""), ""Mở trang chi tiết bài viết, URL bắt đầu bằng "" + BASE + ""/ (thực tế: "" + getUrl() + "")"")",Chrome 158.0.8127.91,,,04-12-2026 23:17:56,04-12-2026 23:17:56,"0,012s",PASSED
+h1 = ForumHelper.normText(ForumHelper.getH1()),Chrome 158.0.8127.91,,,04-12-2026 23:17:56,04-12-2026 23:17:56,"0,008s",PASSED
+"ForumHelper.check(h1.length() > 0 && h1.contains(title) || title.contains(h1), ""H1 '"" + h1 + ""' trùng tiêu đề đã chọn '"" + title + ""'"")",Chrome 158.0.8127.91,,,04-12-2026 23:17:56,04-12-2026 23:17:56,"0,001s",PASSED
+"ForumHelper.check(!(ForumHelper.containsError(ForumHelper.pageText())), ""Không báo lỗi hệ thống"")",Chrome 158.0.8127.91,,,04-12-2026 23:17:56,04-12-2026 23:17:56,"0,009s",PASSED
+,,,,,,,
+Test Cases/Forum/TC_Forum_FR06-08,Chrome 158.0.8127.91,,,04-12-2026 23:17:56,04-12-2026 23:18:20,"24,621s",PASSED
+failures = [],Chrome 158.0.8127.91,,,04-12-2026 23:17:56,04-12-2026 23:17:56,"0,001s",PASSED
+MORE_BUTTONS.each({ java.util.List row -> ... }),Chrome 158.0.8127.91,,,04-12-2026 23:17:56,04-12-2026 23:18:20,"24,544s",PASSED
+"ForumHelper.check(failures.isEmpty(), ""Tất cả nút [Xem thêm] hoạt động. Lỗi: "" + failures)",Chrome 158.0.8127.91,,,04-12-2026 23:18:20,04-12-2026 23:18:20,"0,002s",PASSED
+,,,,,,,
+Test Cases/Forum/TC_Forum_FR09,Chrome 158.0.8127.91,,,04-12-2026 23:18:20,04-12-2026 23:18:25,"5,192s",PASSED
+ForumHelper.openPage(ARTICLE_URL),Chrome 158.0.8127.91,,,04-12-2026 23:18:20,04-12-2026 23:18:24,"4,014s",PASSED
+logo = ForumHelper.logo(),Chrome 158.0.8127.91,,,04-12-2026 23:18:24,04-12-2026 23:18:24,"0,013s",PASSED
+"ForumHelper.check(logo != null, ""Trang bài viết hiển thị logo Sforum ở đầu trang"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:24,04-12-2026 23:18:24,"0,001s",PASSED
+ForumHelper.clickEl(logo),Chrome 158.0.8127.91,,,04-12-2026 23:18:24,04-12-2026 23:18:25,"1,106s",PASSED
+"ForumHelper.check(ForumHelper.cleanUrl(getUrl()) == BASE, ""Chuyển về trang chủ "" + BASE + "" (thực tế: "" + getUrl() + "")"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:25,04-12-2026 23:18:25,"0,010s",PASSED
+"ForumHelper.check(!(ForumHelper.containsError(ForumHelper.pageText())), ""Không báo lỗi hệ thống"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:25,04-12-2026 23:18:25,"0,008s",PASSED
+,,,,,,,
+Test Cases/Forum/TC_Forum_FR13,Chrome 158.0.8127.91,,,04-12-2026 23:18:25,04-12-2026 23:18:29,"4,112s",PASSED
+ForumHelper.openPage(ARTICLE_URL),Chrome 158.0.8127.91,,,04-12-2026 23:18:25,04-12-2026 23:18:29,"4,028s",PASSED
+h1 = ForumHelper.getH1(),Chrome 158.0.8127.91,,,04-12-2026 23:18:29,04-12-2026 23:18:29,"0,008s",PASSED
+text = ForumHelper.pageText(),Chrome 158.0.8127.91,,,04-12-2026 23:18:29,04-12-2026 23:18:29,"0,008s",PASSED
+"ForumHelper.check(h1.length() > 0, ""Có tiêu đề bài viết (H1): '"" + h1 + ""'"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:29,04-12-2026 23:18:29,"0,001s",PASSED
+"ForumHelper.check(text.contains(AUTHOR_NAME.toLowerCase()), ""Hiển thị tên tác giả '"" + AUTHOR_NAME + ""'"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:29,04-12-2026 23:18:29,"0,002s",PASSED
+"ForumHelper.check(text.contains(""cập nhật""), ""Hiển thị ngày cập nhật"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:29,04-12-2026 23:18:29,"0,001s",PASSED
+"ForumHelper.check(ForumHelper.imageCount() > 0, ""Nội dung bài có hình ảnh"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:29,04-12-2026 23:18:29,"0,006s",PASSED
+"ForumHelper.check(toLowerCase().contains(ARTICLE_TITLE_KEYWORD.toLowerCase()), ""Tiêu đề tab có cụm '"" + ARTICLE_TITLE_KEYWORD + ""' (thực tế: "" + getWindowTitle() + "")"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:29,04-12-2026 23:18:29,"0,013s",PASSED
+"ForumHelper.check(!(ForumHelper.containsError(text)), ""Không báo lỗi hệ thống"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:29,04-12-2026 23:18:29,"0,000s",PASSED
+,,,,,,,
+Test Cases/Forum/TC_Forum_FR14,Chrome 158.0.8127.91,,,04-12-2026 23:18:29,04-12-2026 23:18:33,"3,866s",FAILED
+ForumHelper.openPage(ARTICLE_URL),Chrome 158.0.8127.91,,,04-12-2026 23:18:30,04-12-2026 23:18:33,"3,768s",PASSED
+bc = ForumHelper.breadcrumbText(),Chrome 158.0.8127.91,,,04-12-2026 23:18:33,04-12-2026 23:18:33,"0,010s",PASSED
+"ForumHelper.check(bc.length() > 0, ""Trang bài viết có breadcrumb"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:33,04-12-2026 23:18:33,"0,002s",FAILED
+"i1 = bc.indexOf(""trang chủ"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:33,04-12-2026 23:18:33,"0,000s",PASSED
+"i2 = bc.indexOf(""trên tay"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:33,04-12-2026 23:18:33,"0,001s",PASSED
+"i3 = bc.indexOf(""di động"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:33,04-12-2026 23:18:33,"0,000s",PASSED
+"ForumHelper.check(i1 >= 0 && i2 > i1 && i3 > i2, ""Breadcrumb gồm: Trang chủ > Trên tay > Di động (thực tế: '"" + bc + ""')"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:33,04-12-2026 23:18:33,"0,001s",FAILED
+"item = ForumHelper.breadcrumbLink(""Trên tay"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:33,04-12-2026 23:18:33,"0,011s",PASSED
+"ForumHelper.check(item != null, ""Có liên kết 'Trên tay' trong breadcrumb"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:33,04-12-2026 23:18:33,"0,002s",FAILED
+ForumHelper.clickEl(item),Chrome 158.0.8127.91,,,04-12-2026 23:18:33,04-12-2026 23:18:33,"0,000s",FAILED
+"ForumHelper.check(getUrl().contains(""/sforum/tren-tay""), ""Chuyển đến /sforum/tren-tay (thực tế: "" + getUrl() + "")"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:33,04-12-2026 23:18:33,"0,013s",PASSED
+"ForumHelper.check(!(ForumHelper.containsError(ForumHelper.pageText())), ""Không báo lỗi hệ thống"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:33,04-12-2026 23:18:33,"0,012s",PASSED
+,,,,,,,
+Test Cases/Forum/TC_Forum_FR24,Chrome 158.0.8127.91,,,04-12-2026 23:18:33,04-12-2026 23:18:37,"3,472s",PASSED
+ForumHelper.openPage(BAD_ARTICLE_URL),Chrome 158.0.8127.91,,,04-12-2026 23:18:33,04-12-2026 23:18:37,"3,405s",PASSED
+text = ForumHelper.pageText(),Chrome 158.0.8127.91,,,04-12-2026 23:18:37,04-12-2026 23:18:37,"0,007s",PASSED
+"ForumHelper.check(!(ForumHelper.containsError(text)), ""Không lộ lỗi hệ thống (exception, stack trace, lỗi SQL)"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:37,04-12-2026 23:18:37,"0,002s",PASSED
+"ForumHelper.check(getUrl().contains(""cellphones.com.vn""), ""Vẫn ở trong website (thực tế: "" + getUrl() + "")"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:37,04-12-2026 23:18:37,"0,010s",PASSED
+"ForumHelper.check(trim().length() > 0, ""Hiển thị trang không tìm thấy thân thiện hoặc trang hợp lệ (không phải trang trắng)"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:37,04-12-2026 23:18:37,"0,001s",PASSED
+,,,,,,,
+Test Cases/Forum/TC_Forum_FR29,Chrome 158.0.8127.91,,,04-12-2026 23:18:37,04-12-2026 23:18:45,"8,400s",PASSED
+try,Chrome 158.0.8127.91,,,04-12-2026 23:18:37,04-12-2026 23:18:37,"0,002s",PASSED
+catch (Throwable t),Chrome 158.0.8127.91,,,04-12-2026 23:18:37,04-12-2026 23:18:39,"2,105s",PASSED
+navigateToUrl(BASE),Chrome 158.0.8127.91,,,04-12-2026 23:18:39,04-12-2026 23:18:42,"2,827s",PASSED
+waitForPageLoad(30),Chrome 158.0.8127.91,,,04-12-2026 23:18:42,04-12-2026 23:18:42,"0,012s",PASSED
+ForumHelper.scrollThrough(),Chrome 158.0.8127.91,,,04-12-2026 23:18:42,04-12-2026 23:18:45,"3,339s",PASSED
+info = ForumHelper.scrollInfo(),Chrome 158.0.8127.91,,,04-12-2026 23:18:45,04-12-2026 23:18:45,"0,025s",PASSED
+scrollWidth = info[0].longValue(),Chrome 158.0.8127.91,,,04-12-2026 23:18:45,04-12-2026 23:18:45,"0,001s",PASSED
+innerWidth = info[1].longValue(),Chrome 158.0.8127.91,,,04-12-2026 23:18:45,04-12-2026 23:18:45,"0,000s",PASSED
+"println(""scrollWidth="" + scrollWidth + "", innerWidth="" + innerWidth)",Chrome 158.0.8127.91,,,04-12-2026 23:18:45,04-12-2026 23:18:45,"0,002s",PASSED
+"ForumHelper.check(innerWidth <= 500, ""Cửa sổ đã ở kích thước điện thoại (innerWidth="" + innerWidth + "")"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:45,04-12-2026 23:18:45,"0,001s",PASSED
+"ForumHelper.check(scrollWidth <= innerWidth + 1, ""Trang không bị cuộn ngang (scrollWidth="" + scrollWidth + "" <= innerWidth="" + innerWidth + "")"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:45,04-12-2026 23:18:45,"0,005s",PASSED
+"ForumHelper.check(ForumHelper.logo() != null, ""Vẫn hiển thị logo Sforum"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:45,04-12-2026 23:18:45,"0,010s",PASSED
+"ForumHelper.check(ForumHelper.articleLinkCount() > 0, ""Vẫn hiển thị danh sách bài viết"")",Chrome 158.0.8127.91,,,04-12-2026 23:18:45,04-12-2026 23:18:45,"0,008s",PASSED

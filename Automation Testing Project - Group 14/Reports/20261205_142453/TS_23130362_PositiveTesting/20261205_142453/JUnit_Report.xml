@@ -1,0 +1,523 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="TS_23130362_PositiveTesting" time="33.722" tests="2" passed="2" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="TS_23130362_PositiveTesting" tests="2" passed="2" failures="0" errors="0" incompleted="0" skipped="0" time="33.722" timestamp="2026-12-05T07:24:56.157Z" hostname="Admin - Admin-PC" id="Test Suites/TS_23130362_PositiveTesting" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="D:\\Dam bao chat luong va kiem thu phan mem\\Final_Project\\Group14-CellphoneS-Testing\\Automation Testing Project - Group 14\\Reports\\20261205_142453\\TS_23130362_PositiveTesting\\20261205_142453"/>
+         <property name="logFiles" value="D:\\Dam bao chat luong va kiem thu phan mem\\Final_Project\\Group14-CellphoneS-Testing\\Automation Testing Project - Group 14\\Reports\\20261205_142453\\TS_23130362_PositiveTesting\\20261205_142453\\console0.log, D:\\Dam bao chat luong va kiem thu phan mem\\Final_Project\\Group14-CellphoneS-Testing\\Automation Testing Project - Group 14\\Reports\\20261205_142453\\TS_23130362_PositiveTesting\\20261205_142453\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="Admin - Admin-PC"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.7.0"/>
+         <property name="browser" value="Chrome 158.0.8127.108"/>
+         <property name="userFullName" value="Tú Nguyễn Thanh"/>
+         <property name="hostAddress" value="26.210.82.130"/>
+         <property name="sessionId" value="c07525f9b1ef325fde415d5cdac1c891"/>
+         <property name="projectName" value="Automation Testing Project - Group 14"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/Cart/TC_Cart_02" time="29.449" classname="Test Cases/Cart/TC_Cart_02" status="PASSED">
+         <system-out><![CDATA[05-12-2026T14:24:56 - [TEST_CASE][PASSED] - Test Cases/Cart/TC_Cart_02: Test Cases/Cart/TC_Cart_02
+
+05-12-2026T14:24:56 - [TEST_STEP][PASSED] - CartKeywords.startBrowser(): Delayed 1 second(s)
+
+05-12-2026T14:24:56 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+05-12-2026T14:24:56 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+
+05-12-2026T14:24:56 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+
+05-12-2026T14:24:56 - [MESSAGE][INFO] - User set preference: ['excludeSwitches', '[enable-automation]']
+
+05-12-2026T14:24:56 - [MESSAGE][WARNING] - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+
+05-12-2026T14:24:56 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+05-12-2026T14:24:57 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+05-12-2026T14:24:57 - [MESSAGE][INFO] - CDP setPermission audioCapture lỗi: invalid argument: Invalid PermissionDescriptor name: audioCapture
+  (Session info: chrome=158.0.8127.108)
+Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [433201da03bb4b4b680dadd62ea0328b, executeCdpCommand {params={permission={name=audioCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62090}, goog:processID: 21920, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62090/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:1879/session..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 433201da03bb4b4b680dadd62ea0328b
+
+05-12-2026T14:24:57 - [MESSAGE][INFO] - CDP setPermission videoCapture lỗi: invalid argument: Invalid PermissionDescriptor name: videoCapture
+  (Session info: chrome=158.0.8127.108)
+Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [433201da03bb4b4b680dadd62ea0328b, executeCdpCommand {params={permission={name=videoCapture}, setting=denied, origin=https://cellphones.com.vn}, cmd=Browser.setPermission}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62090}, goog:processID: 21920, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62090/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Windows NT 10...., webSocketUrl: ws://localhost:1879/session..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 433201da03bb4b4b680dadd62ea0328b
+
+05-12-2026T14:24:58 - [MESSAGE][PASSED] - Current window maximized
+
+05-12-2026T14:24:58 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn' successfully
+
+05-12-2026T14:24:59 - [MESSAGE][PASSED] - Wait for page load successfully
+
+05-12-2026T14:25:01 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+05-12-2026T14:25:03 - [MESSAGE][INFO] - Đã đóng popup cookie
+
+05-12-2026T14:25:04 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+05-12-2026T14:25:04 - [TEST_STEP][PASSED] - try: PASS: Đang ở đúng trang | actual=https://cellphones.com.vn/iphone-13.html expected=https://cellphones.com.vn/iphone-13.html
+
+05-12-2026T14:25:04 - [TEST_STEP][PASSED] - CartKeywords.openProduct(PRODUCT_A_URL): PASS: Trang chi tiết sản phẩm hiển thị nút [Thêm vào giỏ]
+
+05-12-2026T14:25:06 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/iphone-13.html' successfully
+
+05-12-2026T14:25:06 - [MESSAGE][PASSED] - Wait for page load successfully
+
+05-12-2026T14:25:07 - [MESSAGE][PASSED] - Delayed 0,5 second(s)
+
+05-12-2026T14:25:08 - [MESSAGE][PASSED] - Delayed 0,5 second(s)
+
+05-12-2026T14:25:09 - [MESSAGE][PASSED] - Delayed 0,5 second(s)
+
+05-12-2026T14:25:10 - [MESSAGE][PASSED] - Delayed 0,5 second(s)
+
+05-12-2026T14:25:10 - [MESSAGE][PASSED] - PASS: Trang chi tiết sản phẩm hiển thị nút [Thêm vào giỏ]
+
+05-12-2026T14:25:10 - [TEST_STEP][PASSED] - CartKeywords.clickAddToCart(): Delayed 2 second(s)
+
+05-12-2026T14:25:13 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+05-12-2026T14:25:13 - [TEST_STEP][PASSED] - CartKeywords.verifyLoginPopupDisplayed(): PASS: Popup hiển thị nút [Đăng nhập]
+
+05-12-2026T14:25:14 - [MESSAGE][PASSED] - PASS: Popup yêu cầu đăng nhập hiển thị thông báo "Vui lòng đăng nhập tài khoản Smember..."
+
+05-12-2026T14:25:14 - [MESSAGE][PASSED] - PASS: Popup hiển thị tiêu đề Smember
+
+05-12-2026T14:25:14 - [MESSAGE][PASSED] - PASS: Popup hiển thị nút [Đăng ký]
+
+05-12-2026T14:25:14 - [MESSAGE][PASSED] - PASS: Popup hiển thị nút [Đăng nhập]
+
+05-12-2026T14:25:14 - [TEST_STEP][PASSED] - CartKeywords.clickLoginOnRequiredPopup(): PASS: Form nhập SĐT/Mật khẩu xuất hiện sau khi bấm [Đăng nhập]
+
+05-12-2026T14:25:16 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+05-12-2026T14:25:17 - [MESSAGE][PASSED] - PASS: Form nhập SĐT/Mật khẩu xuất hiện sau khi bấm [Đăng nhập]
+
+05-12-2026T14:25:17 - [TEST_STEP][PASSED] - CartKeywords.submitLogin(PHONE, PASSWORD): PASS: SĐT được điền vào ô input
+
+05-12-2026T14:25:19 - [MESSAGE][PASSED] - Text '0337426240' is set on object 'dyn'
+
+05-12-2026T14:25:20 - [MESSAGE][PASSED] - Text 'Taikhoancellphonesmember123@' is set on object 'dyn'
+
+05-12-2026T14:25:20 - [MESSAGE][PASSED] - Attribute 'value' of object 'dyn' is: '0337426240'
+
+05-12-2026T14:25:20 - [MESSAGE][PASSED] - PASS: SĐT được điền vào ô input
+
+05-12-2026T14:25:21 - [TEST_STEP][PASSED] - CartKeywords.check(CartKeywords.isLoggedIn(), "Đăng nhập thành công"): PASS: Đăng nhập thành công
+
+05-12-2026T14:25:25 - [MESSAGE][PASSED] - PASS: Đăng nhập thành công
+
+05-12-2026T14:25:25 - [TEST_STEP][PASSED] - CartKeywords.verifyCurrentUrlIs(PRODUCT_A_URL): PASS: Đang ở đúng trang | actual=https://cellphones.com.vn/iphone-13.html expected=https://cellphones.com.vn/iphone-13.html
+
+05-12-2026T14:25:25 - [MESSAGE][PASSED] - PASS: Đang ở đúng trang | actual=https://cellphones.com.vn/iphone-13.html expected=https://cellphones.com.vn/iphone-13.html
+
+05-12-2026T14:25:25 - [TEST_STEP][PASSED] - Finally: Browser is closed
+
+05-12-2026T14:25:25 - [TEST_STEP][PASSED] - CartKeywords.stopBrowser(): Browser is closed
+
+05-12-2026T14:25:25 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Forum/TC_Forum_FR13" time="4.15" classname="Test Cases/Forum/TC_Forum_FR13" status="PASSED">
+         <system-out><![CDATA[05-12-2026T14:25:25 - [TEST_CASE][PASSED] - Test Cases/Forum/TC_Forum_FR13: Test Cases/Forum/TC_Forum_FR13
+
+05-12-2026T14:25:25 - [TEST_STEP][PASSED] - ForumHelper.openPage(ARTICLE_URL): Wait for page load successfully
+
+05-12-2026T14:25:25 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+05-12-2026T14:25:25 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.default_content_setting_values.geolocation=2, profile.default_content_setting_values.notifications=2, profile.default_content_setting_values.media_stream_mic=2, profile.default_content_setting_values.media_stream_camera=2, credentials_enable_service=false, profile.password_manager_enabled=false}']
+
+05-12-2026T14:25:25 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-notifications, --disable-infobars, --disable-save-password-bubble, --no-default-browser-check]']
+
+05-12-2026T14:25:25 - [MESSAGE][INFO] - User set preference: ['excludeSwitches', '[enable-automation]']
+
+05-12-2026T14:25:25 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+05-12-2026T14:25:26 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+05-12-2026T14:25:26 - [MESSAGE][PASSED] - Current window maximized
+
+05-12-2026T14:25:29 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/sforum/tren-tay-iphone-duo' successfully
+
+05-12-2026T14:25:29 - [MESSAGE][PASSED] - Wait for page load successfully
+
+05-12-2026T14:25:29 - [TEST_STEP][PASSED] - h1 = ForumHelper.getH1(): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+var h=document.querySelector("h1"); return h ? (h.innerText||h.textContent||"").trim() : "";' successfully
+
+05-12-2026T14:25:29 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+var h=document.querySelector("h1"); return h ? (h.innerText||h.textContent||"").trim() : "";' successfully
+
+05-12-2026T14:25:29 - [TEST_STEP][PASSED] - text = ForumHelper.pageText(): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+return document.body.innerText.toLowerCase();' successfully
+
+05-12-2026T14:25:29 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+return document.body.innerText.toLowerCase();' successfully
+
+05-12-2026T14:25:29 - [TEST_STEP][PASSED] - ForumHelper.check(h1.length() > 0, "Có tiêu đề bài viết (H1): '" + h1 + "'"): PASS - Có tiêu đề bài viết (H1): 'Trên tay iPhone Duo chính hãng: Tỉ lệ màn hình mới lạ, phần mềm cho máy gập, màn hình phủ nano và còn gì nữa?'
+
+05-12-2026T14:25:29 - [MESSAGE][INFO] - PASS - Có tiêu đề bài viết (H1): 'Trên tay iPhone Duo chính hãng: Tỉ lệ màn hình mới lạ, phần mềm cho máy gập, màn hình phủ nano và còn gì nữa?'
+
+05-12-2026T14:25:29 - [TEST_STEP][PASSED] - ForumHelper.check(text.contains(AUTHOR_NAME.toLowerCase()), "Hiển thị tên tác giả '" + AUTHOR_NAME + "'"): PASS - Hiển thị tên tác giả 'Jay Nguyen'
+
+05-12-2026T14:25:29 - [MESSAGE][INFO] - PASS - Hiển thị tên tác giả 'Jay Nguyen'
+
+05-12-2026T14:25:29 - [TEST_STEP][PASSED] - ForumHelper.check(text.contains("cập nhật"), "Hiển thị ngày cập nhật"): PASS - Hiển thị ngày cập nhật
+
+05-12-2026T14:25:29 - [MESSAGE][INFO] - PASS - Hiển thị ngày cập nhật
+
+05-12-2026T14:25:29 - [TEST_STEP][PASSED] - ForumHelper.check(ForumHelper.imageCount() > 0, "Nội dung bài có hình ảnh"): PASS - Nội dung bài có hình ảnh
+
+05-12-2026T14:25:29 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function linkText(a){
+  var t=(a.innerText||a.textContent||"").trim();
+  if(!t) t=(a.getAttribute("title")||"").trim();
+  if(!t){ var im=a.querySelector("img"); if(im) t=(im.getAttribute("alt")||"").trim(); }
+  return t;
+}
+function findHeading(name){
+  name=norm(name);
+  var list=document.querySelectorAll("h1,h2,h3,h4,h5,h6,p,span,div,a");
+  var fallback=null;
+  for(var i=0;i<list.length;i++){
+    var e=list[i];
+    if(inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t===name || (t.indexOf(name)===0 && t.length<=name.length+3)){
+      if(/^H[1-6]$/.test(e.tagName)) return e;
+      if(!fallback && e.children.length<=2) fallback=e;
+    }
+  }
+  return fallback;
+}
+function after(h, sel){
+  var all=document.querySelectorAll(sel), out=[];
+  for(var i=0;i<all.length;i++){ if(h.compareDocumentPosition(all[i]) & 4) out.push(all[i]); }
+  return out;
+}
+function isArticle(a){
+  var u; try{ u=new URL(a.href); }catch(e){ return false; }
+  if(u.hostname.indexOf("cellphones.com.vn")<0) return false;
+  var parts=u.pathname.replace(/\/+$/,"").split("/").filter(Boolean);
+  if(parts.length!==2 || parts[0]!=="sforum") return false;
+  if(parts[1]==="tag" || parts[1]==="author") return false;
+  return parts[1].split("-").length>=3 && linkText(a).length>=20;
+}
+function findLogo(){
+  var all=document.querySelectorAll("a[href]");
+  for(var i=0;i<all.length;i++){
+    var a=all[i], u;
+    try{ u=new URL(a.href); }catch(e){ continue; }
+    var p=u.pathname.replace(/\/+$/,"");
+    if(u.hostname.indexOf("cellphones.com.vn")>=0 && p==="/sforum" && a.offsetWidth>0 &&
+       (a.querySelector("img,svg") || norm(a.getAttribute("aria-label")).indexOf("sforum")>=0)) return a;
+  }
+  return null;
+}
+function findBreadcrumb(){
+  var bc=document.querySelector("[class*='readcrumb'],[aria-label*='readcrumb'],[id*='readcrumb']");
+  if(bc) return bc;
+  var as=document.querySelectorAll("a");
+  for(var i=0;i<as.length;i++){
+    if(inChrome(as[i]) || norm(as[i].textContent)!=="trang chủ") continue;
+    var p=as[i].parentElement;
+    for(var k=0;k<4 && p;k++){
+      var t=norm(p.innerText);
+      if(t.indexOf("trên tay")>=0 && t.length<120) return p;
+      p=p.parentElement;
+    }
+  }
+  return null;
+}
+
+
+var scope=document.querySelector("article")||document.querySelector("main")||document.body;
+return scope.querySelectorAll("img").length;
+' successfully
+
+05-12-2026T14:25:29 - [MESSAGE][INFO] - PASS - Nội dung bài có hình ảnh
+
+05-12-2026T14:25:29 - [TEST_STEP][PASSED] - ForumHelper.check(toLowerCase().contains(ARTICLE_TITLE_KEYWORD.toLowerCase()), "Tiêu đề tab có cụm '" + ARTICLE_TITLE_KEYWORD + "' (thực tế: " + getWindowTitle() + ")"): PASS - Tiêu đề tab có cụm 'iPhone Duo' (thực tế: Trên tay iPhone Duo chính hãng: Mới lạ, màn hình phủ nano)
+
+05-12-2026T14:25:29 - [MESSAGE][PASSED] - Current window's title is: 'Trên tay iPhone Duo chính hãng: Mới lạ, màn hình phủ nano'
+
+05-12-2026T14:25:29 - [MESSAGE][PASSED] - Current window's title is: 'Trên tay iPhone Duo chính hãng: Mới lạ, màn hình phủ nano'
+
+05-12-2026T14:25:29 - [MESSAGE][INFO] - PASS - Tiêu đề tab có cụm 'iPhone Duo' (thực tế: Trên tay iPhone Duo chính hãng: Mới lạ, màn hình phủ nano)
+
+05-12-2026T14:25:29 - [TEST_STEP][PASSED] - ForumHelper.check(!(ForumHelper.containsError(text)), "Không báo lỗi hệ thống"): PASS - Không báo lỗi hệ thống
+
+05-12-2026T14:25:29 - [MESSAGE][INFO] - PASS - Không báo lỗi hệ thống]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[05-12-2026T14:24:56 - [TEST_SUITE][PASSED] - TS_23130362_PositiveTesting: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

@@ -1,0 +1,278 @@
+2026-12-04 23:15:24.238 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\Admin\.katalon\packages\KS-11.7.0\configuration\org.eclipse.osgi\166\0\.cp\resources\logback\logback-execution.xml
+2026-12-04 23:15:24.241 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: D:\Dam bao chat luong va kiem thu phan mem\Final_Project\Group14-CellphoneS-Testing\Automation Testing Project - Group 14\Include\config\log.properties
+2026-12-04 23:15:24.675 WARN  c.k.execution.application.ExecutionMain  - No AI service configuration provided, skipping AI service initialization
+2026-12-04 23:15:24.699 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/TS_Compare
+2026-12-04 23:15:24.760 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Tú Nguyễn Thanh
+2026-12-04 23:15:24.762 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = Automation Testing Project - Group 14
+2026-12-04 23:15:24.763 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = Admin - Admin-PC
+2026-12-04 23:15:24.764 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-04 23:15:24.765 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 26.210.82.130
+2026-12-04 23:15:24.765 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.7.0
+2026-12-04 23:15:24.853 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 23:15:24.853 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Compare/TC_Compare_02
+2026-12-04 23:15:25.130 DEBUG testcase.TC_Compare_02                   - 1: CompareHelper.openPage(COMPARE_URL)
+2026-12-04 23:15:25.347 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 23:15:25.363 WARN  c.k.k.core.webui.driver.DriverFactory    - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+2026-12-04 23:15:25.385 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 23:15:26.529 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a2b2f63bd97dfb370767cb8109833056
+2026-12-04 23:15:26.530 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 23:15:26.531 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 23:15:26.532 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 23:15:26.537 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 23:15:29.921 DEBUG testcase.TC_Compare_02                   - 2: CompareHelper.waitText(EMPTY_SLOT_TEXT, 10)
+2026-12-04 23:15:29.951 DEBUG testcase.TC_Compare_02                   - 3: text = CompareHelper.pageText()
+2026-12-04 23:15:29.960 DEBUG testcase.TC_Compare_02                   - 4: title = getWindowTitle().toLowerCase()
+2026-12-04 23:15:29.975 DEBUG testcase.TC_Compare_02                   - 5: CompareHelper.check(!(CompareHelper.containsError(text)), "Trang tải không báo lỗi hệ thống")
+2026-12-04 23:15:29.987 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Trang tải không báo lỗi hệ thống
+2026-12-04 23:15:29.989 DEBUG testcase.TC_Compare_02                   - 6: CompareHelper.check(title.contains(PAGE_TITLE.toLowerCase()), "Tiêu đề tab có '" + PAGE_TITLE + "' (thực tế: " + getWindowTitle() + ")")
+2026-12-04 23:15:29.998 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Tiêu đề tab có 'So sánh sản phẩm' (thực tế: So sánh sản phẩm)
+2026-12-04 23:15:29.998 DEBUG testcase.TC_Compare_02                   - 7: CompareHelper.check(text.contains(PAGE_TITLE.toLowerCase()), "Tiêu đề trang '" + PAGE_TITLE + "' hiển thị")
+2026-12-04 23:15:30.000 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Tiêu đề trang 'So sánh sản phẩm' hiển thị
+2026-12-04 23:15:30.001 DEBUG testcase.TC_Compare_02                   - 8: CompareHelper.check(CompareHelper.emptySlots() == 3, "Hiển thị 3 ô trống 'Thêm sản phẩm để so sánh' (thực tế: " + CompareHelper.emptySlots() + ")")
+2026-12-04 23:15:30.022 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Hiển thị 3 ô trống 'Thêm sản phẩm để so sánh' (thực tế: 3)
+2026-12-04 23:15:30.024 DEBUG testcase.TC_Compare_02                   - 9: CompareHelper.check(CompareHelper.searchInput() != null, "Có khu vực tìm kiếm 'Tìm sản phẩm để so sánh'")
+2026-12-04 23:15:30.041 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Có khu vực tìm kiếm 'Tìm sản phẩm để so sánh'
+2026-12-04 23:15:30.042 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Compare/TC_Compare_02
+2026-12-04 23:15:30.047 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 23:15:30.047 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Compare/TC_Compare_03
+2026-12-04 23:15:30.095 DEBUG testcase.TC_Compare_03                   - 1: CompareHelper.openPage(A_COMPARE_URL)
+2026-12-04 23:15:30.097 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-04 23:15:30.222 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 23:15:30.225 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 23:15:30.748 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 130cc2e19489f4b1f801a898d4a920d2
+2026-12-04 23:15:30.749 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 23:15:30.749 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 23:15:30.749 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 23:15:30.750 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 23:15:34.950 DEBUG testcase.TC_Compare_03                   - 2: CompareHelper.check(CompareHelper.waitText(A_NAME, 10), "Hiển thị sản phẩm A: " + A_NAME)
+2026-12-04 23:15:34.959 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Hiển thị sản phẩm A: Đồng hồ thông minh Samsung Galaxy Watch 3 viền thép 41mm
+2026-12-04 23:15:34.961 DEBUG testcase.TC_Compare_03                   - 3: text = CompareHelper.pageText()
+2026-12-04 23:15:34.970 DEBUG testcase.TC_Compare_03                   - 4: CompareHelper.check(!(CompareHelper.containsError(text)), "Không báo lỗi hệ thống")
+2026-12-04 23:15:34.973 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Không báo lỗi hệ thống
+2026-12-04 23:15:34.974 DEBUG testcase.TC_Compare_03                   - 5: posName = text.indexOf(A_NAME.toLowerCase())
+2026-12-04 23:15:34.976 DEBUG testcase.TC_Compare_03                   - 6: posEmpty = text.indexOf(EMPTY_SLOT_TEXT.toLowerCase())
+2026-12-04 23:15:34.977 DEBUG testcase.TC_Compare_03                   - 7: CompareHelper.check(posName >= 0 && posEmpty > posName, "Sản phẩm A nằm ở ô đầu tiên (trước các ô trống)")
+2026-12-04 23:15:34.978 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Sản phẩm A nằm ở ô đầu tiên (trước các ô trống)
+2026-12-04 23:15:34.979 DEBUG testcase.TC_Compare_03                   - 8: CompareHelper.check(CompareHelper.emptySlots() == 2, "2 ô còn lại hiển thị 'Thêm sản phẩm để so sánh' (thực tế: " + CompareHelper.emptySlots() + ")")
+2026-12-04 23:15:34.993 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - 2 ô còn lại hiển thị 'Thêm sản phẩm để so sánh' (thực tế: 2)
+2026-12-04 23:15:34.994 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Compare/TC_Compare_03
+2026-12-04 23:15:34.997 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 23:15:34.997 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Compare/TC_Compare_04
+2026-12-04 23:15:35.039 DEBUG testcase.TC_Compare_04                   - 1: CompareHelper.openPage(BAD_COMPARE_URL)
+2026-12-04 23:15:35.041 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-04 23:15:35.177 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 23:15:35.178 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 23:15:35.692 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 5c3ec73cd239742b9866a5fdf3dace2e
+2026-12-04 23:15:35.693 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 23:15:35.693 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 23:15:35.694 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 23:15:35.694 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 23:15:39.622 DEBUG testcase.TC_Compare_04                   - 2: Thread.sleep(2000)
+2026-12-04 23:15:41.641 DEBUG testcase.TC_Compare_04                   - 3: text = CompareHelper.pageText()
+2026-12-04 23:15:41.660 DEBUG testcase.TC_Compare_04                   - 4: CompareHelper.check(!(CompareHelper.containsError(text)), "Không lộ lỗi hệ thống (exception, stack trace, lỗi SQL)")
+2026-12-04 23:15:41.662 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Không lộ lỗi hệ thống (exception, stack trace, lỗi SQL)
+2026-12-04 23:15:41.664 DEBUG testcase.TC_Compare_04                   - 5: CompareHelper.check(getUrl().contains("cellphones.com.vn"), "Vẫn ở trong website (thực tế: " + getUrl() + ")")
+2026-12-04 23:15:41.689 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Vẫn ở trong website (thực tế: https://cellphones.com.vn/so-sanh/san-pham-khong-ton-tai-xyz)
+2026-12-04 23:15:41.690 DEBUG testcase.TC_Compare_04                   - 6: CompareHelper.check(trim().length() > 0, "Hiển thị trang hợp lệ (không phải trang trắng)")
+2026-12-04 23:15:41.692 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Hiển thị trang hợp lệ (không phải trang trắng)
+2026-12-04 23:15:41.693 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Compare/TC_Compare_04
+2026-12-04 23:15:41.696 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 23:15:41.696 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Compare/TC_Compare_06
+2026-12-04 23:15:41.790 DEBUG testcase.TC_Compare_06                   - 1: CompareHelper.openPage(A_COMPARE_URL)
+2026-12-04 23:15:41.792 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-04 23:15:41.918 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 23:15:41.920 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 23:15:42.469 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 1fe327e946b015678fc7ea05bb292e00
+2026-12-04 23:15:42.469 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 23:15:42.471 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 23:15:42.471 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 23:15:42.472 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 23:15:45.448 DEBUG testcase.TC_Compare_06                   - 2: CompareHelper.check(CompareHelper.waitText(A_NAME, 10), "Sản phẩm A đã ở trang So sánh")
+2026-12-04 23:15:45.458 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Sản phẩm A đã ở trang So sánh
+2026-12-04 23:15:45.459 DEBUG testcase.TC_Compare_06                   - 3: before = CompareHelper.emptySlots()
+2026-12-04 23:15:45.468 DEBUG testcase.TC_Compare_06                   - 4: println("Số ô trống trước khi thêm: " + before)
+Số ô trống trước khi thêm: 2
+2026-12-04 23:15:45.471 DEBUG testcase.TC_Compare_06                   - 5: input = CompareHelper.typeInSearch(B_KEYWORD)
+2026-12-04 23:15:48.619 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Tìm thấy ô tìm kiếm sản phẩm
+2026-12-04 23:15:48.728 DEBUG testcase.TC_Compare_06                   - 6: CompareHelper.check(input.getAttribute("value") == B_KEYWORD, "Từ khóa hiển thị đúng trong ô tìm kiếm")
+2026-12-04 23:15:48.736 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Từ khóa hiển thị đúng trong ô tìm kiếm
+2026-12-04 23:15:48.737 DEBUG testcase.TC_Compare_06                   - 7: item = null
+2026-12-04 23:15:48.739 DEBUG testcase.TC_Compare_06                   - 8: for ([i = 0, i < 16 && item == null, (i++)])
+2026-12-04 23:15:48.740 DEBUG testcase.TC_Compare_06                   - 1: Thread.sleep(500)
+2026-12-04 23:15:49.247 DEBUG testcase.TC_Compare_06                   - 2: item = CompareHelper.chooseLink(B_KEYWORD)
+2026-12-04 23:15:49.261 DEBUG testcase.TC_Compare_06                   - 1: Thread.sleep(500)
+2026-12-04 23:15:49.775 DEBUG testcase.TC_Compare_06                   - 2: item = CompareHelper.chooseLink(B_KEYWORD)
+2026-12-04 23:15:49.787 DEBUG testcase.TC_Compare_06                   - 1: Thread.sleep(500)
+2026-12-04 23:15:50.302 DEBUG testcase.TC_Compare_06                   - 2: item = CompareHelper.chooseLink(B_KEYWORD)
+2026-12-04 23:15:50.326 DEBUG testcase.TC_Compare_06                   - 9: CompareHelper.check(item != null, "Hiển thị danh sách sản phẩm chứa '" + B_KEYWORD + "'")
+2026-12-04 23:15:50.328 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Hiển thị danh sách sản phẩm chứa 'Apple Watch Series 12'
+2026-12-04 23:15:50.329 DEBUG testcase.TC_Compare_06                   - 10: CompareHelper.clickEl(item)
+2026-12-04 23:15:53.909 DEBUG testcase.TC_Compare_06                   - 11: added = false
+2026-12-04 23:15:53.911 DEBUG testcase.TC_Compare_06                   - 12: for ([i = 0, i < 20 && !(added), (i++)])
+2026-12-04 23:15:53.915 DEBUG testcase.TC_Compare_06                   - 1: Thread.sleep(500)
+2026-12-04 23:15:54.425 DEBUG testcase.TC_Compare_06                   - 2: added = CompareHelper.emptySlots() == before - 1
+2026-12-04 23:15:54.435 DEBUG testcase.TC_Compare_06                   - 13: CompareHelper.check(added, "Số ô trống giảm từ " + before + " còn " + before - 1 + " (thực tế: " + CompareHelper.emptySlots() + ")")
+2026-12-04 23:15:54.445 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Số ô trống giảm từ 2 còn 1 (thực tế: 1)
+2026-12-04 23:15:54.446 DEBUG testcase.TC_Compare_06                   - 14: text = CompareHelper.pageText()
+2026-12-04 23:15:54.452 DEBUG testcase.TC_Compare_06                   - 15: CompareHelper.check(text.contains(A_NAME.toLowerCase()), "Sản phẩm A vẫn còn trên trang")
+2026-12-04 23:15:54.453 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Sản phẩm A vẫn còn trên trang
+2026-12-04 23:15:54.454 DEBUG testcase.TC_Compare_06                   - 16: CompareHelper.check(text.contains(B_KEYWORD.toLowerCase()), "Sản phẩm B '" + B_KEYWORD + "' đã được thêm")
+2026-12-04 23:15:54.455 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Sản phẩm B 'Apple Watch Series 12' đã được thêm
+2026-12-04 23:15:54.456 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Compare/TC_Compare_06
+2026-12-04 23:15:54.459 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 23:15:54.459 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Compare/TC_Compare_10
+2026-12-04 23:15:54.503 DEBUG testcase.TC_Compare_10                   - 1: CompareHelper.openPage(COMPARE_URL)
+2026-12-04 23:15:54.505 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-04 23:15:54.643 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 23:15:54.645 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 23:15:55.177 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = bbd8aa5866028a597ae50e9e5d2738b1
+2026-12-04 23:15:55.178 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 23:15:55.178 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 23:15:55.178 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 23:15:55.178 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 23:15:58.037 DEBUG testcase.TC_Compare_10                   - 2: Thread.sleep(3000)
+2026-12-04 23:16:01.040 DEBUG testcase.TC_Compare_10                   - 3: before = CompareHelper.emptySlots()
+2026-12-04 23:16:01.056 DEBUG testcase.TC_Compare_10                   - 4: println("Số ô trống ban đầu: " + before)
+Số ô trống ban đầu: 3
+2026-12-04 23:16:01.058 DEBUG testcase.TC_Compare_10                   - 5: input = CompareHelper.typeInSearch(NO_RESULT_KEYWORD)
+2026-12-04 23:16:04.180 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Tìm thấy ô tìm kiếm sản phẩm
+2026-12-04 23:16:04.260 DEBUG testcase.TC_Compare_10                   - 6: CompareHelper.check(input.getAttribute("value") == NO_RESULT_KEYWORD, "Từ khóa hiển thị đúng trong ô tìm kiếm")
+2026-12-04 23:16:04.266 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Từ khóa hiển thị đúng trong ô tìm kiếm
+2026-12-04 23:16:04.267 DEBUG testcase.TC_Compare_10                   - 7: Thread.sleep(3000)
+2026-12-04 23:16:07.269 DEBUG testcase.TC_Compare_10                   - 8: results = indexOf('chọn để so sánh')>=0) n++; } return n;").intValue()
+2026-12-04 23:16:07.279 DEBUG testcase.TC_Compare_10                   - 9: CompareHelper.check(results == 0, "Danh sách kết quả trống, không có sản phẩm nào để chọn (thực tế: " + results + " sản phẩm)")
+2026-12-04 23:16:07.281 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Danh sách kết quả trống, không có sản phẩm nào để chọn (thực tế: 0 sản phẩm)
+2026-12-04 23:16:07.283 DEBUG testcase.TC_Compare_10                   - 10: CompareHelper.check(CompareHelper.emptySlots() == before, "Không có sản phẩm nào được thêm vào ô so sánh (ô trống: " + CompareHelper.emptySlots() + "/" + before + ")")
+2026-12-04 23:16:07.302 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Không có sản phẩm nào được thêm vào ô so sánh (ô trống: 3/3)
+2026-12-04 23:16:07.303 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Compare/TC_Compare_10
+2026-12-04 23:16:07.306 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 23:16:07.306 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Compare/TC_Compare_14
+2026-12-04 23:16:07.341 DEBUG testcase.TC_Compare_14                   - 1: CompareHelper.openPage(A_COMPARE_URL)
+2026-12-04 23:16:07.344 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-04 23:16:07.474 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 23:16:07.476 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 23:16:07.994 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = b0862e5a6364bc40a22e37c07297ec70
+2026-12-04 23:16:07.995 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 23:16:07.995 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 23:16:07.995 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 23:16:07.995 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 23:16:11.045 DEBUG testcase.TC_Compare_14                   - 2: CompareHelper.check(CompareHelper.waitText(A_NAME, 10), "Hiển thị tên sản phẩm A")
+2026-12-04 23:16:11.053 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Hiển thị tên sản phẩm A
+2026-12-04 23:16:11.054 DEBUG testcase.TC_Compare_14                   - 3: text = CompareHelper.pageText()
+2026-12-04 23:16:11.060 DEBUG testcase.TC_Compare_14                   - 4: CompareHelper.check(CompareHelper.imageNear(A_NAME) > 0, "Ô sản phẩm có hình ảnh")
+2026-12-04 23:16:11.070 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Ô sản phẩm có hình ảnh
+2026-12-04 23:16:11.071 DEBUG testcase.TC_Compare_14                   - 5: CompareHelper.check(text ==~ "(?s).*\d{1,3}(\.\d{3})+\s*đ.*", "Có giá bán dạng 1.234.000đ")
+2026-12-04 23:16:11.074 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Có giá bán dạng 1.234.000đ
+2026-12-04 23:16:11.075 DEBUG testcase.TC_Compare_14                   - 6: CompareHelper.check(CompareHelper.linkByText("Xem chi tiết") != null, "Có liên kết [Xem chi tiết]")
+2026-12-04 23:16:11.086 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Có liên kết [Xem chi tiết]
+2026-12-04 23:16:11.087 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Compare/TC_Compare_14
+2026-12-04 23:16:11.089 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 23:16:11.089 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Compare/TC_Compare_15
+2026-12-04 23:16:11.132 DEBUG testcase.TC_Compare_15                   - 1: CompareHelper.openPage(A_COMPARE_URL)
+2026-12-04 23:16:11.134 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-04 23:16:11.269 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 23:16:11.270 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 23:16:11.787 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = be70c34c0e9860c0f5f5da815b39116b
+2026-12-04 23:16:11.787 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 23:16:11.787 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 23:16:11.788 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 23:16:11.788 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 23:16:14.805 DEBUG testcase.TC_Compare_15                   - 2: CompareHelper.check(CompareHelper.waitText(A_NAME, 10), "Hiển thị sản phẩm A")
+2026-12-04 23:16:14.816 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Hiển thị sản phẩm A
+2026-12-04 23:16:14.816 DEBUG testcase.TC_Compare_15                   - 3: link = CompareHelper.linkByText("Xem chi tiết")
+2026-12-04 23:16:14.828 DEBUG testcase.TC_Compare_15                   - 4: CompareHelper.check(link != null, "Có liên kết [Xem chi tiết]")
+2026-12-04 23:16:14.829 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Có liên kết [Xem chi tiết]
+2026-12-04 23:16:14.829 DEBUG testcase.TC_Compare_15                   - 5: CompareHelper.clickEl(link)
+2026-12-04 23:16:18.913 DEBUG testcase.TC_Compare_15                   - 6: CompareHelper.check(CompareHelper.cleanUrl(getUrl()) == A_DETAIL_URL, "Chuyển đến " + A_DETAIL_URL + " (thực tế: " + getUrl() + ")")
+2026-12-04 23:16:18.930 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Chuyển đến https://cellphones.com.vn/samsung-galaxy-watch-3-41mm.html (thực tế: https://cellphones.com.vn/samsung-galaxy-watch-3-41mm.html)
+2026-12-04 23:16:18.930 DEBUG testcase.TC_Compare_15                   - 7: CompareHelper.check(CompareHelper.waitText(A_NAME, 10), "Trang chi tiết hiển thị đúng sản phẩm A")
+2026-12-04 23:16:18.938 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Trang chi tiết hiển thị đúng sản phẩm A
+2026-12-04 23:16:18.939 DEBUG testcase.TC_Compare_15                   - 8: CompareHelper.check(!(CompareHelper.containsError(CompareHelper.pageText())), "Không báo lỗi hệ thống")
+2026-12-04 23:16:18.948 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Không báo lỗi hệ thống
+2026-12-04 23:16:18.949 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Compare/TC_Compare_15
+2026-12-04 23:16:18.953 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 23:16:18.954 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Compare/TC_Compare_16
+2026-12-04 23:16:19.009 DEBUG testcase.TC_Compare_16                   - 1: CompareHelper.openPage(A_COMPARE_URL)
+2026-12-04 23:16:19.013 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-04 23:16:19.153 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 23:16:19.154 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 23:16:19.669 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 79ab37f53587ca1064f232f51b0bda1b
+2026-12-04 23:16:19.669 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 23:16:19.669 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 23:16:19.669 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 23:16:19.671 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 23:16:22.846 DEBUG testcase.TC_Compare_16                   - 2: CompareHelper.check(CompareHelper.waitText(A_NAME, 10), "Hiển thị sản phẩm A")
+2026-12-04 23:16:22.854 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Hiển thị sản phẩm A
+2026-12-04 23:16:22.854 DEBUG testcase.TC_Compare_16                   - 3: CompareHelper.scrollThrough()
+2026-12-04 23:16:26.182 DEBUG testcase.TC_Compare_16                   - 4: text = CompareHelper.pageText()
+2026-12-04 23:16:26.193 DEBUG testcase.TC_Compare_16                   - 5: CompareHelper.check(text.contains(SPEC_TABLE_TITLE.toLowerCase()), "Hiển thị bảng '" + SPEC_TABLE_TITLE + "'")
+2026-12-04 23:16:26.194 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Hiển thị bảng 'Thông tin cơ bản'
+2026-12-04 23:16:26.195 DEBUG testcase.TC_Compare_16                   - 6: missing = []
+2026-12-04 23:16:26.196 DEBUG testcase.TC_Compare_16                   - 7: SPEC_ROWS.each({ java.lang.String row -> ... })
+2026-12-04 23:16:26.199 DEBUG testcase.TC_Compare_16                   - 8: CompareHelper.check(missing.isEmpty(), "Bảng có đủ " + SPEC_ROWS.size() + " dòng thông số. Dòng bị thiếu: " + missing)
+2026-12-04 23:16:26.200 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Bảng có đủ 8 dòng thông số. Dòng bị thiếu: []
+2026-12-04 23:16:26.200 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Compare/TC_Compare_16
+2026-12-04 23:16:26.204 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 23:16:26.204 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Compare/TC_Compare_20
+2026-12-04 23:16:26.240 DEBUG testcase.TC_Compare_20                   - 1: CompareHelper.openPage(A_COMPARE_URL)
+2026-12-04 23:16:26.241 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-04 23:16:26.377 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 23:16:26.379 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 23:16:26.912 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 1d2da68cc4afc0ed53ca714c42722b04
+2026-12-04 23:16:26.913 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 23:16:26.913 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 23:16:26.913 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 23:16:26.914 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 23:16:29.461 DEBUG testcase.TC_Compare_20                   - 2: CompareHelper.check(CompareHelper.waitText(A_NAME, 10), "Trang So sánh có sản phẩm A")
+2026-12-04 23:16:29.468 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Trang So sánh có sản phẩm A
+2026-12-04 23:16:29.469 DEBUG testcase.TC_Compare_20                   - 3: removeBtn = CompareHelper.removeButton(A_NAME)
+2026-12-04 23:16:29.483 DEBUG testcase.TC_Compare_20                   - 4: CompareHelper.check(removeBtn != null, "Tìm thấy biểu tượng xóa (X) trên ô sản phẩm A")
+2026-12-04 23:16:29.483 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Tìm thấy biểu tượng xóa (X) trên ô sản phẩm A
+2026-12-04 23:16:29.484 DEBUG testcase.TC_Compare_20                   - 5: CompareHelper.clickEl(removeBtn)
+2026-12-04 23:16:33.518 DEBUG testcase.TC_Compare_20                   - 6: Thread.sleep(2000)
+2026-12-04 23:16:35.520 DEBUG testcase.TC_Compare_20                   - 7: text = CompareHelper.pageText()
+2026-12-04 23:16:35.533 DEBUG testcase.TC_Compare_20                   - 8: CompareHelper.check(!(text.contains(A_NAME.toLowerCase())), "Sản phẩm A đã bị xóa")
+2026-12-04 23:16:35.535 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Sản phẩm A đã bị xóa
+2026-12-04 23:16:35.535 DEBUG testcase.TC_Compare_20                   - 9: CompareHelper.check(CompareHelper.emptySlots() == 3, "Trang hiển thị 3 ô trống (thực tế: " + CompareHelper.emptySlots() + ")")
+2026-12-04 23:16:35.546 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Trang hiển thị 3 ô trống (thực tế: 3)
+2026-12-04 23:16:35.547 DEBUG testcase.TC_Compare_20                   - 10: CompareHelper.check(!(text.contains(SPEC_TABLE_TITLE.toLowerCase())), "Không còn bảng thông số")
+2026-12-04 23:16:35.548 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Không còn bảng thông số
+2026-12-04 23:16:35.549 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Compare/TC_Compare_20
+2026-12-04 23:16:35.552 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-04 23:16:35.552 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Compare/TC_Compare_24
+2026-12-04 23:16:35.609 DEBUG testcase.TC_Compare_24                   - 1: try
+2026-12-04 23:16:35.609 DEBUG testcase.TC_Compare_24                   - 1: CompareHelper.openMobileBrowser()
+2026-12-04 23:16:35.610 DEBUG testcase.TC_Compare_24                   - 2: catch (Throwable t)
+2026-12-04 23:16:35.612 DEBUG testcase.TC_Compare_24                   - 1: println("Không bật được mobile emulation, dùng setViewPortSize: " + t.getMessage())
+Không bật được mobile emulation, dùng setViewPortSize: No signature of method: static com.kms.katalon.core.webui.driver.DriverFactory.getChromeDriverPath() is applicable for argument types: () values: []
+2026-12-04 23:16:35.629 DEBUG testcase.TC_Compare_24                   - 2: openBrowser("")
+2026-12-04 23:16:35.630 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2026-12-04 23:16:35.765 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-04 23:16:35.766 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-04 23:16:36.298 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 8e588b9b311494f8135fc172f7aeef8d
+2026-12-04 23:16:36.298 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 158.0.8127.91
+2026-12-04 23:16:36.299 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-04 23:16:36.299 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-04 23:16:36.299 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-04 23:16:36.308 DEBUG testcase.TC_Compare_24                   - 3: setViewPortSize(MOBILE_WIDTH, MOBILE_HEIGHT)
+2026-12-04 23:16:36.708 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Viewport size mismatch (500x812). Trying to set it again.
+2026-12-04 23:16:37.791 WARN  c.k.k.c.w.k.b.SetViewPortSizeKeyword     - Viewport size mismatch (500x500).
+2026-12-04 23:16:37.792 DEBUG testcase.TC_Compare_24                   - 4: navigateToUrl(A_COMPARE_URL)
+2026-12-04 23:16:40.682 DEBUG testcase.TC_Compare_24                   - 5: waitForPageLoad(30)
+2026-12-04 23:16:40.694 DEBUG testcase.TC_Compare_24                   - 6: CompareHelper.waitText(A_NAME, 10)
+2026-12-04 23:16:40.703 DEBUG testcase.TC_Compare_24                   - 7: CompareHelper.scrollThrough()
+2026-12-04 23:16:44.010 DEBUG testcase.TC_Compare_24                   - 8: info = CompareHelper.scrollInfo()
+2026-12-04 23:16:44.021 DEBUG testcase.TC_Compare_24                   - 9: scrollWidth = info[0].longValue()
+2026-12-04 23:16:44.025 DEBUG testcase.TC_Compare_24                   - 10: innerWidth = info[1].longValue()
+2026-12-04 23:16:44.025 DEBUG testcase.TC_Compare_24                   - 11: println("scrollWidth=" + scrollWidth + ", innerWidth=" + innerWidth)
+scrollWidth=494, innerWidth=500
+2026-12-04 23:16:44.028 DEBUG testcase.TC_Compare_24                   - 12: CompareHelper.check(innerWidth <= 500, "Cửa sổ ở kích thước điện thoại (innerWidth=" + innerWidth + ")")
+2026-12-04 23:16:44.029 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Cửa sổ ở kích thước điện thoại (innerWidth=500)
+2026-12-04 23:16:44.029 DEBUG testcase.TC_Compare_24                   - 13: CompareHelper.check(scrollWidth <= innerWidth + 1, "Trang không bị cuộn ngang (scrollWidth=" + scrollWidth + " <= innerWidth=" + innerWidth + ")")
+2026-12-04 23:16:44.034 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Trang không bị cuộn ngang (scrollWidth=494 <= innerWidth=500)
+2026-12-04 23:16:44.035 DEBUG testcase.TC_Compare_24                   - 14: CompareHelper.check(pageText().contains(A_NAME.toLowerCase()), "Vẫn hiển thị sản phẩm A")
+2026-12-04 23:16:44.040 INFO  com.kms.katalon.core.util.KeywordUtil    - PASS - Vẫn hiển thị sản phẩm A
+2026-12-04 23:16:44.041 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Compare/TC_Compare_24
+2026-12-04 23:16:44.183 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-04 23:16:44.183 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/TS_Compare
+2026-12-04 23:16:44.183 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

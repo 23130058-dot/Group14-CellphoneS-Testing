@@ -1,0 +1,20 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS_23130362_NegativeTesting,Chrome 158.0.8127.108,,,05-12-2026 14:25:47,05-12-2026 14:27:07,"1m - 20,315s",FAILED
+,,,,,,,
+Test Cases/Cart/TC_Cart_22,Chrome 158.0.8127.108,,,05-12-2026 14:25:47,05-12-2026 14:26:55,"1m - 8,528s",FAILED
+"CartRunner.run(""Cart-22"")",Chrome 158.0.8127.108,,,05-12-2026 14:25:47,05-12-2026 14:26:55,"1m - 8,327s",PASSED
+,,,,,,,
+Test Cases/Forum/TC_Forum_FR24,Chrome 158.0.8127.108,,,05-12-2026 14:26:55,05-12-2026 14:26:59,"3,407s",PASSED
+ForumHelper.openPage(BAD_ARTICLE_URL),Chrome 158.0.8127.108,,,05-12-2026 14:26:56,05-12-2026 14:26:59,"3,282s",PASSED
+text = ForumHelper.pageText(),Chrome 158.0.8127.108,,,05-12-2026 14:26:59,05-12-2026 14:26:59,"0,013s",PASSED
+"ForumHelper.check(!(ForumHelper.containsError(text)), ""Không lộ lỗi hệ thống (exception, stack trace, lỗi SQL)"")",Chrome 158.0.8127.108,,,05-12-2026 14:26:59,05-12-2026 14:26:59,"0,006s",PASSED
+"ForumHelper.check(getUrl().contains(""cellphones.com.vn""), ""Vẫn ở trong website (thực tế: "" + getUrl() + "")"")",Chrome 158.0.8127.108,,,05-12-2026 14:26:59,05-12-2026 14:26:59,"0,016s",PASSED
+"ForumHelper.check(trim().length() > 0, ""Hiển thị trang không tìm thấy thân thiện hoặc trang hợp lệ (không phải trang trắng)"")",Chrome 158.0.8127.108,,,05-12-2026 14:26:59,05-12-2026 14:26:59,"0,001s",PASSED
+,,,,,,,
+Test Cases/Compare/TC_Compare_04,Chrome 158.0.8127.108,,,05-12-2026 14:26:59,05-12-2026 14:27:07,"8,115s",PASSED
+CompareHelper.openPage(BAD_COMPARE_URL),Chrome 158.0.8127.108,,,05-12-2026 14:26:59,05-12-2026 14:27:05,"6,033s",PASSED
+Thread.sleep(2000),Chrome 158.0.8127.108,,,05-12-2026 14:27:05,05-12-2026 14:27:07,"2,008s",PASSED
+text = CompareHelper.pageText(),Chrome 158.0.8127.108,,,05-12-2026 14:27:07,05-12-2026 14:27:07,"0,014s",PASSED
+"CompareHelper.check(!(CompareHelper.containsError(text)), ""Không lộ lỗi hệ thống (exception, stack trace, lỗi SQL)"")",Chrome 158.0.8127.108,,,05-12-2026 14:27:07,05-12-2026 14:27:07,"0,007s",PASSED
+"CompareHelper.check(getUrl().contains(""cellphones.com.vn""), ""Vẫn ở trong website (thực tế: "" + getUrl() + "")"")",Chrome 158.0.8127.108,,,05-12-2026 14:27:07,05-12-2026 14:27:07,"0,012s",PASSED
+"CompareHelper.check(trim().length() > 0, ""Hiển thị trang hợp lệ (không phải trang trắng)"")",Chrome 158.0.8127.108,,,05-12-2026 14:27:07,05-12-2026 14:27:07,"0,001s",PASSED

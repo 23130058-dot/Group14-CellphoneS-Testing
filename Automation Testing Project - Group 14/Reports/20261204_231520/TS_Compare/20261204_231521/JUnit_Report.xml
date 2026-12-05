@@ -1,0 +1,2902 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="TS_Compare" time="79.296" tests="10" passed="10" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="TS_Compare" tests="10" passed="10" failures="0" errors="0" incompleted="0" skipped="0" time="79.296" timestamp="2026-12-04T16:15:24.745Z" hostname="Admin - Admin-PC" id="Test Suites/TS_Compare" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="D:\\Dam bao chat luong va kiem thu phan mem\\Final_Project\\Group14-CellphoneS-Testing\\Automation Testing Project - Group 14\\Reports\\20261204_231520\\TS_Compare\\20261204_231521"/>
+         <property name="logFiles" value="D:\\Dam bao chat luong va kiem thu phan mem\\Final_Project\\Group14-CellphoneS-Testing\\Automation Testing Project - Group 14\\Reports\\20261204_231520\\TS_Compare\\20261204_231521\\console0.log, D:\\Dam bao chat luong va kiem thu phan mem\\Final_Project\\Group14-CellphoneS-Testing\\Automation Testing Project - Group 14\\Reports\\20261204_231520\\TS_Compare\\20261204_231521\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="Admin - Admin-PC"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.7.0"/>
+         <property name="browser" value="Chrome 158.0.8127.91"/>
+         <property name="userFullName" value="Tú Nguyễn Thanh"/>
+         <property name="hostAddress" value="26.210.82.130"/>
+         <property name="sessionId" value="8e588b9b311494f8135fc172f7aeef8d"/>
+         <property name="projectName" value="Automation Testing Project - Group 14"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/Compare/TC_Compare_02" time="5.19" classname="Test Cases/Compare/TC_Compare_02" status="PASSED">
+         <system-out><![CDATA[04-12-2026T23:15:24 - [TEST_CASE][PASSED] - Test Cases/Compare/TC_Compare_02: Test Cases/Compare/TC_Compare_02
+
+04-12-2026T23:15:25 - [TEST_STEP][PASSED] - CompareHelper.openPage(COMPARE_URL): Wait for page load successfully
+
+04-12-2026T23:15:25 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T23:15:25 - [MESSAGE][WARNING] - The "Wait for network requests to finish" option is deprecated and can slow down execution. Smart Wait already waits for the target element to be ready.
+
+04-12-2026T23:15:25 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T23:15:26 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T23:15:26 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T23:15:29 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/so-sanh' successfully
+
+04-12-2026T23:15:29 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T23:15:29 - [TEST_STEP][PASSED] - CompareHelper.waitText(EMPTY_SLOT_TEXT, 10): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:15:29 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:15:29 - [TEST_STEP][PASSED] - text = CompareHelper.pageText(): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:15:29 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:15:29 - [TEST_STEP][PASSED] - title = getWindowTitle().toLowerCase(): Current window's title is: 'So sánh sản phẩm'
+
+04-12-2026T23:15:29 - [MESSAGE][PASSED] - Current window's title is: 'So sánh sản phẩm'
+
+04-12-2026T23:15:29 - [TEST_STEP][PASSED] - CompareHelper.check(!(CompareHelper.containsError(text)), "Trang tải không báo lỗi hệ thống"): PASS - Trang tải không báo lỗi hệ thống
+
+04-12-2026T23:15:29 - [MESSAGE][INFO] - PASS - Trang tải không báo lỗi hệ thống
+
+04-12-2026T23:15:29 - [TEST_STEP][PASSED] - CompareHelper.check(title.contains(PAGE_TITLE.toLowerCase()), "Tiêu đề tab có '" + PAGE_TITLE + "' (thực tế: " + getWindowTitle() + ")"): PASS - Tiêu đề tab có 'So sánh sản phẩm' (thực tế: So sánh sản phẩm)
+
+04-12-2026T23:15:29 - [MESSAGE][PASSED] - Current window's title is: 'So sánh sản phẩm'
+
+04-12-2026T23:15:29 - [MESSAGE][INFO] - PASS - Tiêu đề tab có 'So sánh sản phẩm' (thực tế: So sánh sản phẩm)
+
+04-12-2026T23:15:29 - [TEST_STEP][PASSED] - CompareHelper.check(text.contains(PAGE_TITLE.toLowerCase()), "Tiêu đề trang '" + PAGE_TITLE + "' hiển thị"): PASS - Tiêu đề trang 'So sánh sản phẩm' hiển thị
+
+04-12-2026T23:15:30 - [MESSAGE][INFO] - PASS - Tiêu đề trang 'So sánh sản phẩm' hiển thị
+
+04-12-2026T23:15:30 - [TEST_STEP][PASSED] - CompareHelper.check(CompareHelper.emptySlots() == 3, "Hiển thị 3 ô trống 'Thêm sản phẩm để so sánh' (thực tế: " + CompareHelper.emptySlots() + ")"): PASS - Hiển thị 3 ô trống 'Thêm sản phẩm để so sánh' (thực tế: 3)
+
+04-12-2026T23:15:30 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var n=0, imgs=document.querySelectorAll("img[alt='Không có sản phẩm']");
+for(var i=0;i<imgs.length;i++){ if(visible(imgs[i])) n++; }
+return n;
+' successfully
+
+04-12-2026T23:15:30 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var n=0, imgs=document.querySelectorAll("img[alt='Không có sản phẩm']");
+for(var i=0;i<imgs.length;i++){ if(visible(imgs[i])) n++; }
+return n;
+' successfully
+
+04-12-2026T23:15:30 - [MESSAGE][INFO] - PASS - Hiển thị 3 ô trống 'Thêm sản phẩm để so sánh' (thực tế: 3)
+
+04-12-2026T23:15:30 - [TEST_STEP][PASSED] - CompareHelper.check(CompareHelper.searchInput() != null, "Có khu vực tìm kiếm 'Tìm sản phẩm để so sánh'"): PASS - Có khu vực tìm kiếm 'Tìm sản phẩm để so sánh'
+
+04-12-2026T23:15:30 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return findSearchInput();' successfully
+
+04-12-2026T23:15:30 - [MESSAGE][INFO] - PASS - Có khu vực tìm kiếm 'Tìm sản phẩm để so sánh']]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Compare/TC_Compare_03" time="4.947" classname="Test Cases/Compare/TC_Compare_03" status="PASSED">
+         <system-out><![CDATA[04-12-2026T23:15:30 - [TEST_CASE][PASSED] - Test Cases/Compare/TC_Compare_03: Test Cases/Compare/TC_Compare_03
+
+04-12-2026T23:15:30 - [TEST_STEP][PASSED] - CompareHelper.openPage(A_COMPARE_URL): Wait for page load successfully
+
+04-12-2026T23:15:30 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+04-12-2026T23:15:30 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T23:15:30 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T23:15:30 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T23:15:30 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T23:15:34 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/so-sanh/samsung-galaxy-watch-3-41mm' successfully
+
+04-12-2026T23:15:34 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T23:15:34 - [TEST_STEP][PASSED] - CompareHelper.check(CompareHelper.waitText(A_NAME, 10), "Hiển thị sản phẩm A: " + A_NAME): PASS - Hiển thị sản phẩm A: Đồng hồ thông minh Samsung Galaxy Watch 3 viền thép 41mm
+
+04-12-2026T23:15:34 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:15:34 - [MESSAGE][INFO] - PASS - Hiển thị sản phẩm A: Đồng hồ thông minh Samsung Galaxy Watch 3 viền thép 41mm
+
+04-12-2026T23:15:34 - [TEST_STEP][PASSED] - text = CompareHelper.pageText(): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:15:34 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:15:34 - [TEST_STEP][PASSED] - CompareHelper.check(!(CompareHelper.containsError(text)), "Không báo lỗi hệ thống"): PASS - Không báo lỗi hệ thống
+
+04-12-2026T23:15:34 - [MESSAGE][INFO] - PASS - Không báo lỗi hệ thống
+
+04-12-2026T23:15:34 - [TEST_STEP][PASSED] - posName = text.indexOf(A_NAME.toLowerCase()): null
+
+04-12-2026T23:15:34 - [TEST_STEP][PASSED] - posEmpty = text.indexOf(EMPTY_SLOT_TEXT.toLowerCase()): null
+
+04-12-2026T23:15:34 - [TEST_STEP][PASSED] - CompareHelper.check(posName >= 0 && posEmpty > posName, "Sản phẩm A nằm ở ô đầu tiên (trước các ô trống)"): PASS - Sản phẩm A nằm ở ô đầu tiên (trước các ô trống)
+
+04-12-2026T23:15:34 - [MESSAGE][INFO] - PASS - Sản phẩm A nằm ở ô đầu tiên (trước các ô trống)
+
+04-12-2026T23:15:34 - [TEST_STEP][PASSED] - CompareHelper.check(CompareHelper.emptySlots() == 2, "2 ô còn lại hiển thị 'Thêm sản phẩm để so sánh' (thực tế: " + CompareHelper.emptySlots() + ")"): PASS - 2 ô còn lại hiển thị 'Thêm sản phẩm để so sánh' (thực tế: 2)
+
+04-12-2026T23:15:34 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var n=0, imgs=document.querySelectorAll("img[alt='Không có sản phẩm']");
+for(var i=0;i<imgs.length;i++){ if(visible(imgs[i])) n++; }
+return n;
+' successfully
+
+04-12-2026T23:15:34 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var n=0, imgs=document.querySelectorAll("img[alt='Không có sản phẩm']");
+for(var i=0;i<imgs.length;i++){ if(visible(imgs[i])) n++; }
+return n;
+' successfully
+
+04-12-2026T23:15:34 - [MESSAGE][INFO] - PASS - 2 ô còn lại hiển thị 'Thêm sản phẩm để so sánh' (thực tế: 2)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Compare/TC_Compare_04" time="6.696" classname="Test Cases/Compare/TC_Compare_04" status="PASSED">
+         <system-out><![CDATA[04-12-2026T23:15:34 - [TEST_CASE][PASSED] - Test Cases/Compare/TC_Compare_04: Test Cases/Compare/TC_Compare_04
+
+04-12-2026T23:15:35 - [TEST_STEP][PASSED] - CompareHelper.openPage(BAD_COMPARE_URL): Wait for page load successfully
+
+04-12-2026T23:15:35 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+04-12-2026T23:15:35 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T23:15:35 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T23:15:35 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T23:15:35 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T23:15:39 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/so-sanh/san-pham-khong-ton-tai-xyz' successfully
+
+04-12-2026T23:15:39 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T23:15:39 - [TEST_STEP][PASSED] - Thread.sleep(2000): null
+
+04-12-2026T23:15:41 - [TEST_STEP][PASSED] - text = CompareHelper.pageText(): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:15:41 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:15:41 - [TEST_STEP][PASSED] - CompareHelper.check(!(CompareHelper.containsError(text)), "Không lộ lỗi hệ thống (exception, stack trace, lỗi SQL)"): PASS - Không lộ lỗi hệ thống (exception, stack trace, lỗi SQL)
+
+04-12-2026T23:15:41 - [MESSAGE][INFO] - PASS - Không lộ lỗi hệ thống (exception, stack trace, lỗi SQL)
+
+04-12-2026T23:15:41 - [TEST_STEP][PASSED] - CompareHelper.check(getUrl().contains("cellphones.com.vn"), "Vẫn ở trong website (thực tế: " + getUrl() + ")"): PASS - Vẫn ở trong website (thực tế: https://cellphones.com.vn/so-sanh/san-pham-khong-ton-tai-xyz)
+
+04-12-2026T23:15:41 - [MESSAGE][PASSED] - Current window's url is: 'https://cellphones.com.vn/so-sanh/san-pham-khong-ton-tai-xyz'
+
+04-12-2026T23:15:41 - [MESSAGE][PASSED] - Current window's url is: 'https://cellphones.com.vn/so-sanh/san-pham-khong-ton-tai-xyz'
+
+04-12-2026T23:15:41 - [MESSAGE][INFO] - PASS - Vẫn ở trong website (thực tế: https://cellphones.com.vn/so-sanh/san-pham-khong-ton-tai-xyz)
+
+04-12-2026T23:15:41 - [TEST_STEP][PASSED] - CompareHelper.check(trim().length() > 0, "Hiển thị trang hợp lệ (không phải trang trắng)"): PASS - Hiển thị trang hợp lệ (không phải trang trắng)
+
+04-12-2026T23:15:41 - [MESSAGE][INFO] - PASS - Hiển thị trang hợp lệ (không phải trang trắng)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Compare/TC_Compare_06" time="12.76" classname="Test Cases/Compare/TC_Compare_06" status="PASSED">
+         <system-out><![CDATA[04-12-2026T23:15:41 - [TEST_CASE][PASSED] - Test Cases/Compare/TC_Compare_06: Test Cases/Compare/TC_Compare_06
+
+04-12-2026T23:15:41 - [TEST_STEP][PASSED] - CompareHelper.openPage(A_COMPARE_URL): Wait for page load successfully
+
+04-12-2026T23:15:41 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+04-12-2026T23:15:41 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T23:15:41 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T23:15:42 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T23:15:42 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T23:15:45 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/so-sanh/samsung-galaxy-watch-3-41mm' successfully
+
+04-12-2026T23:15:45 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T23:15:45 - [TEST_STEP][PASSED] - CompareHelper.check(CompareHelper.waitText(A_NAME, 10), "Sản phẩm A đã ở trang So sánh"): PASS - Sản phẩm A đã ở trang So sánh
+
+04-12-2026T23:15:45 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:15:45 - [MESSAGE][INFO] - PASS - Sản phẩm A đã ở trang So sánh
+
+04-12-2026T23:15:45 - [TEST_STEP][PASSED] - before = CompareHelper.emptySlots(): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var n=0, imgs=document.querySelectorAll("img[alt='Không có sản phẩm']");
+for(var i=0;i<imgs.length;i++){ if(visible(imgs[i])) n++; }
+return n;
+' successfully
+
+04-12-2026T23:15:45 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var n=0, imgs=document.querySelectorAll("img[alt='Không có sản phẩm']");
+for(var i=0;i<imgs.length;i++){ if(visible(imgs[i])) n++; }
+return n;
+' successfully
+
+04-12-2026T23:15:45 - [TEST_STEP][PASSED] - println("Số ô trống trước khi thêm: " + before): null
+
+04-12-2026T23:15:45 - [TEST_STEP][PASSED] - input = CompareHelper.typeInSearch(B_KEYWORD): Execute JavaScript 'arguments[0].scrollIntoView({block:'center'});' successfully
+
+04-12-2026T23:15:45 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var imgs=document.querySelectorAll("img[alt='Không có sản phẩm']");
+for(var i=0;i<imgs.length;i++){ if(visible(imgs[i])) return imgs[i]; }
+var els=document.querySelectorAll("div,span,p,button,a");
+var best=null, bl=1e9;
+for(var i=0;i<els.length;i++){
+  var e=els[i];
+  if(!visible(e) || inChrome(e)) continue;
+  var t=norm(e.textContent);
+  if((t.indexOf("thêm sản phẩm để so sánh")>=0 || t.indexOf("chọn sản phẩm so sánh")>=0) && t.length<60 && t.length<bl){ best=e; bl=t.length; }
+}
+return best;
+' successfully
+
+04-12-2026T23:15:45 - [MESSAGE][PASSED] - Execute JavaScript 'arguments[0].scrollIntoView({block:'center'});' successfully
+
+04-12-2026T23:15:47 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T23:15:48 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return findSearchInput();' successfully
+
+04-12-2026T23:15:48 - [MESSAGE][INFO] - PASS - Tìm thấy ô tìm kiếm sản phẩm
+
+04-12-2026T23:15:48 - [MESSAGE][PASSED] - Execute JavaScript 'arguments[0].scrollIntoView({block:'center'});' successfully
+
+04-12-2026T23:15:48 - [TEST_STEP][PASSED] - CompareHelper.check(input.getAttribute("value") == B_KEYWORD, "Từ khóa hiển thị đúng trong ô tìm kiếm"): PASS - Từ khóa hiển thị đúng trong ô tìm kiếm
+
+04-12-2026T23:15:48 - [MESSAGE][INFO] - PASS - Từ khóa hiển thị đúng trong ô tìm kiếm
+
+04-12-2026T23:15:48 - [TEST_STEP][PASSED] - item = null: null
+
+04-12-2026T23:15:48 - [TEST_STEP][PASSED] - for ([i = 0, i < 16 && item == null, (i++)]): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var kw=norm(arguments[0]);
+var els=document.querySelectorAll("li,a,div,p,span,h3,h4");
+var best=null, bl=1e9;
+for(var i=0;i<els.length;i++){
+  var e=els[i];
+  if(!visible(e) || inChrome(e)) continue;
+  var t=norm(e.textContent);
+  if(t.indexOf(kw)>=0 && t.length<kw.length+150 && t.length<bl){ best=e; bl=t.length; }
+}
+if(!best) return null;
+var p=best;
+for(var k=0;k<6 && p;k++){
+  var as=p.querySelectorAll("a,button");
+  for(var j=0;j<as.length;j++){
+    if(visible(as[j]) && norm(as[j].textContent).indexOf("chọn để so sánh")>=0) return as[j];
+  }
+  p=p.parentElement;
+}
+return best;
+' successfully
+
+04-12-2026T23:15:48 - [TEST_STEP][PASSED] - Thread.sleep(500): null
+
+04-12-2026T23:15:49 - [TEST_STEP][PASSED] - item = CompareHelper.chooseLink(B_KEYWORD): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var kw=norm(arguments[0]);
+var els=document.querySelectorAll("li,a,div,p,span,h3,h4");
+var best=null, bl=1e9;
+for(var i=0;i<els.length;i++){
+  var e=els[i];
+  if(!visible(e) || inChrome(e)) continue;
+  var t=norm(e.textContent);
+  if(t.indexOf(kw)>=0 && t.length<kw.length+150 && t.length<bl){ best=e; bl=t.length; }
+}
+if(!best) return null;
+var p=best;
+for(var k=0;k<6 && p;k++){
+  var as=p.querySelectorAll("a,button");
+  for(var j=0;j<as.length;j++){
+    if(visible(as[j]) && norm(as[j].textContent).indexOf("chọn để so sánh")>=0) return as[j];
+  }
+  p=p.parentElement;
+}
+return best;
+' successfully
+
+04-12-2026T23:15:49 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var kw=norm(arguments[0]);
+var els=document.querySelectorAll("li,a,div,p,span,h3,h4");
+var best=null, bl=1e9;
+for(var i=0;i<els.length;i++){
+  var e=els[i];
+  if(!visible(e) || inChrome(e)) continue;
+  var t=norm(e.textContent);
+  if(t.indexOf(kw)>=0 && t.length<kw.length+150 && t.length<bl){ best=e; bl=t.length; }
+}
+if(!best) return null;
+var p=best;
+for(var k=0;k<6 && p;k++){
+  var as=p.querySelectorAll("a,button");
+  for(var j=0;j<as.length;j++){
+    if(visible(as[j]) && norm(as[j].textContent).indexOf("chọn để so sánh")>=0) return as[j];
+  }
+  p=p.parentElement;
+}
+return best;
+' successfully
+
+04-12-2026T23:15:49 - [TEST_STEP][PASSED] - Thread.sleep(500): null
+
+04-12-2026T23:15:49 - [TEST_STEP][PASSED] - item = CompareHelper.chooseLink(B_KEYWORD): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var kw=norm(arguments[0]);
+var els=document.querySelectorAll("li,a,div,p,span,h3,h4");
+var best=null, bl=1e9;
+for(var i=0;i<els.length;i++){
+  var e=els[i];
+  if(!visible(e) || inChrome(e)) continue;
+  var t=norm(e.textContent);
+  if(t.indexOf(kw)>=0 && t.length<kw.length+150 && t.length<bl){ best=e; bl=t.length; }
+}
+if(!best) return null;
+var p=best;
+for(var k=0;k<6 && p;k++){
+  var as=p.querySelectorAll("a,button");
+  for(var j=0;j<as.length;j++){
+    if(visible(as[j]) && norm(as[j].textContent).indexOf("chọn để so sánh")>=0) return as[j];
+  }
+  p=p.parentElement;
+}
+return best;
+' successfully
+
+04-12-2026T23:15:49 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var kw=norm(arguments[0]);
+var els=document.querySelectorAll("li,a,div,p,span,h3,h4");
+var best=null, bl=1e9;
+for(var i=0;i<els.length;i++){
+  var e=els[i];
+  if(!visible(e) || inChrome(e)) continue;
+  var t=norm(e.textContent);
+  if(t.indexOf(kw)>=0 && t.length<kw.length+150 && t.length<bl){ best=e; bl=t.length; }
+}
+if(!best) return null;
+var p=best;
+for(var k=0;k<6 && p;k++){
+  var as=p.querySelectorAll("a,button");
+  for(var j=0;j<as.length;j++){
+    if(visible(as[j]) && norm(as[j].textContent).indexOf("chọn để so sánh")>=0) return as[j];
+  }
+  p=p.parentElement;
+}
+return best;
+' successfully
+
+04-12-2026T23:15:49 - [TEST_STEP][PASSED] - Thread.sleep(500): null
+
+04-12-2026T23:15:50 - [TEST_STEP][PASSED] - item = CompareHelper.chooseLink(B_KEYWORD): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var kw=norm(arguments[0]);
+var els=document.querySelectorAll("li,a,div,p,span,h3,h4");
+var best=null, bl=1e9;
+for(var i=0;i<els.length;i++){
+  var e=els[i];
+  if(!visible(e) || inChrome(e)) continue;
+  var t=norm(e.textContent);
+  if(t.indexOf(kw)>=0 && t.length<kw.length+150 && t.length<bl){ best=e; bl=t.length; }
+}
+if(!best) return null;
+var p=best;
+for(var k=0;k<6 && p;k++){
+  var as=p.querySelectorAll("a,button");
+  for(var j=0;j<as.length;j++){
+    if(visible(as[j]) && norm(as[j].textContent).indexOf("chọn để so sánh")>=0) return as[j];
+  }
+  p=p.parentElement;
+}
+return best;
+' successfully
+
+04-12-2026T23:15:50 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var kw=norm(arguments[0]);
+var els=document.querySelectorAll("li,a,div,p,span,h3,h4");
+var best=null, bl=1e9;
+for(var i=0;i<els.length;i++){
+  var e=els[i];
+  if(!visible(e) || inChrome(e)) continue;
+  var t=norm(e.textContent);
+  if(t.indexOf(kw)>=0 && t.length<kw.length+150 && t.length<bl){ best=e; bl=t.length; }
+}
+if(!best) return null;
+var p=best;
+for(var k=0;k<6 && p;k++){
+  var as=p.querySelectorAll("a,button");
+  for(var j=0;j<as.length;j++){
+    if(visible(as[j]) && norm(as[j].textContent).indexOf("chọn để so sánh")>=0) return as[j];
+  }
+  p=p.parentElement;
+}
+return best;
+' successfully
+
+04-12-2026T23:15:50 - [TEST_STEP][PASSED] - CompareHelper.check(item != null, "Hiển thị danh sách sản phẩm chứa '" + B_KEYWORD + "'"): PASS - Hiển thị danh sách sản phẩm chứa 'Apple Watch Series 12'
+
+04-12-2026T23:15:50 - [MESSAGE][INFO] - PASS - Hiển thị danh sách sản phẩm chứa 'Apple Watch Series 12'
+
+04-12-2026T23:15:50 - [TEST_STEP][PASSED] - CompareHelper.clickEl(item): Wait for page load successfully
+
+04-12-2026T23:15:50 - [MESSAGE][PASSED] - Execute JavaScript 'arguments[0].scrollIntoView({block:'center'});' successfully
+
+04-12-2026T23:15:53 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T23:15:53 - [TEST_STEP][PASSED] - added = false: null
+
+04-12-2026T23:15:53 - [TEST_STEP][PASSED] - for ([i = 0, i < 20 && !(added), (i++)]): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var n=0, imgs=document.querySelectorAll("img[alt='Không có sản phẩm']");
+for(var i=0;i<imgs.length;i++){ if(visible(imgs[i])) n++; }
+return n;
+' successfully
+
+04-12-2026T23:15:53 - [TEST_STEP][PASSED] - Thread.sleep(500): null
+
+04-12-2026T23:15:54 - [TEST_STEP][PASSED] - added = CompareHelper.emptySlots() == before - 1: Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var n=0, imgs=document.querySelectorAll("img[alt='Không có sản phẩm']");
+for(var i=0;i<imgs.length;i++){ if(visible(imgs[i])) n++; }
+return n;
+' successfully
+
+04-12-2026T23:15:54 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var n=0, imgs=document.querySelectorAll("img[alt='Không có sản phẩm']");
+for(var i=0;i<imgs.length;i++){ if(visible(imgs[i])) n++; }
+return n;
+' successfully
+
+04-12-2026T23:15:54 - [TEST_STEP][PASSED] - CompareHelper.check(added, "Số ô trống giảm từ " + before + " còn " + before - 1 + " (thực tế: " + CompareHelper.emptySlots() + ")"): PASS - Số ô trống giảm từ 2 còn 1 (thực tế: 1)
+
+04-12-2026T23:15:54 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var n=0, imgs=document.querySelectorAll("img[alt='Không có sản phẩm']");
+for(var i=0;i<imgs.length;i++){ if(visible(imgs[i])) n++; }
+return n;
+' successfully
+
+04-12-2026T23:15:54 - [MESSAGE][INFO] - PASS - Số ô trống giảm từ 2 còn 1 (thực tế: 1)
+
+04-12-2026T23:15:54 - [TEST_STEP][PASSED] - text = CompareHelper.pageText(): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:15:54 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:15:54 - [TEST_STEP][PASSED] - CompareHelper.check(text.contains(A_NAME.toLowerCase()), "Sản phẩm A vẫn còn trên trang"): PASS - Sản phẩm A vẫn còn trên trang
+
+04-12-2026T23:15:54 - [MESSAGE][INFO] - PASS - Sản phẩm A vẫn còn trên trang
+
+04-12-2026T23:15:54 - [TEST_STEP][PASSED] - CompareHelper.check(text.contains(B_KEYWORD.toLowerCase()), "Sản phẩm B '" + B_KEYWORD + "' đã được thêm"): PASS - Sản phẩm B 'Apple Watch Series 12' đã được thêm
+
+04-12-2026T23:15:54 - [MESSAGE][INFO] - PASS - Sản phẩm B 'Apple Watch Series 12' đã được thêm]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Compare/TC_Compare_10" time="12.844" classname="Test Cases/Compare/TC_Compare_10" status="PASSED">
+         <system-out><![CDATA[04-12-2026T23:15:54 - [TEST_CASE][PASSED] - Test Cases/Compare/TC_Compare_10: Test Cases/Compare/TC_Compare_10
+
+04-12-2026T23:15:54 - [TEST_STEP][PASSED] - CompareHelper.openPage(COMPARE_URL): Wait for page load successfully
+
+04-12-2026T23:15:54 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+04-12-2026T23:15:54 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T23:15:54 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T23:15:55 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T23:15:55 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T23:15:58 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/so-sanh' successfully
+
+04-12-2026T23:15:58 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T23:15:58 - [TEST_STEP][PASSED] - Thread.sleep(3000): null
+
+04-12-2026T23:16:01 - [TEST_STEP][PASSED] - before = CompareHelper.emptySlots(): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var n=0, imgs=document.querySelectorAll("img[alt='Không có sản phẩm']");
+for(var i=0;i<imgs.length;i++){ if(visible(imgs[i])) n++; }
+return n;
+' successfully
+
+04-12-2026T23:16:01 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var n=0, imgs=document.querySelectorAll("img[alt='Không có sản phẩm']");
+for(var i=0;i<imgs.length;i++){ if(visible(imgs[i])) n++; }
+return n;
+' successfully
+
+04-12-2026T23:16:01 - [TEST_STEP][PASSED] - println("Số ô trống ban đầu: " + before): null
+
+04-12-2026T23:16:01 - [TEST_STEP][PASSED] - input = CompareHelper.typeInSearch(NO_RESULT_KEYWORD): Execute JavaScript 'arguments[0].scrollIntoView({block:'center'});' successfully
+
+04-12-2026T23:16:01 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var imgs=document.querySelectorAll("img[alt='Không có sản phẩm']");
+for(var i=0;i<imgs.length;i++){ if(visible(imgs[i])) return imgs[i]; }
+var els=document.querySelectorAll("div,span,p,button,a");
+var best=null, bl=1e9;
+for(var i=0;i<els.length;i++){
+  var e=els[i];
+  if(!visible(e) || inChrome(e)) continue;
+  var t=norm(e.textContent);
+  if((t.indexOf("thêm sản phẩm để so sánh")>=0 || t.indexOf("chọn sản phẩm so sánh")>=0) && t.length<60 && t.length<bl){ best=e; bl=t.length; }
+}
+return best;
+' successfully
+
+04-12-2026T23:16:01 - [MESSAGE][PASSED] - Execute JavaScript 'arguments[0].scrollIntoView({block:'center'});' successfully
+
+04-12-2026T23:16:02 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T23:16:04 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return findSearchInput();' successfully
+
+04-12-2026T23:16:04 - [MESSAGE][INFO] - PASS - Tìm thấy ô tìm kiếm sản phẩm
+
+04-12-2026T23:16:04 - [MESSAGE][PASSED] - Execute JavaScript 'arguments[0].scrollIntoView({block:'center'});' successfully
+
+04-12-2026T23:16:04 - [TEST_STEP][PASSED] - CompareHelper.check(input.getAttribute("value") == NO_RESULT_KEYWORD, "Từ khóa hiển thị đúng trong ô tìm kiếm"): PASS - Từ khóa hiển thị đúng trong ô tìm kiếm
+
+04-12-2026T23:16:04 - [MESSAGE][INFO] - PASS - Từ khóa hiển thị đúng trong ô tìm kiếm
+
+04-12-2026T23:16:04 - [TEST_STEP][PASSED] - Thread.sleep(3000): null
+
+04-12-2026T23:16:07 - [TEST_STEP][PASSED] - results = indexOf('chọn để so sánh')>=0) n++; } return n;").intValue(): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+var n=0, as=document.querySelectorAll('a,button'); for(var i=0;i<as.length;i++){ if(visible(as[i]) && norm(as[i].textContent).indexOf('chọn để so sánh')>=0) n++; } return n;' successfully
+
+04-12-2026T23:16:07 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+var n=0, as=document.querySelectorAll('a,button'); for(var i=0;i<as.length;i++){ if(visible(as[i]) && norm(as[i].textContent).indexOf('chọn để so sánh')>=0) n++; } return n;' successfully
+
+04-12-2026T23:16:07 - [TEST_STEP][PASSED] - CompareHelper.check(results == 0, "Danh sách kết quả trống, không có sản phẩm nào để chọn (thực tế: " + results + " sản phẩm)"): PASS - Danh sách kết quả trống, không có sản phẩm nào để chọn (thực tế: 0 sản phẩm)
+
+04-12-2026T23:16:07 - [MESSAGE][INFO] - PASS - Danh sách kết quả trống, không có sản phẩm nào để chọn (thực tế: 0 sản phẩm)
+
+04-12-2026T23:16:07 - [TEST_STEP][PASSED] - CompareHelper.check(CompareHelper.emptySlots() == before, "Không có sản phẩm nào được thêm vào ô so sánh (ô trống: " + CompareHelper.emptySlots() + "/" + before + ")"): PASS - Không có sản phẩm nào được thêm vào ô so sánh (ô trống: 3/3)
+
+04-12-2026T23:16:07 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var n=0, imgs=document.querySelectorAll("img[alt='Không có sản phẩm']");
+for(var i=0;i<imgs.length;i++){ if(visible(imgs[i])) n++; }
+return n;
+' successfully
+
+04-12-2026T23:16:07 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var n=0, imgs=document.querySelectorAll("img[alt='Không có sản phẩm']");
+for(var i=0;i<imgs.length;i++){ if(visible(imgs[i])) n++; }
+return n;
+' successfully
+
+04-12-2026T23:16:07 - [MESSAGE][INFO] - PASS - Không có sản phẩm nào được thêm vào ô so sánh (ô trống: 3/3)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Compare/TC_Compare_14" time="3.781" classname="Test Cases/Compare/TC_Compare_14" status="PASSED">
+         <system-out><![CDATA[04-12-2026T23:16:07 - [TEST_CASE][PASSED] - Test Cases/Compare/TC_Compare_14: Test Cases/Compare/TC_Compare_14
+
+04-12-2026T23:16:07 - [TEST_STEP][PASSED] - CompareHelper.openPage(A_COMPARE_URL): Wait for page load successfully
+
+04-12-2026T23:16:07 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+04-12-2026T23:16:07 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T23:16:07 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T23:16:08 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T23:16:08 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T23:16:11 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/so-sanh/samsung-galaxy-watch-3-41mm' successfully
+
+04-12-2026T23:16:11 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T23:16:11 - [TEST_STEP][PASSED] - CompareHelper.check(CompareHelper.waitText(A_NAME, 10), "Hiển thị tên sản phẩm A"): PASS - Hiển thị tên sản phẩm A
+
+04-12-2026T23:16:11 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:16:11 - [MESSAGE][INFO] - PASS - Hiển thị tên sản phẩm A
+
+04-12-2026T23:16:11 - [TEST_STEP][PASSED] - text = CompareHelper.pageText(): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:16:11 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:16:11 - [TEST_STEP][PASSED] - CompareHelper.check(CompareHelper.imageNear(A_NAME) > 0, "Ô sản phẩm có hình ảnh"): PASS - Ô sản phẩm có hình ảnh
+
+04-12-2026T23:16:11 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var n=findNameEl(arguments[0]); if(!n) return 0;
+var p=n;
+for(var k=0;k<6 && p;k++){
+  p=p.parentElement; if(!p) break;
+  var imgs=p.querySelectorAll("img");
+  for(var j=0;j<imgs.length;j++){ if(visible(imgs[j])) return 1; }
+}
+return 0;
+' successfully
+
+04-12-2026T23:16:11 - [MESSAGE][INFO] - PASS - Ô sản phẩm có hình ảnh
+
+04-12-2026T23:16:11 - [TEST_STEP][PASSED] - CompareHelper.check(text ==~ "(?s).*\d{1,3}(\.\d{3})+\s*đ.*", "Có giá bán dạng 1.234.000đ"): PASS - Có giá bán dạng 1.234.000đ
+
+04-12-2026T23:16:11 - [MESSAGE][INFO] - PASS - Có giá bán dạng 1.234.000đ
+
+04-12-2026T23:16:11 - [TEST_STEP][PASSED] - CompareHelper.check(CompareHelper.linkByText("Xem chi tiết") != null, "Có liên kết [Xem chi tiết]"): PASS - Có liên kết [Xem chi tiết]
+
+04-12-2026T23:16:11 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var want=norm(arguments[0]);
+var els=document.querySelectorAll("a,button");
+for(var i=0;i<els.length;i++){
+  if(visible(els[i]) && norm(els[i].textContent)===want) return els[i];
+}
+return null;
+' successfully
+
+04-12-2026T23:16:11 - [MESSAGE][INFO] - PASS - Có liên kết [Xem chi tiết]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Compare/TC_Compare_15" time="7.86" classname="Test Cases/Compare/TC_Compare_15" status="PASSED">
+         <system-out><![CDATA[04-12-2026T23:16:11 - [TEST_CASE][PASSED] - Test Cases/Compare/TC_Compare_15: Test Cases/Compare/TC_Compare_15
+
+04-12-2026T23:16:11 - [TEST_STEP][PASSED] - CompareHelper.openPage(A_COMPARE_URL): Wait for page load successfully
+
+04-12-2026T23:16:11 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+04-12-2026T23:16:11 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T23:16:11 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T23:16:11 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T23:16:11 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T23:16:14 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/so-sanh/samsung-galaxy-watch-3-41mm' successfully
+
+04-12-2026T23:16:14 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T23:16:14 - [TEST_STEP][PASSED] - CompareHelper.check(CompareHelper.waitText(A_NAME, 10), "Hiển thị sản phẩm A"): PASS - Hiển thị sản phẩm A
+
+04-12-2026T23:16:14 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:16:14 - [MESSAGE][INFO] - PASS - Hiển thị sản phẩm A
+
+04-12-2026T23:16:14 - [TEST_STEP][PASSED] - link = CompareHelper.linkByText("Xem chi tiết"): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var want=norm(arguments[0]);
+var els=document.querySelectorAll("a,button");
+for(var i=0;i<els.length;i++){
+  if(visible(els[i]) && norm(els[i].textContent)===want) return els[i];
+}
+return null;
+' successfully
+
+04-12-2026T23:16:14 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var want=norm(arguments[0]);
+var els=document.querySelectorAll("a,button");
+for(var i=0;i<els.length;i++){
+  if(visible(els[i]) && norm(els[i].textContent)===want) return els[i];
+}
+return null;
+' successfully
+
+04-12-2026T23:16:14 - [TEST_STEP][PASSED] - CompareHelper.check(link != null, "Có liên kết [Xem chi tiết]"): PASS - Có liên kết [Xem chi tiết]
+
+04-12-2026T23:16:14 - [MESSAGE][INFO] - PASS - Có liên kết [Xem chi tiết]
+
+04-12-2026T23:16:14 - [TEST_STEP][PASSED] - CompareHelper.clickEl(link): Wait for page load successfully
+
+04-12-2026T23:16:14 - [MESSAGE][PASSED] - Execute JavaScript 'arguments[0].scrollIntoView({block:'center'});' successfully
+
+04-12-2026T23:16:18 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T23:16:18 - [TEST_STEP][PASSED] - CompareHelper.check(CompareHelper.cleanUrl(getUrl()) == A_DETAIL_URL, "Chuyển đến " + A_DETAIL_URL + " (thực tế: " + getUrl() + ")"): PASS - Chuyển đến https://cellphones.com.vn/samsung-galaxy-watch-3-41mm.html (thực tế: https://cellphones.com.vn/samsung-galaxy-watch-3-41mm.html)
+
+04-12-2026T23:16:18 - [MESSAGE][PASSED] - Current window's url is: 'https://cellphones.com.vn/samsung-galaxy-watch-3-41mm.html'
+
+04-12-2026T23:16:18 - [MESSAGE][PASSED] - Current window's url is: 'https://cellphones.com.vn/samsung-galaxy-watch-3-41mm.html'
+
+04-12-2026T23:16:18 - [MESSAGE][INFO] - PASS - Chuyển đến https://cellphones.com.vn/samsung-galaxy-watch-3-41mm.html (thực tế: https://cellphones.com.vn/samsung-galaxy-watch-3-41mm.html)
+
+04-12-2026T23:16:18 - [TEST_STEP][PASSED] - CompareHelper.check(CompareHelper.waitText(A_NAME, 10), "Trang chi tiết hiển thị đúng sản phẩm A"): PASS - Trang chi tiết hiển thị đúng sản phẩm A
+
+04-12-2026T23:16:18 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:16:18 - [MESSAGE][INFO] - PASS - Trang chi tiết hiển thị đúng sản phẩm A
+
+04-12-2026T23:16:18 - [TEST_STEP][PASSED] - CompareHelper.check(!(CompareHelper.containsError(CompareHelper.pageText())), "Không báo lỗi hệ thống"): PASS - Không báo lỗi hệ thống
+
+04-12-2026T23:16:18 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:16:18 - [MESSAGE][INFO] - PASS - Không báo lỗi hệ thống]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Compare/TC_Compare_16" time="7.246" classname="Test Cases/Compare/TC_Compare_16" status="PASSED">
+         <system-out><![CDATA[04-12-2026T23:16:18 - [TEST_CASE][PASSED] - Test Cases/Compare/TC_Compare_16: Test Cases/Compare/TC_Compare_16
+
+04-12-2026T23:16:19 - [TEST_STEP][PASSED] - CompareHelper.openPage(A_COMPARE_URL): Wait for page load successfully
+
+04-12-2026T23:16:19 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+04-12-2026T23:16:19 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T23:16:19 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T23:16:19 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T23:16:19 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T23:16:22 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/so-sanh/samsung-galaxy-watch-3-41mm' successfully
+
+04-12-2026T23:16:22 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T23:16:22 - [TEST_STEP][PASSED] - CompareHelper.check(CompareHelper.waitText(A_NAME, 10), "Hiển thị sản phẩm A"): PASS - Hiển thị sản phẩm A
+
+04-12-2026T23:16:22 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:16:22 - [MESSAGE][INFO] - PASS - Hiển thị sản phẩm A
+
+04-12-2026T23:16:22 - [TEST_STEP][PASSED] - CompareHelper.scrollThrough(): Execute JavaScript 'window.scrollTo(0, 0);' successfully
+
+04-12-2026T23:16:22 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T23:16:23 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T23:16:23 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T23:16:24 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T23:16:24 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T23:16:24 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T23:16:25 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T23:16:25 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T23:16:26 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollTo(0, 0);' successfully
+
+04-12-2026T23:16:26 - [TEST_STEP][PASSED] - text = CompareHelper.pageText(): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:16:26 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:16:26 - [TEST_STEP][PASSED] - CompareHelper.check(text.contains(SPEC_TABLE_TITLE.toLowerCase()), "Hiển thị bảng '" + SPEC_TABLE_TITLE + "'"): PASS - Hiển thị bảng 'Thông tin cơ bản'
+
+04-12-2026T23:16:26 - [MESSAGE][INFO] - PASS - Hiển thị bảng 'Thông tin cơ bản'
+
+04-12-2026T23:16:26 - [TEST_STEP][PASSED] - missing = []: null
+
+04-12-2026T23:16:26 - [TEST_STEP][PASSED] - SPEC_ROWS.each({ java.lang.String row -> ... }): null
+
+04-12-2026T23:16:26 - [TEST_STEP][PASSED] - CompareHelper.check(missing.isEmpty(), "Bảng có đủ " + SPEC_ROWS.size() + " dòng thông số. Dòng bị thiếu: " + missing): PASS - Bảng có đủ 8 dòng thông số. Dòng bị thiếu: []
+
+04-12-2026T23:16:26 - [MESSAGE][INFO] - PASS - Bảng có đủ 8 dòng thông số. Dòng bị thiếu: []]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Compare/TC_Compare_20" time="9.345" classname="Test Cases/Compare/TC_Compare_20" status="PASSED">
+         <system-out><![CDATA[04-12-2026T23:16:26 - [TEST_CASE][PASSED] - Test Cases/Compare/TC_Compare_20: Test Cases/Compare/TC_Compare_20
+
+04-12-2026T23:16:26 - [TEST_STEP][PASSED] - CompareHelper.openPage(A_COMPARE_URL): Wait for page load successfully
+
+04-12-2026T23:16:26 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+04-12-2026T23:16:26 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T23:16:26 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T23:16:26 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T23:16:26 - [MESSAGE][PASSED] - Current window maximized
+
+04-12-2026T23:16:29 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/so-sanh/samsung-galaxy-watch-3-41mm' successfully
+
+04-12-2026T23:16:29 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T23:16:29 - [TEST_STEP][PASSED] - CompareHelper.check(CompareHelper.waitText(A_NAME, 10), "Trang So sánh có sản phẩm A"): PASS - Trang So sánh có sản phẩm A
+
+04-12-2026T23:16:29 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:16:29 - [MESSAGE][INFO] - PASS - Trang So sánh có sản phẩm A
+
+04-12-2026T23:16:29 - [TEST_STEP][PASSED] - removeBtn = CompareHelper.removeButton(A_NAME): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var n=findNameEl(arguments[0]); if(!n) return null;
+var p=n;
+for(var k=0;k<6 && p;k++){
+  p=p.parentElement; if(!p) break;
+  var c=p.querySelectorAll("button,a,[role='button'],i,svg,span,div");
+  for(var j=0;j<c.length;j++){
+    var e=c[j]; if(!visible(e)) continue;
+    var meta=((e.getAttribute("class")||"")+" "+(e.getAttribute("aria-label")||"")+" "+(e.getAttribute("title")||"")+" "+(e.id||"")).toLowerCase();
+    var tx=(e.textContent||"").trim().toLowerCase();
+    if(/(close|remove|delete|xoa|xóa|clear|trash)/.test(meta) || (e.children.length===0 && ["x","×","✕","✖","✗"].indexOf(tx)>=0)) return e;
+  }
+}
+return null;
+' successfully
+
+04-12-2026T23:16:29 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var n=findNameEl(arguments[0]); if(!n) return null;
+var p=n;
+for(var k=0;k<6 && p;k++){
+  p=p.parentElement; if(!p) break;
+  var c=p.querySelectorAll("button,a,[role='button'],i,svg,span,div");
+  for(var j=0;j<c.length;j++){
+    var e=c[j]; if(!visible(e)) continue;
+    var meta=((e.getAttribute("class")||"")+" "+(e.getAttribute("aria-label")||"")+" "+(e.getAttribute("title")||"")+" "+(e.id||"")).toLowerCase();
+    var tx=(e.textContent||"").trim().toLowerCase();
+    if(/(close|remove|delete|xoa|xóa|clear|trash)/.test(meta) || (e.children.length===0 && ["x","×","✕","✖","✗"].indexOf(tx)>=0)) return e;
+  }
+}
+return null;
+' successfully
+
+04-12-2026T23:16:29 - [TEST_STEP][PASSED] - CompareHelper.check(removeBtn != null, "Tìm thấy biểu tượng xóa (X) trên ô sản phẩm A"): PASS - Tìm thấy biểu tượng xóa (X) trên ô sản phẩm A
+
+04-12-2026T23:16:29 - [MESSAGE][INFO] - PASS - Tìm thấy biểu tượng xóa (X) trên ô sản phẩm A
+
+04-12-2026T23:16:29 - [TEST_STEP][PASSED] - CompareHelper.clickEl(removeBtn): Wait for page load successfully
+
+04-12-2026T23:16:29 - [MESSAGE][PASSED] - Execute JavaScript 'arguments[0].scrollIntoView({block:'center'});' successfully
+
+04-12-2026T23:16:33 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T23:16:33 - [TEST_STEP][PASSED] - Thread.sleep(2000): null
+
+04-12-2026T23:16:35 - [TEST_STEP][PASSED] - text = CompareHelper.pageText(): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:16:35 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:16:35 - [TEST_STEP][PASSED] - CompareHelper.check(!(text.contains(A_NAME.toLowerCase())), "Sản phẩm A đã bị xóa"): PASS - Sản phẩm A đã bị xóa
+
+04-12-2026T23:16:35 - [MESSAGE][INFO] - PASS - Sản phẩm A đã bị xóa
+
+04-12-2026T23:16:35 - [TEST_STEP][PASSED] - CompareHelper.check(CompareHelper.emptySlots() == 3, "Trang hiển thị 3 ô trống (thực tế: " + CompareHelper.emptySlots() + ")"): PASS - Trang hiển thị 3 ô trống (thực tế: 3)
+
+04-12-2026T23:16:35 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var n=0, imgs=document.querySelectorAll("img[alt='Không có sản phẩm']");
+for(var i=0;i<imgs.length;i++){ if(visible(imgs[i])) n++; }
+return n;
+' successfully
+
+04-12-2026T23:16:35 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+
+var n=0, imgs=document.querySelectorAll("img[alt='Không có sản phẩm']");
+for(var i=0;i<imgs.length;i++){ if(visible(imgs[i])) n++; }
+return n;
+' successfully
+
+04-12-2026T23:16:35 - [MESSAGE][INFO] - PASS - Trang hiển thị 3 ô trống (thực tế: 3)
+
+04-12-2026T23:16:35 - [TEST_STEP][PASSED] - CompareHelper.check(!(text.contains(SPEC_TABLE_TITLE.toLowerCase())), "Không còn bảng thông số"): PASS - Không còn bảng thông số
+
+04-12-2026T23:16:35 - [MESSAGE][INFO] - PASS - Không còn bảng thông số]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Compare/TC_Compare_24" time="8.489" classname="Test Cases/Compare/TC_Compare_24" status="PASSED">
+         <system-out><![CDATA[04-12-2026T23:16:35 - [TEST_CASE][PASSED] - Test Cases/Compare/TC_Compare_24: Test Cases/Compare/TC_Compare_24
+
+04-12-2026T23:16:35 - [TEST_STEP][PASSED] - try: null
+
+04-12-2026T23:16:35 - [TEST_STEP][PASSED] - CompareHelper.openMobileBrowser(): null
+
+04-12-2026T23:16:35 - [TEST_STEP][PASSED] - catch (Throwable t): Viewport size mismatch (500x500).
+
+04-12-2026T23:16:35 - [TEST_STEP][PASSED] - println("Không bật được mobile emulation, dùng setViewPortSize: " + t.getMessage()): null
+
+04-12-2026T23:16:35 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+04-12-2026T23:16:35 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+04-12-2026T23:16:35 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+04-12-2026T23:16:35 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+04-12-2026T23:16:36 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+04-12-2026T23:16:36 - [TEST_STEP][WARNING] - setViewPortSize(MOBILE_WIDTH, MOBILE_HEIGHT): Viewport size mismatch (500x500).
+
+04-12-2026T23:16:36 - [MESSAGE][INFO] - Viewport size mismatch (500x812). Trying to set it again.
+
+04-12-2026T23:16:37 - [MESSAGE][WARNING] - Viewport size mismatch (500x500).
+
+04-12-2026T23:16:37 - [TEST_STEP][PASSED] - navigateToUrl(A_COMPARE_URL): Navigate to 'https://cellphones.com.vn/so-sanh/samsung-galaxy-watch-3-41mm' successfully
+
+04-12-2026T23:16:40 - [MESSAGE][PASSED] - Navigate to 'https://cellphones.com.vn/so-sanh/samsung-galaxy-watch-3-41mm' successfully
+
+04-12-2026T23:16:40 - [TEST_STEP][PASSED] - waitForPageLoad(30): Wait for page load successfully
+
+04-12-2026T23:16:40 - [MESSAGE][PASSED] - Wait for page load successfully
+
+04-12-2026T23:16:40 - [TEST_STEP][PASSED] - CompareHelper.waitText(A_NAME, 10): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:16:40 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:16:40 - [TEST_STEP][PASSED] - CompareHelper.scrollThrough(): Execute JavaScript 'window.scrollTo(0, 0);' successfully
+
+04-12-2026T23:16:40 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T23:16:41 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T23:16:41 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T23:16:41 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T23:16:42 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T23:16:42 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T23:16:43 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T23:16:43 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollBy(0, Math.max(600, document.body.scrollHeight / 8));' successfully
+
+04-12-2026T23:16:44 - [MESSAGE][PASSED] - Execute JavaScript 'window.scrollTo(0, 0);' successfully
+
+04-12-2026T23:16:44 - [TEST_STEP][PASSED] - info = CompareHelper.scrollInfo(): Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return [document.documentElement.scrollWidth, window.innerWidth];' successfully
+
+04-12-2026T23:16:44 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return [document.documentElement.scrollWidth, window.innerWidth];' successfully
+
+04-12-2026T23:16:44 - [TEST_STEP][PASSED] - scrollWidth = info[0].longValue(): null
+
+04-12-2026T23:16:44 - [TEST_STEP][PASSED] - innerWidth = info[1].longValue(): null
+
+04-12-2026T23:16:44 - [TEST_STEP][PASSED] - println("scrollWidth=" + scrollWidth + ", innerWidth=" + innerWidth): null
+
+04-12-2026T23:16:44 - [TEST_STEP][PASSED] - CompareHelper.check(innerWidth <= 500, "Cửa sổ ở kích thước điện thoại (innerWidth=" + innerWidth + ")"): PASS - Cửa sổ ở kích thước điện thoại (innerWidth=500)
+
+04-12-2026T23:16:44 - [MESSAGE][INFO] - PASS - Cửa sổ ở kích thước điện thoại (innerWidth=500)
+
+04-12-2026T23:16:44 - [TEST_STEP][PASSED] - CompareHelper.check(scrollWidth <= innerWidth + 1, "Trang không bị cuộn ngang (scrollWidth=" + scrollWidth + " <= innerWidth=" + innerWidth + ")"): PASS - Trang không bị cuộn ngang (scrollWidth=494 <= innerWidth=500)
+
+04-12-2026T23:16:44 - [MESSAGE][INFO] - PASS - Trang không bị cuộn ngang (scrollWidth=494 <= innerWidth=500)
+
+04-12-2026T23:16:44 - [TEST_STEP][PASSED] - CompareHelper.check(pageText().contains(A_NAME.toLowerCase()), "Vẫn hiển thị sản phẩm A"): PASS - Vẫn hiển thị sản phẩm A
+
+04-12-2026T23:16:44 - [MESSAGE][PASSED] - Execute JavaScript '
+function norm(s){ return (s||"").replace(/\s+/g," ").trim().toLowerCase(); }
+function inChrome(e){ return !!e.closest("header,nav,footer"); }
+function visible(e){ return !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length); }
+function findSearchInput(){
+  var ins=document.querySelectorAll("input");
+  var fb=null;
+  for(var i=0;i<ins.length;i++){
+    var e=ins[i], t=(e.type||"text").toLowerCase();
+    if(!(t==="text"||t==="search") || !visible(e) || e.disabled || e.readOnly) continue;
+    var ph=norm(e.getAttribute("placeholder"));
+    if(ph.indexOf("tìm sản phẩm")>=0) return e;
+    if(!fb && !inChrome(e)) fb=e;
+  }
+  return fb;
+}
+function findNameEl(name){
+  name=norm(name);
+  var best=null, bl=1e9;
+  var els=document.querySelectorAll("a,h1,h2,h3,h4,h5,p,span,div,strong");
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(!visible(e) || inChrome(e)) continue;
+    var t=norm(e.textContent);
+    if(t.indexOf(name)>=0 && t.length<name.length+80 && t.length<bl){ best=e; bl=t.length; }
+  }
+  return best;
+}
+
+
+return document.body.innerText.toLowerCase();' successfully
+
+04-12-2026T23:16:44 - [MESSAGE][INFO] - PASS - Vẫn hiển thị sản phẩm A]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[04-12-2026T23:15:24 - [TEST_SUITE][PASSED] - TS_Compare: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

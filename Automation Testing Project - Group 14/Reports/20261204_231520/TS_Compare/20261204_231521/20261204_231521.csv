@@ -1,0 +1,116 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS_Compare,Chrome 158.0.8127.91,,,04-12-2026 23:15:24,04-12-2026 23:16:44,"1m - 19,438s",PASSED
+,,,,,,,
+Test Cases/Compare/TC_Compare_02,Chrome 158.0.8127.91,,,04-12-2026 23:15:24,04-12-2026 23:15:30,"5,190s",PASSED
+CompareHelper.openPage(COMPARE_URL),Chrome 158.0.8127.91,,,04-12-2026 23:15:25,04-12-2026 23:15:29,"4,791s",PASSED
+"CompareHelper.waitText(EMPTY_SLOT_TEXT, 10)",Chrome 158.0.8127.91,,,04-12-2026 23:15:29,04-12-2026 23:15:29,"0,030s",PASSED
+text = CompareHelper.pageText(),Chrome 158.0.8127.91,,,04-12-2026 23:15:29,04-12-2026 23:15:29,"0,008s",PASSED
+title = getWindowTitle().toLowerCase(),Chrome 158.0.8127.91,,,04-12-2026 23:15:29,04-12-2026 23:15:29,"0,016s",PASSED
+"CompareHelper.check(!(CompareHelper.containsError(text)), ""Trang tải không báo lỗi hệ thống"")",Chrome 158.0.8127.91,,,04-12-2026 23:15:29,04-12-2026 23:15:29,"0,013s",PASSED
+"CompareHelper.check(title.contains(PAGE_TITLE.toLowerCase()), ""Tiêu đề tab có '"" + PAGE_TITLE + ""' (thực tế: "" + getWindowTitle() + "")"")",Chrome 158.0.8127.91,,,04-12-2026 23:15:29,04-12-2026 23:15:29,"0,010s",PASSED
+"CompareHelper.check(text.contains(PAGE_TITLE.toLowerCase()), ""Tiêu đề trang '"" + PAGE_TITLE + ""' hiển thị"")",Chrome 158.0.8127.91,,,04-12-2026 23:15:29,04-12-2026 23:15:30,"0,002s",PASSED
+"CompareHelper.check(CompareHelper.emptySlots() == 3, ""Hiển thị 3 ô trống 'Thêm sản phẩm để so sánh' (thực tế: "" + CompareHelper.emptySlots() + "")"")",Chrome 158.0.8127.91,,,04-12-2026 23:15:30,04-12-2026 23:15:30,"0,023s",PASSED
+"CompareHelper.check(CompareHelper.searchInput() != null, ""Có khu vực tìm kiếm 'Tìm sản phẩm để so sánh'"")",Chrome 158.0.8127.91,,,04-12-2026 23:15:30,04-12-2026 23:15:30,"0,017s",PASSED
+,,,,,,,
+Test Cases/Compare/TC_Compare_03,Chrome 158.0.8127.91,,,04-12-2026 23:15:30,04-12-2026 23:15:34,"4,947s",PASSED
+CompareHelper.openPage(A_COMPARE_URL),Chrome 158.0.8127.91,,,04-12-2026 23:15:30,04-12-2026 23:15:34,"4,855s",PASSED
+"CompareHelper.check(CompareHelper.waitText(A_NAME, 10), ""Hiển thị sản phẩm A: "" + A_NAME)",Chrome 158.0.8127.91,,,04-12-2026 23:15:34,04-12-2026 23:15:34,"0,011s",PASSED
+text = CompareHelper.pageText(),Chrome 158.0.8127.91,,,04-12-2026 23:15:34,04-12-2026 23:15:34,"0,009s",PASSED
+"CompareHelper.check(!(CompareHelper.containsError(text)), ""Không báo lỗi hệ thống"")",Chrome 158.0.8127.91,,,04-12-2026 23:15:34,04-12-2026 23:15:34,"0,003s",PASSED
+posName = text.indexOf(A_NAME.toLowerCase()),Chrome 158.0.8127.91,,,04-12-2026 23:15:34,04-12-2026 23:15:34,"0,001s",PASSED
+posEmpty = text.indexOf(EMPTY_SLOT_TEXT.toLowerCase()),Chrome 158.0.8127.91,,,04-12-2026 23:15:34,04-12-2026 23:15:34,"0,001s",PASSED
+"CompareHelper.check(posName >= 0 && posEmpty > posName, ""Sản phẩm A nằm ở ô đầu tiên (trước các ô trống)"")",Chrome 158.0.8127.91,,,04-12-2026 23:15:34,04-12-2026 23:15:34,"0,001s",PASSED
+"CompareHelper.check(CompareHelper.emptySlots() == 2, ""2 ô còn lại hiển thị 'Thêm sản phẩm để so sánh' (thực tế: "" + CompareHelper.emptySlots() + "")"")",Chrome 158.0.8127.91,,,04-12-2026 23:15:34,04-12-2026 23:15:34,"0,013s",PASSED
+,,,,,,,
+Test Cases/Compare/TC_Compare_04,Chrome 158.0.8127.91,,,04-12-2026 23:15:34,04-12-2026 23:15:41,"6,696s",PASSED
+CompareHelper.openPage(BAD_COMPARE_URL),Chrome 158.0.8127.91,,,04-12-2026 23:15:35,04-12-2026 23:15:39,"4,582s",PASSED
+Thread.sleep(2000),Chrome 158.0.8127.91,,,04-12-2026 23:15:39,04-12-2026 23:15:41,"2,019s",PASSED
+text = CompareHelper.pageText(),Chrome 158.0.8127.91,,,04-12-2026 23:15:41,04-12-2026 23:15:41,"0,018s",PASSED
+"CompareHelper.check(!(CompareHelper.containsError(text)), ""Không lộ lỗi hệ thống (exception, stack trace, lỗi SQL)"")",Chrome 158.0.8127.91,,,04-12-2026 23:15:41,04-12-2026 23:15:41,"0,004s",PASSED
+"CompareHelper.check(getUrl().contains(""cellphones.com.vn""), ""Vẫn ở trong website (thực tế: "" + getUrl() + "")"")",Chrome 158.0.8127.91,,,04-12-2026 23:15:41,04-12-2026 23:15:41,"0,026s",PASSED
+"CompareHelper.check(trim().length() > 0, ""Hiển thị trang hợp lệ (không phải trang trắng)"")",Chrome 158.0.8127.91,,,04-12-2026 23:15:41,04-12-2026 23:15:41,"0,002s",PASSED
+,,,,,,,
+Test Cases/Compare/TC_Compare_06,Chrome 158.0.8127.91,,,04-12-2026 23:15:41,04-12-2026 23:15:54,"12,760s",PASSED
+CompareHelper.openPage(A_COMPARE_URL),Chrome 158.0.8127.91,,,04-12-2026 23:15:41,04-12-2026 23:15:45,"3,658s",PASSED
+"CompareHelper.check(CompareHelper.waitText(A_NAME, 10), ""Sản phẩm A đã ở trang So sánh"")",Chrome 158.0.8127.91,,,04-12-2026 23:15:45,04-12-2026 23:15:45,"0,011s",PASSED
+before = CompareHelper.emptySlots(),Chrome 158.0.8127.91,,,04-12-2026 23:15:45,04-12-2026 23:15:45,"0,009s",PASSED
+"println(""Số ô trống trước khi thêm: "" + before)",Chrome 158.0.8127.91,,,04-12-2026 23:15:45,04-12-2026 23:15:45,"0,003s",PASSED
+input = CompareHelper.typeInSearch(B_KEYWORD),Chrome 158.0.8127.91,,,04-12-2026 23:15:45,04-12-2026 23:15:48,"3,257s",PASSED
+"CompareHelper.check(input.getAttribute(""value"") == B_KEYWORD, ""Từ khóa hiển thị đúng trong ô tìm kiếm"")",Chrome 158.0.8127.91,,,04-12-2026 23:15:48,04-12-2026 23:15:48,"0,009s",PASSED
+item = null,Chrome 158.0.8127.91,,,04-12-2026 23:15:48,04-12-2026 23:15:48,"0,001s",PASSED
+"for ([i = 0, i < 16 && item == null, (i++)])",Chrome 158.0.8127.91,,,04-12-2026 23:15:48,04-12-2026 23:15:50,"1,588s",PASSED
+"CompareHelper.check(item != null, ""Hiển thị danh sách sản phẩm chứa '"" + B_KEYWORD + ""'"")",Chrome 158.0.8127.91,,,04-12-2026 23:15:50,04-12-2026 23:15:50,"0,002s",PASSED
+CompareHelper.clickEl(item),Chrome 158.0.8127.91,,,04-12-2026 23:15:50,04-12-2026 23:15:53,"3,581s",PASSED
+added = false,Chrome 158.0.8127.91,,,04-12-2026 23:15:53,04-12-2026 23:15:53,"0,001s",PASSED
+"for ([i = 0, i < 20 && !(added), (i++)])",Chrome 158.0.8127.91,,,04-12-2026 23:15:53,04-12-2026 23:15:54,"0,523s",PASSED
+"CompareHelper.check(added, ""Số ô trống giảm từ "" + before + "" còn "" + before - 1 + "" (thực tế: "" + CompareHelper.emptySlots() + "")"")",Chrome 158.0.8127.91,,,04-12-2026 23:15:54,04-12-2026 23:15:54,"0,011s",PASSED
+text = CompareHelper.pageText(),Chrome 158.0.8127.91,,,04-12-2026 23:15:54,04-12-2026 23:15:54,"0,006s",PASSED
+"CompareHelper.check(text.contains(A_NAME.toLowerCase()), ""Sản phẩm A vẫn còn trên trang"")",Chrome 158.0.8127.91,,,04-12-2026 23:15:54,04-12-2026 23:15:54,"0,001s",PASSED
+"CompareHelper.check(text.contains(B_KEYWORD.toLowerCase()), ""Sản phẩm B '"" + B_KEYWORD + ""' đã được thêm"")",Chrome 158.0.8127.91,,,04-12-2026 23:15:54,04-12-2026 23:15:54,"0,001s",PASSED
+,,,,,,,
+Test Cases/Compare/TC_Compare_10,Chrome 158.0.8127.91,,,04-12-2026 23:15:54,04-12-2026 23:16:07,"12,844s",PASSED
+CompareHelper.openPage(COMPARE_URL),Chrome 158.0.8127.91,,,04-12-2026 23:15:54,04-12-2026 23:15:58,"3,533s",PASSED
+Thread.sleep(3000),Chrome 158.0.8127.91,,,04-12-2026 23:15:58,04-12-2026 23:16:01,"3,003s",PASSED
+before = CompareHelper.emptySlots(),Chrome 158.0.8127.91,,,04-12-2026 23:16:01,04-12-2026 23:16:01,"0,016s",PASSED
+"println(""Số ô trống ban đầu: "" + before)",Chrome 158.0.8127.91,,,04-12-2026 23:16:01,04-12-2026 23:16:01,"0,002s",PASSED
+input = CompareHelper.typeInSearch(NO_RESULT_KEYWORD),Chrome 158.0.8127.91,,,04-12-2026 23:16:01,04-12-2026 23:16:04,"3,202s",PASSED
+"CompareHelper.check(input.getAttribute(""value"") == NO_RESULT_KEYWORD, ""Từ khóa hiển thị đúng trong ô tìm kiếm"")",Chrome 158.0.8127.91,,,04-12-2026 23:16:04,04-12-2026 23:16:04,"0,007s",PASSED
+Thread.sleep(3000),Chrome 158.0.8127.91,,,04-12-2026 23:16:04,04-12-2026 23:16:07,"3,001s",PASSED
+"results = indexOf('chọn để so sánh')>=0) n++; } return n;"").intValue()",Chrome 158.0.8127.91,,,04-12-2026 23:16:07,04-12-2026 23:16:07,"0,011s",PASSED
+"CompareHelper.check(results == 0, ""Danh sách kết quả trống, không có sản phẩm nào để chọn (thực tế: "" + results + "" sản phẩm)"")",Chrome 158.0.8127.91,,,04-12-2026 23:16:07,04-12-2026 23:16:07,"0,004s",PASSED
+"CompareHelper.check(CompareHelper.emptySlots() == before, ""Không có sản phẩm nào được thêm vào ô so sánh (ô trống: "" + CompareHelper.emptySlots() + ""/"" + before + "")"")",Chrome 158.0.8127.91,,,04-12-2026 23:16:07,04-12-2026 23:16:07,"0,018s",PASSED
+,,,,,,,
+Test Cases/Compare/TC_Compare_14,Chrome 158.0.8127.91,,,04-12-2026 23:16:07,04-12-2026 23:16:11,"3,781s",PASSED
+CompareHelper.openPage(A_COMPARE_URL),Chrome 158.0.8127.91,,,04-12-2026 23:16:07,04-12-2026 23:16:11,"3,702s",PASSED
+"CompareHelper.check(CompareHelper.waitText(A_NAME, 10), ""Hiển thị tên sản phẩm A"")",Chrome 158.0.8127.91,,,04-12-2026 23:16:11,04-12-2026 23:16:11,"0,009s",PASSED
+text = CompareHelper.pageText(),Chrome 158.0.8127.91,,,04-12-2026 23:16:11,04-12-2026 23:16:11,"0,006s",PASSED
+"CompareHelper.check(CompareHelper.imageNear(A_NAME) > 0, ""Ô sản phẩm có hình ảnh"")",Chrome 158.0.8127.91,,,04-12-2026 23:16:11,04-12-2026 23:16:11,"0,011s",PASSED
+"CompareHelper.check(text ==~ ""(?s).*\d{1,3}(\.\d{3})+\s*đ.*"", ""Có giá bán dạng 1.234.000đ"")",Chrome 158.0.8127.91,,,04-12-2026 23:16:11,04-12-2026 23:16:11,"0,004s",PASSED
+"CompareHelper.check(CompareHelper.linkByText(""Xem chi tiết"") != null, ""Có liên kết [Xem chi tiết]"")",Chrome 158.0.8127.91,,,04-12-2026 23:16:11,04-12-2026 23:16:11,"0,011s",PASSED
+,,,,,,,
+Test Cases/Compare/TC_Compare_15,Chrome 158.0.8127.91,,,04-12-2026 23:16:11,04-12-2026 23:16:18,"7,860s",PASSED
+CompareHelper.openPage(A_COMPARE_URL),Chrome 158.0.8127.91,,,04-12-2026 23:16:11,04-12-2026 23:16:14,"3,672s",PASSED
+"CompareHelper.check(CompareHelper.waitText(A_NAME, 10), ""Hiển thị sản phẩm A"")",Chrome 158.0.8127.91,,,04-12-2026 23:16:14,04-12-2026 23:16:14,"0,011s",PASSED
+"link = CompareHelper.linkByText(""Xem chi tiết"")",Chrome 158.0.8127.91,,,04-12-2026 23:16:14,04-12-2026 23:16:14,"0,011s",PASSED
+"CompareHelper.check(link != null, ""Có liên kết [Xem chi tiết]"")",Chrome 158.0.8127.91,,,04-12-2026 23:16:14,04-12-2026 23:16:14,"0,000s",PASSED
+CompareHelper.clickEl(link),Chrome 158.0.8127.91,,,04-12-2026 23:16:14,04-12-2026 23:16:18,"4,085s",PASSED
+"CompareHelper.check(CompareHelper.cleanUrl(getUrl()) == A_DETAIL_URL, ""Chuyển đến "" + A_DETAIL_URL + "" (thực tế: "" + getUrl() + "")"")",Chrome 158.0.8127.91,,,04-12-2026 23:16:18,04-12-2026 23:16:18,"0,016s",PASSED
+"CompareHelper.check(CompareHelper.waitText(A_NAME, 10), ""Trang chi tiết hiển thị đúng sản phẩm A"")",Chrome 158.0.8127.91,,,04-12-2026 23:16:18,04-12-2026 23:16:18,"0,009s",PASSED
+"CompareHelper.check(!(CompareHelper.containsError(CompareHelper.pageText())), ""Không báo lỗi hệ thống"")",Chrome 158.0.8127.91,,,04-12-2026 23:16:18,04-12-2026 23:16:18,"0,010s",PASSED
+,,,,,,,
+Test Cases/Compare/TC_Compare_16,Chrome 158.0.8127.91,,,04-12-2026 23:16:18,04-12-2026 23:16:26,"7,246s",PASSED
+CompareHelper.openPage(A_COMPARE_URL),Chrome 158.0.8127.91,,,04-12-2026 23:16:19,04-12-2026 23:16:22,"3,837s",PASSED
+"CompareHelper.check(CompareHelper.waitText(A_NAME, 10), ""Hiển thị sản phẩm A"")",Chrome 158.0.8127.91,,,04-12-2026 23:16:22,04-12-2026 23:16:22,"0,009s",PASSED
+CompareHelper.scrollThrough(),Chrome 158.0.8127.91,,,04-12-2026 23:16:22,04-12-2026 23:16:26,"3,327s",PASSED
+text = CompareHelper.pageText(),Chrome 158.0.8127.91,,,04-12-2026 23:16:26,04-12-2026 23:16:26,"0,011s",PASSED
+"CompareHelper.check(text.contains(SPEC_TABLE_TITLE.toLowerCase()), ""Hiển thị bảng '"" + SPEC_TABLE_TITLE + ""'"")",Chrome 158.0.8127.91,,,04-12-2026 23:16:26,04-12-2026 23:16:26,"0,001s",PASSED
+missing = [],Chrome 158.0.8127.91,,,04-12-2026 23:16:26,04-12-2026 23:16:26,"0,001s",PASSED
+SPEC_ROWS.each({ java.lang.String row -> ... }),Chrome 158.0.8127.91,,,04-12-2026 23:16:26,04-12-2026 23:16:26,"0,003s",PASSED
+"CompareHelper.check(missing.isEmpty(), ""Bảng có đủ "" + SPEC_ROWS.size() + "" dòng thông số. Dòng bị thiếu: "" + missing)",Chrome 158.0.8127.91,,,04-12-2026 23:16:26,04-12-2026 23:16:26,"0,001s",PASSED
+,,,,,,,
+Test Cases/Compare/TC_Compare_20,Chrome 158.0.8127.91,,,04-12-2026 23:16:26,04-12-2026 23:16:35,"9,345s",PASSED
+CompareHelper.openPage(A_COMPARE_URL),Chrome 158.0.8127.91,,,04-12-2026 23:16:26,04-12-2026 23:16:29,"3,221s",PASSED
+"CompareHelper.check(CompareHelper.waitText(A_NAME, 10), ""Trang So sánh có sản phẩm A"")",Chrome 158.0.8127.91,,,04-12-2026 23:16:29,04-12-2026 23:16:29,"0,008s",PASSED
+removeBtn = CompareHelper.removeButton(A_NAME),Chrome 158.0.8127.91,,,04-12-2026 23:16:29,04-12-2026 23:16:29,"0,014s",PASSED
+"CompareHelper.check(removeBtn != null, ""Tìm thấy biểu tượng xóa (X) trên ô sản phẩm A"")",Chrome 158.0.8127.91,,,04-12-2026 23:16:29,04-12-2026 23:16:29,"0,001s",PASSED
+CompareHelper.clickEl(removeBtn),Chrome 158.0.8127.91,,,04-12-2026 23:16:29,04-12-2026 23:16:33,"4,035s",PASSED
+Thread.sleep(2000),Chrome 158.0.8127.91,,,04-12-2026 23:16:33,04-12-2026 23:16:35,"2,001s",PASSED
+text = CompareHelper.pageText(),Chrome 158.0.8127.91,,,04-12-2026 23:16:35,04-12-2026 23:16:35,"0,014s",PASSED
+"CompareHelper.check(!(text.contains(A_NAME.toLowerCase())), ""Sản phẩm A đã bị xóa"")",Chrome 158.0.8127.91,,,04-12-2026 23:16:35,04-12-2026 23:16:35,"0,002s",PASSED
+"CompareHelper.check(CompareHelper.emptySlots() == 3, ""Trang hiển thị 3 ô trống (thực tế: "" + CompareHelper.emptySlots() + "")"")",Chrome 158.0.8127.91,,,04-12-2026 23:16:35,04-12-2026 23:16:35,"0,011s",PASSED
+"CompareHelper.check(!(text.contains(SPEC_TABLE_TITLE.toLowerCase())), ""Không còn bảng thông số"")",Chrome 158.0.8127.91,,,04-12-2026 23:16:35,04-12-2026 23:16:35,"0,001s",PASSED
+,,,,,,,
+Test Cases/Compare/TC_Compare_24,Chrome 158.0.8127.91,,,04-12-2026 23:16:35,04-12-2026 23:16:44,"8,489s",PASSED
+try,Chrome 158.0.8127.91,,,04-12-2026 23:16:35,04-12-2026 23:16:35,"0,001s",PASSED
+catch (Throwable t),Chrome 158.0.8127.91,,,04-12-2026 23:16:35,04-12-2026 23:16:37,"2,182s",PASSED
+navigateToUrl(A_COMPARE_URL),Chrome 158.0.8127.91,,,04-12-2026 23:16:37,04-12-2026 23:16:40,"2,889s",PASSED
+waitForPageLoad(30),Chrome 158.0.8127.91,,,04-12-2026 23:16:40,04-12-2026 23:16:40,"0,013s",PASSED
+"CompareHelper.waitText(A_NAME, 10)",Chrome 158.0.8127.91,,,04-12-2026 23:16:40,04-12-2026 23:16:40,"0,008s",PASSED
+CompareHelper.scrollThrough(),Chrome 158.0.8127.91,,,04-12-2026 23:16:40,04-12-2026 23:16:44,"3,307s",PASSED
+info = CompareHelper.scrollInfo(),Chrome 158.0.8127.91,,,04-12-2026 23:16:44,04-12-2026 23:16:44,"0,010s",PASSED
+scrollWidth = info[0].longValue(),Chrome 158.0.8127.91,,,04-12-2026 23:16:44,04-12-2026 23:16:44,"0,004s",PASSED
+innerWidth = info[1].longValue(),Chrome 158.0.8127.91,,,04-12-2026 23:16:44,04-12-2026 23:16:44,"0,000s",PASSED
+"println(""scrollWidth="" + scrollWidth + "", innerWidth="" + innerWidth)",Chrome 158.0.8127.91,,,04-12-2026 23:16:44,04-12-2026 23:16:44,"0,002s",PASSED
+"CompareHelper.check(innerWidth <= 500, ""Cửa sổ ở kích thước điện thoại (innerWidth="" + innerWidth + "")"")",Chrome 158.0.8127.91,,,04-12-2026 23:16:44,04-12-2026 23:16:44,"0,001s",PASSED
+"CompareHelper.check(scrollWidth <= innerWidth + 1, ""Trang không bị cuộn ngang (scrollWidth="" + scrollWidth + "" <= innerWidth="" + innerWidth + "")"")",Chrome 158.0.8127.91,,,04-12-2026 23:16:44,04-12-2026 23:16:44,"0,006s",PASSED
+"CompareHelper.check(pageText().contains(A_NAME.toLowerCase()), ""Vẫn hiển thị sản phẩm A"")",Chrome 158.0.8127.91,,,04-12-2026 23:16:44,04-12-2026 23:16:44,"0,006s",PASSED
